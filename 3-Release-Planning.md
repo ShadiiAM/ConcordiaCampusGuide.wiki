@@ -18,7 +18,7 @@ Sprint 1 focused on establishing the project foundation including repository set
 
 | Story ID | Description | Planned USP | Status |
 |----------|-------------|-------------|---------|
-| TBD | TBD | TBD | TBD |
+| N/A | N/A | N/A | N/A |
 
 **Total Planned**: TBD USP
 **Total Completed**: TBD USP
