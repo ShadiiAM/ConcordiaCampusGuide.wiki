@@ -56,7 +56,6 @@ feedback
 10. Plan Sprint 3 in GitHub Projects by adding user stories from your backlog (add features than can be completed within 2
 weeks)
 
----
 
 ### Sprint 2 Retrospective
 
