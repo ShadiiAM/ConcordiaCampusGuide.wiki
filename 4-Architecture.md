@@ -27,7 +27,11 @@ The domain model will illustrate the key entities and their relationships within
 ## 4.3 Component Diagram
 
 The component diagram will show the major components of the system and their interactions.
+
+Component diagram can also be viewed through this link for reference: [component diagram](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Component%20Diagrams/Component_Diagram_Sprint_1.png)
+
 <img width="1464" height="1133" alt="Component_Diagram_Sprint_1" src="https://github.com/user-attachments/assets/4dd61499-589a-4891-aac8-757b552f335c" />
+
 
 ---
 
