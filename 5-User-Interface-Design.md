@@ -211,26 +211,43 @@ Each mockup must include:
 - Accessibility features highlighted
 
 ### Sprint 2 Mockups
+[Mockups US 1.1](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/US-1-1_mockups.pdf)
 
-*To be added: UI mockups for Sprint 2 user stories*
+[Mockups US 1.2](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/US-1-2_mockups.pdf)
+
+[Mockups US 1.3](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/US-1-3_mockups.pdf)
+
+[Mockups US 1.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/US-1-4_mockups.pdf)
+
+[Mockups US 1.5](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/US-1-5_mockups.pdf)
+
+[Mockups US 2.1](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/US-2-1_mockups.pdf)
+
+[Mockups US 2.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/US-2-4_mockups.pdf)
+
 
 #### Mockup Tools
 
 Mockups will be created using:
 - Figma
-- Adobe XD
-- Sketch
-- Or other professional design tools
 
 ### Product Owner Feedback
 
-After creating mockups, feedback from the product owner will be documented here, along with any resulting changes.
-
 #### Feedback Round 1
-*To be added after product owner review*
+- Feedback for mockups done for US 1.1 and 1.3: the navigation buttons (arrows to move up/down/right/left) clutters the screen too much. PO suggested to make the buttons optional or retractable.
+
+- Feedback for mockups done for US 1.5: building information pop-up that appears after pressing on a building pin should contain more information. The current ui contained name of building, code of building, and accessibility features of the building. PO suggested we add opening hours.
+
+- Feedback for mockups done for US 2.4: on the map page, user should be able to re-center themselves based on their current location. PO suggested adding a re-center location based on location.
 
 #### Updates Based on Feedback
-*To be documented as changes are made*
+Updates can be found highlighted in red and labelled as `UPDATE after meeting with PO`.
+
+[Updated mockups for US 1.1 and 1.3](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/%5BUPDATE%5DUS-1-1_mockups.pdf)
+
+[Updated mockups for US 1.5](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/%5BUPDATE%5DUS-1-5_mockups.pdf)
+
+[Updated mockups for US 2.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/%5BUPDATE%5DUS-2-4_mockups.pdf)
 
 ---
 
