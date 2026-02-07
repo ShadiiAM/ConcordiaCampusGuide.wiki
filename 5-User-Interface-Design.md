@@ -249,6 +249,35 @@ Updates can be found highlighted in red and labelled as `UPDATE after meeting wi
 
 [Updated mockups for US 2.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/%5BUPDATE%5DUS-2-4_mockups.pdf)
 
+### Sprint 3 Mockups
+[Mockups US 2.2](link)
+
+[Mockups US 2.3](link)
+
+[Mockups US 2.5](link)
+
+[Mockups US 2.6](link)
+
+[Mockups US 3.1](link)
+
+[Mockups US 3.3](link)
+
+[Mockups US 3.4](link)
+
+
+#### Mockup Tools
+
+Mockups will be created using:
+- Figma
+
+### Product Owner Feedback
+
+#### Feedback Round 1
+Coming after February 8th 2026
+
+#### Updates Based on Feedback
+Coming after February 8th 2026
+
 ---
 
 ## Design Guidelines
