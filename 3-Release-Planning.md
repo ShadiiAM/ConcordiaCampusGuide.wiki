@@ -30,6 +30,7 @@ Sprint 1 focused on establishing the project foundation including repository set
 ### Sprint 1 Retrospective
 
 **Date**: January 25th 2026
+
 [Sprint 1 retrospective](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Retrospectives/The%20Null%20Pointers%20Retrospective%201%20-%2025-01-2026.pdf)
 
 ---
@@ -60,7 +61,9 @@ weeks)
 ### Sprint 2 Retrospective
 
 **Date**: February 6th 2026
+
 [Sprint 2 retrospective](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Retrospectives/The%20Null%20Pointers%20Retrospective%202%20-%2006-02-2026.pdf)
+
 ---
 
 ## Release 2
