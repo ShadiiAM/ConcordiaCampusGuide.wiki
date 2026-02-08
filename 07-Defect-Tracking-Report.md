@@ -35,10 +35,6 @@ Each bug report should include:
 
 **Duration**: Jan 12 - Jan 25, 2026
 
-[Sprint 1 Open Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aopen+milestone%3A%22Sprint+1%22)
-
-[Sprint 1 Closed Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aclosed+milestone%3A%22Sprint+1%22)
-
 **Summary**:
 - Total Bugs: 0
 - Fixed: 0
@@ -50,9 +46,12 @@ Each bug report should include:
 
 **Duration**: Jan 26 - Feb 8, 2026
 
-[Sprint 2 Open Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aopen+milestone%3A%22Sprint+2%22)
-
-[Sprint 2 Closed Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aclosed+milestone%3A%22Sprint+2%22)
+- [Old pin marker remains on SGW campus and persists across campus switches](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146)
+- [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)
+- [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)
+- [Screen ocasionally gets stuck and shakes when accessing building information pop up](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160)
+- [Clicking on polygon's markers does not display the building informations](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/168)
+- [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169)
 
 **Summary**:
 - Total Bugs: 6
@@ -65,9 +64,6 @@ Each bug report should include:
 
 ### Sprint 3 Bug Reports
 
-[Sprint 3 Open Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aopen+milestone%3A%22Sprint+3%22)
-
-[Sprint 3 Closed Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aclosed+milestone%3A%22Sprint+3%22)
 
 **Summary**:
 - Total Bugs: TBD
@@ -78,9 +74,6 @@ Each bug report should include:
 
 ### Sprint 4 Bug Reports
 
-[Sprint 4 Open Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aopen+milestone%3A%22Sprint+4%22)
-
-[Sprint 4 Closed Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aclosed+milestone%3A%22Sprint+4%22)
 
 **Summary**:
 - Total Bugs: TBD
@@ -93,9 +86,6 @@ Each bug report should include:
 
 ### Sprint 5 Bug Reports
 
-[Sprint 5 Open Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aopen+milestone%3A%22Sprint+5%22)
-
-[Sprint 5 Closed Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aclosed+milestone%3A%22Sprint+5%22)
 
 **Summary**:
 - Total Bugs: TBD
@@ -105,10 +95,6 @@ Each bug report should include:
 ---
 
 ### Sprint 6 Bug Reports
-
-[Sprint 6 Open Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aopen+milestone%3A%22Sprint+6%22)
-
-[Sprint 6 Closed Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aclosed+milestone%3A%22Sprint+6%22)
 
 **Summary**:
 - Total Bugs: TBD
