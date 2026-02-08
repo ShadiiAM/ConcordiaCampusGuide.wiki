@@ -316,8 +316,8 @@ The Campus Guide development team commits to:
 For ethical concerns or questions about the Campus Guide application:
 
 - **GitHub Issues**: [Report a concern](https://github.com/ShadiiAM/SOEN390-Project-W26/issues)
-- **Team Contact**: [To be added]
-- **Course Instructor**: [Course contact information]
+- **Team Contact**: Shadi Marzouk - shadimarzouk@hotmail.com
+- **Course Instructor**: Nikolaos Tsantalis - nikolaos.tsantalis@concordia.ca
 
 ---
 
