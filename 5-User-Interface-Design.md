@@ -6,6 +6,10 @@ User personas represent potential users of the Campus Guide application and desc
 
 [Link to personas document with full details](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Personas/Personas.pdf)
 
+[Link to the user journey](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Personas/User%20Journey.png)
+
+[Link to the campus guide storyboard](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Personas/CampusGuideStoryboard.png)
+
 ### Persona 1: Emily Nguyen (1st year undergraduate student)
 
 Comfortable using everyday technology, but is scared to navigate a new complex campus.
