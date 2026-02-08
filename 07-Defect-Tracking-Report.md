@@ -177,6 +177,7 @@ Defects by Severity
 ### Bug Trends
 
 
+
 ### Quality Goals
 
 - Fix all P0 bugs before sprint end
