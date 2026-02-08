@@ -86,8 +86,6 @@ The Sprint 2 burndown chart shows steady progress throughout the sprint and clos
 
 ---
 
----
-
 # Sprint 2 Retrospective
 
 The Sprint 2 retrospective was based on two team meetings held during the sprint. The discussions focused on how the team worked together, how tasks were coordinated, and what challenges arose around testing, bug tracking, and release readiness. All team members were present at both meetings, and feedback was openly shared.
