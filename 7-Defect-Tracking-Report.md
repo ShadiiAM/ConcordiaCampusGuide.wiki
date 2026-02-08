@@ -27,11 +27,11 @@ Reporting Period: Sprint 1 and 2
 | Low  | 2 |
 
 4. Defect List 
-https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146
-https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147
-https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148
-https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160
-https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/168
-https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169
+- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146
+- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147
+- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148
+- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160
+- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/168
+- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169
 
 
