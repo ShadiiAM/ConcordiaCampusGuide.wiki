@@ -48,7 +48,7 @@ for improved readability and testability.
 
 | Refactoring Type | Reason | Commit Link |
 |-----------------|--------|-------------|
-| TBD | TBD | TBD |
+| Extract Method| increase maintainability and reduce duplicate code| [NavBar is now a component](https://github.com/ShadiiAM/ConcordiaCampusGuide/commit/df013e3b5cb3f0e8eb185cc7626a255557378bc0)|
 
 ---
 
@@ -227,37 +227,18 @@ Android Studio provides built-in refactoring tools:
 
 ### Example 1: Extract Method
 
-**Commit**: [To be added]
+**Commit**:  [NavBar is now a component](https://github.com/ShadiiAM/ConcordiaCampusGuide/commit/df013e3b5cb3f0e8eb185cc7626a255557378bc0)
 
 **Before**:
-```kotlin
-fun calculateRoute(start: Location, end: Location): Route {
-    // Complex calculation spanning 100+ lines
-    val distance = sqrt(pow(end.x - start.x, 2) + pow(end.y - start.y, 2))
-    val bearing = atan2(end.y - start.y, end.x - start.x)
-    // ... many more lines
-}
-```
+
+<img width="560" height="777" alt="image" src="https://github.com/user-attachments/assets/86e65166-9bb9-4aa4-bc5c-5fa1ed22bce1" />
 
 **After**:
-```kotlin
-fun calculateRoute(start: Location, end: Location): Route {
-    val distance = calculateDistance(start, end)
-    val bearing = calculateBearing(start, end)
-    val waypoints = generateWaypoints(start, end)
-    return Route(distance, bearing, waypoints)
-}
 
-private fun calculateDistance(start: Location, end: Location): Double {
-    return sqrt(pow(end.x - start.x, 2) + pow(end.y - start.y, 2))
-}
+<img width="535" height="331" alt="image" src="https://github.com/user-attachments/assets/88c0330b-82b5-4f2d-804a-a462868c5721" />
 
-private fun calculateBearing(start: Location, end: Location): Double {
-    return atan2(end.y - start.y, end.x - start.x)
-}
-```
 
-**Reason**: Original method was too long and complex. Extracted helper methods improve readability and testability.
+**Reason**: NavBar is a reusable component across screens. This refactoring makes it easy to maintain and provide updates to all screens without rewriting multiple pages. Additionally, the code is not duplicated across different pages for each instance now.
 
 ---
 
