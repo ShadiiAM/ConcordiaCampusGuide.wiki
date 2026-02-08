@@ -46,7 +46,7 @@ Each bug report should include:
 
 **Duration**: Jan 26 - Feb 8, 2026
 
-- [Old pin marker remains on SGW campus and persists across campus switches](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146)  `Medium`
+- [Old pin marker remains on SGW campus and persists across campus switches](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146)  `Medium` `Fixed`
 - [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)  `Low`
 - [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High`
 - [Screen ocasionally gets stuck and shakes when accessing building information pop up](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160)  `Low`
