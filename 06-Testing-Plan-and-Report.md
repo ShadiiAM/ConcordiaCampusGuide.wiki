@@ -66,8 +66,7 @@ Some components cannot be effectively tested with unit tests:
 *No unit tests - planning sprint*
 
 #### Sprint 2
-*To be filled with number of unit tests and coverage*
-
+360 Unit tests Total, with 90.3% Coverage for the overall project
 ---
 
 ## 6.2 Test Code Coverage
@@ -93,7 +92,7 @@ Coverage reports will be generated after each sprint and linked here.
 *No coverage report - planning sprint*
 
 #### Sprint 2
-*Coverage report to be added*
+Overall Coverage: 90.3 %
 
 ### Coverage Goals
 
