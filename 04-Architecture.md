@@ -4,15 +4,20 @@
 
 ### Architectural Style
 
-*To be documented after architectural decisions are made*
+The Concordia Campus Guide follows a Layered Architecture pattern, emphasizing Separation of Concerns (SoC) and scalability. This structure ensures that UI components, business rules, and external data integrations remain decoupled, facilitating independent testing and future maintenance.
 
-The Campus Guide application will follow a layered architecture pattern suitable for Android mobile applications. The specific architectural style and justification will be documented here.
+### Current Architectural Layers
+- Presentation Layer (ui): Utilizes Jetpack Compose for a modern, declarative UI. This layer is divided into components (reusable UI widgets like buttons and search bars) and screens (high-level layouts representing app states).
+- Business/Domain Layer (ui/map): Contains the core logic for map manipulation, coordinate processing, and building localization. This layer acts as the "brain" of the application, managing how data from external APIs is interpreted and displayed.
+- Data Integration: As the application currently functions as a client for external services (Concordia API and Google Maps API) without a local database, this layer focuses on data fetching and JSON parsing using high-performance coroutines.
 
-**Reference**: [Software Architecture Styles and Patterns](https://en.wikipedia.org/wiki/Software_architecture#Architectural_styles_and_patterns)
+### Architectural Evolution
+While the current structure is layered, the project is designed with a future transition toward a Macro-services Architecture in mind. As the feature set expands, integrating disparate services like real-time shuttle tracking, calendar synchronization, and indoor navigation, the app will move toward a modular service-based model to handle increased complexity without monolithic bloat.
 
-### Justification
-
-*To be filled with reasoning for the chosen architectural style*
+### Rationale for the Layered Approach
+- Separation of Concerns: By isolating business logic from UI code, we ensure the codebase remains readable.
+- Testability: Each layer can be tested in isolation. We utilize Mockito for mocking dependencies and Robolectric for JVM-level testing, ensuring that business logic can be verified without launching a full device emulator.
+- Scalability: A layered approach is the industry standard for modern Android development, providing a stable foundation that allows multiple developers to work on different features simultaneously without merge conflicts.
 
 ---
 
@@ -20,7 +25,7 @@ The Campus Guide application will follow a layered architecture pattern suitable
 
 The domain model will illustrate the key entities and their relationships within the Campus Guide system. The class named 'Class' will be renamed to 'Lecture' because it is a reserved keyword. To be updated in the wiki.
 
-<img width="1057" height="996" alt="image" src="https://github.com/user-attachments/assets/9a48bf8c-a779-4f23-9bc6-3d00dfe93fab" />
+<img width="1464" height="1133" alt="image" src="https://github.com/user-attachments/assets/9a48bf8c-a779-4f23-9bc6-3d00dfe93fab" />
 
 ---
 
