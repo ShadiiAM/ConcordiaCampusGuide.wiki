@@ -12,7 +12,7 @@ Welcome to the Campus Guide project documentation.
 04. [Architecture](4-Architecture)
 05. [User Interface Design](5-User-Interface-Design)
 06. [Testing Plan and Report](6-Testing-Plan-and-Report)
-07. [Defect Tracking Report](7-Defect-Tracking-Report)
+07. [Defect Tracking Report](https://github.com/ShadiiAM/ConcordiaCampusGuide/wiki/07-Defect-Tracking-Report)
 08. [Code Review Report](8-Code-Review-Report)
 09. [Refactoring Report](9-Refactoring-Report)
 10. [Quality Measurements](10-Quality-Measurements)
