@@ -40,9 +40,9 @@ Each bug report should include:
 [Sprint 1 Closed Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aclosed+milestone%3A%22Sprint+1%22)
 
 **Summary**:
-- Total Bugs: TBD
-- Fixed: TBD
-- Remaining: TBD
+- Total Bugs: 0
+- Fixed: 0
+- Remaining: 0
 
 ---
 
@@ -55,9 +55,9 @@ Each bug report should include:
 [Sprint 2 Closed Bugs](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Abug+is%3Aclosed+milestone%3A%22Sprint+2%22)
 
 **Summary**:
-- Total Bugs: TBD
-- Fixed: TBD
-- Remaining: TBD
+- Total Bugs: 6
+- Fixed: 1
+- Remaining: 5
 
 ---
 
