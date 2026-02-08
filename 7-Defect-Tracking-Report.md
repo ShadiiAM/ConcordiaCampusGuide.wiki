@@ -16,3 +16,12 @@ Reporting Period: Sprint 1 and 2
 | Reoppened Defects | 0 |
 | Closed Defects | 1 |
 | Won't Fix | 0 |
+
+3. Defect Breakdown
+
+| Metric | Count |
+| ------------- | ------------- |
+| Critical | 0 |
+| High  | 1 |
+| Medium | 3 |
+| Low  | 2 |
