@@ -4,92 +4,48 @@
 
 User personas represent potential users of the Campus Guide application and describe tasks they will perform.
 
-### Persona 1: Regular Student (Tech-Savvy)
+[Link to personas document with full details](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Personas/Personas.pdf)
 
-**Name**: Sarah Chen
-**Age**: 20
-**Program**: Computer Science, 3rd year
-**Tech Proficiency**: High
+### Persona 1: Emily Nguyen (1st year undergraduate student)
 
-#### Background
-Sarah is a regular Concordia student who frequently moves between SGW and Loyola campuses for her classes. She's comfortable with technology and uses her smartphone for most daily tasks.
+Comfortable using everyday technology, but is scared to navigate a new complex campus.
 
-#### Goals
-- Quickly navigate to her next class
-- Find the fastest route between buildings
-- Discover nearby coffee shops between classes
-- Access building information efficiently
+Goals:
+- Find classrooms quickly
+- Be on time
+- Understand building names and numbers
+---
 
-#### Tasks
-- View campus maps and building locations
-- Get directions to next class automatically
-- Switch between SGW and Loyola campus views
-- Find shuttle schedules and stops
+### Persona 2: Liam Dubois (professor)
+
+Liam is a professor who teaches in multiple buildings across campus. He is comfortable around campus and enjoys using tools that help him manage his tight schedule and be as time efficient as possible.
+
+Goals
+- Move efficiently
+- Find new classrooms
+- Save time to get back to grading papers
 
 ---
 
-### Persona 2: New Student / Visitor
+### Persona 3: Sofia Lopez (International graduate student)
 
-**Name**: Alex Thompson
-**Age**: 18
-**Background**: First-year student, unfamiliar with campus
+Sofia is an international graduate student who is new to the city. She has language barriers and is unfamilar with the campus. She wants clear, simple, and visual instructions to follow.
 
-#### Background
-Alex just started at Concordia and finds the campus overwhelming. They often get lost trying to find their classrooms and don't know where campus facilities are located.
-
-#### Goals
-- Never be late to class
-- Learn campus layout quickly
-- Find essential facilities (library, cafeteria, washrooms)
-- Understand how to move between campuses
-
-#### Tasks
-- Search for buildings by name
-- Follow step-by-step navigation
-- View building information and photos
-- Locate points of interest
+Goals:
+- Navigate with confidence across campus
+- Understand the directions given on the app without linguistic cues
+- Integrate into Montreal culture
 
 ---
 
-### Persona 3: Student with Disability
+### Persona 4: Alexia Martin (Undergraduate student with mobility disability)
 
-**Name**: Jordan Martinez
-**Age**: 22
-**Mobility**: Uses wheelchair
-**Tech Proficiency**: Medium
+Alexia has a mobility disability and finds the campus to be challenging as not all routes, entrances, and elevators are easy to find. She needs clear instructions on how to avoid stairs.
 
-#### Background
-Jordan is a business student who uses a wheelchair. They need to ensure routes are accessible and avoid stairs. They require extra time to navigate between classes.
-
-#### Goals
-- Find accessible routes only
-- Identify elevator locations
-- Avoid stairs and obstacles
-- Plan routes with sufficient time buffer
-
-#### Tasks
-- Enable accessibility mode for routing
-- View accessible entrance locations
-- Find elevators on indoor maps
-- Get notifications for extra travel time needed
-
----
-
-### Persona 4: International Student
-
-**Name**: Yuki Tanaka
-**Age**: 23
-**Language**: English as second language
-**Tech Proficiency**: Medium
-
-#### Background
-Yuki is an international student from Japan. While their English is good, they sometimes need extra clarity in navigation instructions.
-
-#### Goals
-- Understand directions clearly
-- Navigate without language barriers
-- Learn campus terminology
-- Feel confident finding locations
+Goals:
+- Reach her classrooms on time using accessible routes
+- Avoid stairs and inaccessible entrances
+- Plan trips with confidence
 
 #### Tasks
 - Follow visual navigation cues
@@ -99,27 +55,14 @@ Yuki is an international student from Japan. While their English is good, they s
 
 ---
 
-### Persona 5: Faculty / Staff
+### Persona 5: Jordan Lee (Professor with colourblindness)
 
-**Name**: Dr. Robert Kim
-**Age**: 45
-**Role**: Professor
-**Tech Proficiency**: Medium
+Jordan is an older professor who is colourblind. He is used to the campus but still finds it difficult to ffind maps and signage difficult because they mainly rely on colours. 
 
-#### Background
-Dr. Kim teaches at both campuses and frequently has meetings in different buildings. He needs efficient navigation to manage his tight schedule.
-
-#### Goals
-- Navigate quickly between offices
-- Find meeting rooms efficiently
-- Optimize routes to save time
-- Access building hours and contact info
-
-#### Tasks
-- Get directions to specific rooms
-- View indoor floor maps
-- Find shortest routes
-- Access building contact information
+Goals:
+- Read maps without relying on colours
+- Identify buildings and routes clearly
+- Avoid confusion caused by similar colours
 
 ---
 
@@ -127,73 +70,11 @@ Dr. Kim teaches at both campuses and frequently has meetings in different buildi
 
 ### Accessibility Considerations
 
-The Campus Guide application will be designed to be accessible to diverse user groups:
+The Campus Guide application will be designed to be accessible to diverse user groups. Colour is not used in any capacity to make items or routes differentiable. The majority of buttons and signage are clear icons or texts.
 
-#### 1. Visual Impairments
+Buttons that are text heavy are designed to have different formats that do not rely on colour. For example, a uniform red coloured rectangular button is different to a blue rectangular button with a thick frame. While users without colourblindness can rely on a colour cue to further help them, on top of the textual cue, colourblind user will see the difference in design between the buttons due to the lack or presence of a thick frame.
 
-**Colorblind Users**
-- Avoid relying solely on color to convey information
-- Use patterns, icons, and text labels in addition to colors
-- Provide high contrast mode
-- Test with colorblind simulation tools
-
-**Blind Users**
-- Full screen reader support (TalkBack on Android)
-- Meaningful content descriptions for all UI elements
-- Audio navigation instructions
-- Haptic feedback for key actions
-
-#### 2. Hearing Impairments
-
-**Deaf Users**
-- Visual indicators for all audio alerts
-- Text-based notifications
-- Visual turn-by-turn directions
-- Vibration alerts for important events
-
-#### 3. Motor Impairments
-
-**Users with Hand Injuries or Limited Dexterity**
-- Large tap targets (minimum 48x48 dp)
-- Swipe gestures as alternatives to precise taps
-- Voice input for search
-- Adjustable UI element sizes
-
-**Wheelchair Users**
-- Accessibility-focused routing mode
-- Elevation information on routes
-- Accessible entrance identification
-- Elevator and ramp locations
-
-#### 4. Cognitive Considerations
-
-**Users with Cognitive Disabilities**
-- Simple, clear language
-- Consistent UI patterns
-- Step-by-step instructions
-- Visual aids and icons
-
-#### 5. Literacy and Language
-
-**Users with Limited Literacy**
-- Icon-based navigation
-- Visual wayfinding
-- Minimal text when possible
-- Clear pictographic symbols
-
-**Non-Native English Speakers**
-- Clear, simple English
-- Visual navigation cues
-- Landmark-based directions
-- Consistent terminology
-
-#### 6. Economic Accessibility
-
-**Users with Limited Data Plans**
-- Offline map caching
-- Low-data mode option
-- WiFi-preferred downloads
-- Data usage indicators
+Many buttons are made available in the lower third of the screen to be more accessible to users with mobility difficulties. These are deliberate design choices to ensure that our app is inherently accessible to the widest range of users while still maintaining a consistent and fluid UI/UX.
 
 ---
 
@@ -289,17 +170,3 @@ The application will follow Android Material Design guidelines for:
 - Intuitive interactions
 - Responsive layouts
 - Accessibility standards
-
-**Reference**: [Material Design Guidelines](https://material.io/design)
-
-### Color Scheme
-
-*To be defined*
-
-### Typography
-
-*To be defined*
-
-### Iconography
-
-*To be defined*
