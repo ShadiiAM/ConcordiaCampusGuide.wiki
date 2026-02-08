@@ -27,11 +27,11 @@ Reporting Period: Sprint 1 and 2
 | Low  | 2 |
 
 4. Defect List 
-- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146
-- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147
-- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148
-- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160
-- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/168
-- https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169
+- [Old pin marker remains on SGW campus and persists across campus switches](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146)
+- [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)
+- [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)
+- [Screen ocasionally gets stuck and shakes when accessing building information pop up](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160)
+- [Clicking on polygon's markers does not display the building informations](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/168)
+- [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169)
 
 
