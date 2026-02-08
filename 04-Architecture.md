@@ -70,16 +70,59 @@ Class diagrams may be split into smaller sub-diagrams based on package/component
 
 *To be documented as design patterns are implemented*
 
-This section will present design patterns implemented in the design, including:
-- Gang of Four patterns
-- Concurrency patterns
-- Security patterns
-- Framework-specific patterns (Android patterns)
+### 1. Presentation Layer (MVVM & UI Patterns)
+**Observer Pattern (StateFlow / Compose State):**
 
-Each pattern will include:
-- Justification for its use
-- Extension mechanisms it provides
-- How it benefits the software evolution
+* **Implementation**: Used extensively for UI state management. For example, in `MapsActivity.kt`, `selectedBuildingInfo` is a `mutableStateOf` that Compose "observes" to show the building details bottom sheet.
+
+* **Usage:** ViewModel-to-UI communication (though some state currently resides in the Activity, it follows the reactive observation principle).
+
+
+**Composition Pattern (Jetpack Compose):**
+
+* **Implementation:** The entire UI is built using composable functions (e.g., `SearchBarWithProfile`, `CampusToggle`).
+
+* **Usage:** Nesting small UI components into larger screens.
+
+**Overlay / Decorator Pattern (GeoJson):**
+
+* **Implementation:** `GeoJsonOverlay.kt` and `GeoJsonStyleMapper.kt` act as a layer on top of the Google Map to "decorate" it with campus-specific data (building polygons and markers).
+
+### 2. Behavioral Patterns
+
+**Strategy Pattern (Styling):**
+
+* **Implementation**: `GeoJsonStyleMapper.kt` and `GeoJsonStyle.kt`.
+
+* **Usage**: The app applies different styling "strategies" (e.g., `defaultOverlayStyle()` vs. `highlightedOverlayStyle()`) depending on whether a user is inside a building or just viewing the map.
+
+**Callback Pattern:**
+
+* **Implementation**: `OnMapReadyCallback` and `LocationCallback`.
+
+* **Usage**: Asynchronous event handling for Google Maps and Location Services.
+
+### 3. Creational Patterns
+
+**Singleton Pattern / Object Expression:**
+
+* **Implementation**: `MarkerIconFactory.kt` is defined as a Kotlin object.
+
+* **Usage**: Ensures a single point of access for generating and caching map marker icons, preventing redundant bitmap creation.
+
+**Factory Method:**
+
+* **Implementation**: `BuildingInfo.fromJson(props)` in `BuildingInfo.kt`.
+
+* **Usage**: A factory-style method to instantiate domain models from raw JSON properties.
+
+### 4. Data Layer Patterns
+
+**Data Mapper / Parser:**
+
+* **Implementation**: `GeoJsonParser.kt` and `GeoJsonStyleMapper.kt`.
+
+* **Usage**: Decouples the raw GeoJSON data format from the internal domain models and Google Maps styles.
 
 **References**:
 - [Software Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
