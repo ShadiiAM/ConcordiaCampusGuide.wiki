@@ -242,42 +242,12 @@ Android Studio provides built-in refactoring tools:
 
 ---
 
-### Example 2: Replace Conditional with Polymorphism
+### Example 1: Code that doesn't need refactoring even if it matches some types
 
-**Commit**: [To be added]
+<img width="701" height="825" alt="image" src="https://github.com/user-attachments/assets/4a230d5b-ca3a-4d30-9ce9-4db0fde13de6" />
 
-**Before**:
-```kotlin
-fun getTransportationSpeed(mode: String): Double {
-    return when (mode) {
-        "WALK" -> 5.0
-        "DRIVE" -> 50.0
-        "TRANSIT" -> 30.0
-        else -> 0.0
-    }
-}
-```
 
-**After**:
-```kotlin
-interface TransportMode {
-    val speed: Double
-}
-
-object Walking : TransportMode {
-    override val speed = 5.0
-}
-
-object Driving : TransportMode {
-    override val speed = 50.0
-}
-
-object Transit : TransportMode {
-    override val speed = 30.0
-}
-```
-
-**Reason**: Replaced type-checking with polymorphism for better extensibility and type safety.
+**Reason**: Although this code contains conditional logic, it is short, stable, and easily readable. Applying _Replace Conditional with Polymorphism_ would increase abstraction without improving maintainability or extensibility. This is why the original structure was kept.
 
 ---
 
