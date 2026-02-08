@@ -151,7 +151,9 @@ No critical bugs
 
 ## Metrics
 
-| Defects | Count |
+Defects by Status
+
+| Status | Count |
 | ------------- | ------------- |
 | Total Defects | 6 |
 | Open Defects  | 5 |
@@ -159,6 +161,8 @@ No critical bugs
 | Reoppened Defects | 0 |
 | Closed Defects | 1 |
 | Won't Fix | 0 |
+
+Defects by Severity
 
 | Severity | Count |
 | ------------- | ------------- |
