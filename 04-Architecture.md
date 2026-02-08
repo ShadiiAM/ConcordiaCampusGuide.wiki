@@ -18,7 +18,7 @@ The Campus Guide application will follow a layered architecture pattern suitable
 
 ## 4.2 Domain Model
 
-The domain model will illustrate the key entities and their relationships within the Campus Guide system.
+The domain model will illustrate the key entities and their relationships within the Campus Guide system. The class named 'Class' will be renamed to 'Lecture' because it is a reserved keyword. To be updated in the wiki.
 
 <img width="1057" height="996" alt="image" src="https://github.com/user-attachments/assets/9a48bf8c-a779-4f23-9bc6-3d00dfe93fab" />
 
