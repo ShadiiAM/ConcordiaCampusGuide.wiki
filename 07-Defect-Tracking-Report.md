@@ -121,23 +121,14 @@ Each bug report should include:
 
 ### Common Bug Categories
 
-*To be filled as patterns emerge*
-
-Categories may include:
-- UI/Layout issues
-- Navigation bugs
-- API integration issues
-- Performance problems
-- Crash/stability issues
-- Data handling errors
+- Functionality 
+- UI/UX
 
 ### Root Cause Analysis
 
-*To be documented for critical bugs*
+No critical bugs
 
 ### Prevention Strategies
-
-*To be developed based on bug patterns*
 
 ---
 
@@ -169,16 +160,24 @@ Categories may include:
 
 ## Metrics
 
+| Metric | Count |
+| ------------- | ------------- |
+| Total Defects | 6 |
+| Open Defects  | 5 |
+| Fixed Defects | 1 |
+| Reoppened Defects | 0 |
+| Closed Defects | 1 |
+| Won't Fix | 0 |
+
+| Metric | Count |
+| ------------- | ------------- |
+| Critical | 0 |
+| High  | 1 |
+| Medium | 3 |
+| Low  | 2 |
+
 ### Bug Trends
 
-*Charts showing bug trends over sprints will be added*
-
-Metrics to track:
-- Bugs opened vs closed per sprint
-- Average time to fix
-- Bugs by severity
-- Bugs by component
-- Regression rate
 
 ### Quality Goals
 
