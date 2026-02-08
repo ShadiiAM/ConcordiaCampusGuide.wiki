@@ -117,7 +117,7 @@ Each bug report should include:
 
 ### Root Cause Analysis
 
-[Old pin marker remains on SGW campus and persists across campus switches](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146)
+[Old pin marker remains on SGW campus and persists across campus switches](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146).
 A static marker was left in the OnMapReady Callback method causing it to create a persistant marker.
 <img width="773" height="213" alt="image" src="https://github.com/user-attachments/assets/dc1e7101-a3ec-43fc-8313-628fd2d4db77" />
 
