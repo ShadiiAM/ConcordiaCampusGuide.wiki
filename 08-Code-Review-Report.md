@@ -61,23 +61,70 @@ All code changes must go through peer review before merging. Reviews should focu
 
 *To be filled with the most extensive and in-depth code reviews*
 
-#### PR #1: [Title]
+#### PR #159: Building Information
+**Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/159](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/159)
 
-**Link**: [PR URL]
-
-**Overview**:
-*Brief description of the changes and issues discussed*
+**Overview:**  
+This PR implements comprehensive building information functionality, including a pop-up details system and extensive metadata support. The implementation updates the `BuildingInfo` data model to include 10 fields (building code, name, address, campus, departments, services, venues, accessibility, notes, and hours), adds a Material 3 bottom sheet UI for displaying building details, and includes unit tests for the new functionality.
 
 **Key Issues Discussed**:
-1. *Issue 1 and resolution*
-2. *Issue 2 and resolution*
-3. *Issue 3 and resolution*
+1. **Issue: Data Model Design - Nullable Fields**
+   - **Problem:** All fields except `buildingCode` are nullable
+   ```kotlin
+   data class BuildingInfo(
+        val buildingCode: String,
+        val buildingName: String? = null,
+        val address: String? = null,
+        val campus: String? = null,
+        val departments: String? = null,
+        val services: String? = null,
+        val venues: String? = null,
+        val accessibility: String? = null,
+        val notes: String? = null,
+        val hours: String? = null
+    )
+   ```
+   - **Discussion:** 
+     - Flexibility vs robustness trade-off
+     - Allows partial data without crashes
+     - May lead to excessive null checks in UI code
+   - **Resolution:** ✅ Approved - Nullable design appropriate for incomplete building data
+   - **Priority:** N/A - Design decision accepted
+
+2. **Issue: UI Component Complexity**
+   - **Problem:** `BuildingDetailsBottomSheet.kt` excluded from test coverage due to being "composable heavy"
+   - **Discussion:**
+     - Complex composables difficult to unit test
+     - Risk of untested UI logic
+     - Need for UI/integration testing strategy
+   - **Resolution:** Added exclusion to `build.gradle.kts`; recommends future UI testing
+   - **Priority:** Medium - Technical debt acknowledged
+
+3. **Issue: Test Coverage Completeness**
+   - **Problem:** Only unit tests for data model, no UI tests
+   - **Discussion:**
+     - `BuildingInfoTest.kt` tests data structure
+     - No verification of bottom sheet behavior
+     - User interactions not tested
+   - **Resolution:** Unit tests added for model; UI testing deferred
+   - **Priority:** Medium - Future enhancement
+
+4. **Issue: Multiple Issues Closed**
+   - **Problem:** PR closes #106 and #15 simultaneously
+   - **Discussion:**
+     - Good practice: combines related functionality
+     - Risk: harder to revert if issues arise
+     - Comprehensive implementation across full feature
+   - **Resolution:** ✅ Approved - Related features appropriately combined
+   - **Priority:** N/A - Best practice followed
 
 **Reviewers**:
-*List of reviewers involved*
+- anhvimac
+- hossamaldin
+- PenguKev
 
 **Outcome**:
-*How issues were resolved*
+**Approved and Merged** - Well-designed implementation with appropriate data modeling. Technical debt acknowledged regarding UI testing, to be addressed in future iterations.
 
 ---
 
