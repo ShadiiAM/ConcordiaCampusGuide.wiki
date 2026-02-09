@@ -63,6 +63,11 @@ This sprint focused on delivering the core interactive campus map features that 
 - The primary focus of Sprint 2 was the completion of core campus map functionality under **Epic 1 (Explore the Campus Map)**.
 - No user stories were removed from the backlog during Sprint 2.
 - No additional user stories were brought forward from future sprints.
+- Two planned user stories under Epic 1 were **not completed within Sprint 2**:
+  - **US-1.8 – Accessible Bottom Search Button**
+  - **US-1.9 – Map Navigation Controls**
+- Due to time constraints and prioritization of higher-dependency map features, these two user stories were **pushed to the next sprint**. ----Their status is explicitly marked as **“Pushed to Sprint 3”** in the sprint table.
+- The decision to postpone these stories was made to avoid overloading the sprint and to ensure that completed stories met their acceptance criteria and quality requirements.
 - **Epic 2 (Outdoor Directions)** was initially considered during Sprint 2 planning but was intentionally postponed to the next sprint in order to maintain focus on delivering a stable and complete core campus map experience.
 - Limited early exploratory work for Epic 2 (such as basic search functionality) was initiated and tracked as development tasks, not as user stories.
 
@@ -87,8 +92,8 @@ This sprint focused on delivering the core interactive campus map features that 
 | US-1.5 | Show building information (pop-up details) | 2 | DONE |
 | US-1.6 | Implement main app navigation (bottom nav + top bar) | 5 | DONE |
 | US-1.7 | Access profile menu from search bar | 2 | DONE |
-| US-1.8 | Accessible Bottom Search Button | 2 | - |
-| US-1.9 | Map Navigation Controls | 5 | - |
+| US-1.8 | Accessible Bottom Search Button | 2 | Pushed to Sprint 3 |
+| US-1.9 | Map Navigation Controls | 5 | Pushed to Sprint 3 |
 | **Total** |  | **22** | **22 Completed** |
 
 ---
@@ -106,12 +111,12 @@ By the end of Sprint 2, the application supports:
 
 ## Project Velocity After Sprint 2
 
-- **Planned User Story Points:** 22  
+- **Planned User Story Points:** 29  
 - **Completed User Story Points:** 22  
-- **User Stories Pushed to Next Sprint:** 0 
+- **User Stories Pushed to Next Sprint:** 2 
 - **User Stories Removed:** 0  
 
-The sprint achieved full completion of its committed scope.
+The sprint achieved completion of all remaining committed scope except for US 1.8 and US 1.9, which were deferred to the next sprint.
 
 ---
 
