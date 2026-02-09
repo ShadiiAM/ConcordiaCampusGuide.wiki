@@ -6,10 +6,10 @@
 
 The Campus Guide application will use the following tools for unit testing:
 
-- **JUnit 5**: Primary unit testing framework
-- **Mockito**: Mocking framework for isolating units under test
-- **MockK**: Kotlin-specific mocking library
-- **Truth**: Fluent assertion library by Google
+  - **JUnit 4** (4.13.2): Primary unit testing framework                                                                                                                                                                                
+  - **Mockito** (5.21.0): Mocking framework for isolating units under test, including mockito-kotlin for Kotlin support                                                                                                                 
+  - **Robolectric** (4.16.1): Android framework simulation that allows unit tests to run on the JVM without requiring an emulator                                                                                                       
+  - **AndroidX Test Core**: Android testing utilities and test runners    
 
 ### Units to Test
 
@@ -66,15 +66,16 @@ Some components cannot be effectively tested with unit tests:
 *No unit tests - planning sprint*
 
 #### Sprint 2
-360 Unit tests Total, with 92.8% Coverage for the overall project
+  360 Unit tests Total, with 92.8% Coverage for the overall project
+
 ---
 
 ## 6.2 Test Code Coverage
 
 ### Coverage Tools
 
-- **JaCoCo**: Java/Kotlin code coverage library
-- **CodeCov**: Online coverage reporting and tracking
+ - **JaCoCo**: Java/Kotlin code coverage library for generating coverage reports (XML and HTML formats)                                                                                                                                
+ - **SonarQube** (7.2.2.6593): Code quality and coverage tracking platform    
 
 ### Coverage Metrics
 
@@ -93,6 +94,9 @@ Coverage reports will be generated after each sprint and linked here.
 
 #### Sprint 2
 Overall Coverage: 92.8 %
+
+<img width="1561" height="859" alt="Screenshot 2026-02-08 at 9 35 44 PM" src="https://github.com/user-attachments/assets/122d756a-a25b-4ace-9738-3de946209e6a" />
+
 
 ### Coverage Goals
 
