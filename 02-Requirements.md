@@ -4,9 +4,10 @@
 
 We use GitHub Projects for organizing the backlog of the project and Sprint planning.
 
-User stories are grouped into EPICs (general features) and labeled with appropriate IDs following the format **US-X.Y**, where:
+User stories are grouped into EPICs (general features) and labeled with appropriate IDs following the format **US-X.Y.Z**, where:
 - X is the EPIC number
 - Y is the user story number within that EPIC
+- Z is the sub-issue of the user story
 
 ### View All User Stories
 
