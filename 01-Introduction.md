@@ -45,6 +45,7 @@ The Campus Guide application provides:
 
 By providing comprehensive navigation and information services, the Campus Guide aims to:
 
+- Provide clear directions for efficient navigation
 - Reduce time wasted searching for locations
 - Minimize late arrivals to classes and meetings
 - Improve campus accessibility for all users
