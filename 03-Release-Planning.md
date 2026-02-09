@@ -66,7 +66,7 @@ This sprint focused on delivering the core interactive campus map features that 
 - Two planned user stories under Epic 1 were **not completed within Sprint 2**:
   - **US-1.8 – Accessible Bottom Search Button**
   - **US-1.9 – Map Navigation Controls**
-- Due to time constraints and prioritization of higher-dependency map features, these two user stories were **pushed to the next sprint**. ----Their status is explicitly marked as **“Pushed to Sprint 3”** in the sprint table.
+- Due to time constraints and prioritization of higher-dependency map features, these two user stories were **pushed to the next sprint**. Their status is explicitly marked as **“Pushed to Sprint 3”** in the sprint table.
 - The decision to postpone these stories was made to avoid overloading the sprint and to ensure that completed stories met their acceptance criteria and quality requirements.
 - **Epic 2 (Outdoor Directions)** was initially considered during Sprint 2 planning but was intentionally postponed to the next sprint in order to maintain focus on delivering a stable and complete core campus map experience.
 - Limited early exploratory work for Epic 2 (such as basic search functionality) was initiated and tracked as development tasks, not as user stories.
