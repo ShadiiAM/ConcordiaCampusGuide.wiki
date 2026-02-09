@@ -59,8 +59,6 @@ All code changes must go through peer review before merging. Reviews should focu
 
 ### Top 5 Pull Requests - Release 1
 
-*To be filled with the most extensive and in-depth code reviews*
-
 #### PR #159: Building Information
 **Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/159](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/159)
 
