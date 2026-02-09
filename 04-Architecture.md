@@ -60,6 +60,7 @@ If the application uses a database to persist data, an Entity-Relationship diagr
 
 *To be documented as design patterns are implemented*
 
+### Release 1
 ### 1. Presentation Layer (MVVM & UI Patterns)
 **Observer Pattern (StateFlow / Compose State):**
 
