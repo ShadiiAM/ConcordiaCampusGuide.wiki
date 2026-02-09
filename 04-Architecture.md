@@ -52,17 +52,7 @@ If the application uses a database to persist data, an Entity-Relationship diagr
 
 ## 4.5 Class Diagram
 
-*To be added*
-
-Class diagrams will follow object-oriented design principles:
-- Include abstraction where needed
-- Design classes to depend on abstractions
-- Reduce overall system coupling
-- Make the design easier to extend
-
-Class diagrams may be split into smaller sub-diagrams based on package/component structure.
-
-**Note**: If the design does not follow object-oriented paradigm, alternative diagrams will be used after consulting with the course instructor.
+![class-diagram (2)](https://github.com/user-attachments/assets/a10e1fc4-7981-4f37-b339-9d4b293df75e)
 
 ---
 
