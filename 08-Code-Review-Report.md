@@ -128,27 +128,175 @@ This PR implements comprehensive building information functionality, including a
 
 ---
 
-#### PR #2: [Title]
+#### PR #152: Feature/1.4.3 - Building Highlighting Based on User Location
+**Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/152](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/152)
 
-*To be filled*
+**Overview:**  
+Implements dynamic building highlighting based on real-time user location using the `BuildingLocator` utility. When a user is detected within a building's perimeter, the corresponding GeoJSON polygon is visually highlighted with enhanced styling. This PR also removes the static Concordia SGW campus marker (bug fix for #146).
+
+**Key Issues Discussed:**
+
+1. **Issue: Real-Time Performance**
+   - **Problem:** Highlighting triggered on every location update (potentially every 5-10 seconds)
+   - **Discussion:** Performance impact of polygon hit testing; ray casting algorithm efficiency; multiple overlay checks (SGW + Loyola)
+   - **Resolution:** `BuildingLocator` uses optimized point-in-polygon algorithm
+   - **Priority:** Low
+
+2. **Issue: Highlight Persistence**
+   - **Problem:** Highlighted building resets when user moves outside perimeter; `setAllStyles()` resets all buildings
+   - **Discussion:** No history of previously highlighted buildings; design choice to show only current building
+   - **Resolution:** ✅ Intentional behavior - highlights active building only
+   - **Priority:** N/A
+
+3. **Issue: Force Unwrap Null Safety**
+   - **Problem:** Use of `!!` operator in highlighting logic (`building!!.id`)
+   - **Discussion:** Could throw NPE if `findBuilding()` returns null; already checked by `pointInBuilding()` but indirect guarantee
+   - **Resolution:** Recommend safe call or explicit null check
+   - **Priority:** Medium
+
+**Reviewers:** 
+- ShadiiAM
+- Tropometrie
+
+**Outcome:** **Approved and Merged** - Strong feature implementation with good use of existing utilities. Null safety concern noted for future refactoring.
 
 ---
 
-#### PR #3: [Title]
+#### PR #142: Text Accessibility Features Implemented
+**Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/142](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/142)
 
-*To be filled*
+**Overview:**  
+Comprehensive accessibility implementation adding text customization features including dynamic text size adjustment, bold text toggle, and colorblind mode. Introduces `AccessibilityState` management and `AccessibleText()` composable to replace standard `Text()` components across the app.
+
+**Key Issues Discussed:**
+
+1. **Issue: Global State Management**
+   - **Problem:** Accessibility settings need to be available app-wide
+   - **Discussion:** Using CompositionLocal for state propagation; risk of prop drilling without proper architecture; need for consistent `AccessibleText()` usage
+   - **Resolution:** `LocalAccessibilityState` CompositionLocal implemented
+   - **Priority:** N/A
+
+2. **Issue: Text Size Bounds**
+   - **Problem:** Need to prevent excessively large/small text
+   - **Discussion:** Set maximum and minimum size limits; balance accessibility vs UI layout integrity; what bounds are appropriate?
+   - **Resolution:** Implemented clamping with sensible defaults
+   - **Priority:** Low
+
+3. **Issue: Adoption Strategy**
+   - **Problem:** Existing code uses `Text()`, not `AccessibleText()`
+   - **Discussion:** Need to refactor all existing screens; risk of inconsistent accessibility support; documentation notes this requirement
+   - **Resolution:** Note added: "To keep the app consistent, we should keep using AccessibleText instead of Text"
+   - **Priority:** High
+
+4. **Issue: Colorblind Mode Implementation**
+   - **Problem:** Colorblind mode toggle button added but details unclear
+   - **Discussion:** What color palette changes are applied? Which type of colorblindness is supported? Are all UI elements affected?
+   - **Resolution:** Implementation present but specifics not documented
+   - **Priority:** Medium
+
+5. **Issue: Testing Accessibility Features**
+   - **Problem:** No mention of tests for accessibility components
+   - **Discussion:** How to verify text size changes work? Testing colorblind mode effectiveness? User acceptance testing needed
+   - **Resolution:** No tests mentioned in PR
+   - **Priority:** High
+
+**Reviewers:** 
+- SamuelVachon
+- abdeljalilsennaoui
+
+**Outcome:** **Approved and Merged** - Excellent accessibility foundation. Team coordination required to ensure consistent `AccessibleText()` adoption. Testing coverage should be added in follow-up work.
 
 ---
 
-#### PR #4: [Title]
+#### PR #139: Feature/us 1.3 Campus Switching
+**Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/139](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/139)
 
-*To be filled*
+**Overview:**  
+Implements full campus switching functionality between SGW and Loyola campuses with critical ANR (Application Not Responding) bug fixes. This PR demonstrates excellent attention to performance by moving GeoJSON parsing off the main thread and implementing lazy loading for campus overlays. Includes comprehensive testing and closes 5 related issues.
+
+**Key Issues Discussed:**
+
+1. **Issue: ANR (Application Not Responding) Crashes**
+   - **Problem:** Main thread blocked during GeoJSON parsing causing app freezes
+   - **Discussion:** Large GeoJSON files (SGW + Loyola buildings); coordinate parsing synchronous on main thread; users reported "App Not Responding" dialogs
+   - **Resolution:** ✅ **Critical Fix** - Moved parsing to `Dispatchers.IO`
+   - **Priority:** Critical
+
+2. **Issue: Performance on Startup**
+   - **Problem:** Loading both campus overlays on startup doubles initialization time
+   - **Discussion:** User only sees one campus at a time; preloading unused campus wastes resources; cold start performance critical for UX
+   - **Resolution:** ✅ **Lazy Loading** - Only load active campus on startup
+   - **Priority:** High
+
+3. **Issue: Camera Animation Smoothness**
+   - **Problem:** Campus switch needs smooth transition
+   - **Discussion:** Jarring instant camera movement bad UX; animation duration selection (1.5s chosen); overlay visibility timing during transition
+   - **Resolution:** ✅ Implemented 1.5s animated camera movement
+   - **Priority:** Medium
+
+4. **Issue: Test Suite Impact**
+   - **Problem:** Removing Google Maps UI controls broke 5 existing tests
+   - **Discussion:** Tests assumed UI controls present; need to stub `UiSettings` on mock `GoogleMap`; demonstrates importance of comprehensive test suite
+   - **Resolution:** ✅ Fixed all 5 tests with proper mocking
+   - **Priority:** High
+
+5. **Issue: Multiple Issue Closure**
+   - **Problem:** PR closes 5 issues (#13, #113, #114, #115, #116)
+   - **Discussion:** Comprehensive feature implementation; related tasks appropriately bundled; well-documented in PR description
+   - **Resolution:** ✅ Excellent issue tracking and closure
+   - **Priority:** N/A
+
+**Reviewers:** 
+- Ren-cc
+- PenguKev
+
+**Outcome:** **Approved and Merged** - **Exemplary PR** demonstrating professional software engineering practices. Performance optimization prevented production crashes, lazy loading improved UX, and comprehensive testing ensured reliability.
 
 ---
 
-#### PR #5: [Title]
+#### PR #136: Add Comprehensive Unit Tests and Summary
+**Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/136](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/136)
 
-*To be filled*
+**Overview:**  
+Major test suite expansion adding `TEST_SUMMARY.md` documentation and comprehensive unit tests across the entire codebase. This PR demonstrates commitment to quality by significantly increasing coverage and testing edge cases. Tests span `MapsActivityTest`, `SearchBarTest`, `ThemeTest`, `GeoJsonColorUtilsTest`, `GeoJsonOverlayTest`, and new theme tests (`ColorTest`, `TypeTest`).
+
+**Key Issues Discussed:**
+
+1. **Issue: Test Coverage Metrics**
+   - **Problem:** No baseline test coverage documented before this PR
+   - **Discussion:** How much did coverage increase? What is target coverage percentage? Which areas still lack coverage?
+   - **Resolution:** Tests added comprehensively, but metrics not quantified
+   - **Priority:** Medium
+
+2. **Issue: Test Documentation in TEST_SUMMARY.md**
+   - **Problem:** Large test suite needs central documentation
+   - **Discussion:** New team members need test overview; understanding what's tested vs untested; documenting expected behaviors
+   - **Resolution:** ✅ **Excellent** - Created `TEST_SUMMARY.md` as single source of truth
+   - **Priority:** N/A
+
+3. **Issue: Edge Case Testing**
+   - **Problem:** Production code often fails on edge cases
+   - **Discussion:** Null inputs; invalid color strings; value clamping (min/max bounds); error handling paths
+   - **Resolution:** ✅ Comprehensive edge case coverage added
+   - **Priority:** High
+
+4. **Issue: Mocking Strategy**
+   - **Problem:** Complex components like `GoogleMap` difficult to test
+   - **Discussion:** Need proper mocking framework usage; stub vs mock decisions; test isolation
+   - **Resolution:** Proper mocking implemented in `MapsActivityTest`
+   - **Priority:** N/A
+
+5. **Issue: Theme Testing Complexity**
+   - **Problem:** Material 3 theming has many branches (static/dynamic/dark/light)
+   - **Discussion:** Need to test all theme combinations; nested themes (app theme within activity theme); color scheme validation
+   - **Resolution:** ✅ Comprehensive theme test coverage
+   - **Priority:** Medium
+
+**Reviewers:** 
+- hossamgasser
+- abdeljalilsennaoui
+
+**Outcome:** **Approved and Merged** - **Exemplary testing practices.** This PR establishes a strong quality foundation for the project. The creation of TEST_SUMMARY.md provides excellent documentation for current and future team members.
 
 ---
 
