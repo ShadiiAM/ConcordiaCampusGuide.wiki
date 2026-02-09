@@ -124,7 +124,7 @@ The sprint achieved completion of all remaining committed scope except for US 1.
 
 The Sprint 2 burndown chart shows steady progress throughout the sprint and closely follows the ideal burndown trend, indicating effective planning and execution.
 
-> *(Insert Sprint 2 burndown chart image here)*
+![Burndown_chart](/Documentation/Burndown_Charts/S2_Burndown_chart.png)
 
 ---
 
