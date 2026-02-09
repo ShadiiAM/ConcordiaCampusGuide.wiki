@@ -156,26 +156,42 @@ Based on the project requirements, the following technology stack is planned:
 - **CodeCov**: Test coverage reporting
 
 ### Library Research and Selection
+#### 1. Mapping Engine & GIS Utilities
+- Investigated: Google Maps SDK, Mapbox SDK, OpenStreetMap (osmdroid).
+- Selected: Google Maps SDK for Android (play-services-maps)
+- Justification:
+  - Familiarity & Ecosystem: Most Android developers are familiar with the Google Maps API, and it integrates seamlessly with the Google Maps Android API Utility Library (used for our GeoJSON building overlays).
+  - Data Accuracy: For a campus in Montreal, Google Maps provides superior base-map detail and reliability compared to OpenStreetMap.
+  - Cost: Mapbox has moved to a stricter "pay-per-map-load" model which could be prohibitive for a large student user base, whereas Google Maps provides a generous free tier for educational/development purposes.
 
-*To be filled with detailed research on alternative libraries*
+#### 2. UI Framework & Design System
+- Investigated: XML Layouts (Legacy), Jetpack Compose.
+- Selected: Jetpack Compose (BOM 2026.01.00)
+- Justification:
+  - Declarative Power: Our "Campus Toggle" and "Accessibility Overlay" require complex state management. Compose handles state-to-UI updates  much more efficiently than imperative XML.
+  - Material 3: We selected androidx.compose.material3 to leverage the latest Google design standards, ensuring the app looks modern and is accessible by default (e.g., easy scaling of touch targets).
+  - Future-Proofing: Google has shifted primary support to Compose; choosing it ensures we have access to the latest updates and library versions.
 
-For each major functionality, multiple library options will be researched and compared based on:
-- **Familiarity**: Team experience with the library
-- **Security**: Known vulnerabilities and security practices
-- **Update Frequency**: Active maintenance and recent releases
-- **Ease of Use**: API clarity and documentation quality
-- **Cost**: Licensing fees and usage costs
-- **Community Support**: Stack Overflow presence, GitHub stars, etc.
+#### 3. Location Services
+- Investigated: Android Framework Location API, Google Play Services Fused Location Provider.
+- Selected: Fused Location Provider (play-services-location)
+- Justification:
+  - Battery Efficiency: The Fused Location Provider manages various sensors (GPS, Wi-Fi, Cell) to find the most power-efficient way to track the user during shuttle trips.
+  - API Ease of Use: It provides a much simpler "high-level" API compared to the raw Android LocationManager, which requires significant boilerplate to handle provider switching.
 
-#### Google Maps SDK Alternatives
-*Research to be documented*
+#### 4. Concurrency & Background Processing
+- Investigated: RxJava, Kotlin Coroutines.
+- Selected: Kotlin Coroutines (kotlinx-coroutines-android)
+- Justification:
+  - Idiomatic Kotlin: Coroutines are the native way to handle concurrency in Kotlin. Since our project is 100% Kotlin, it prevents the "callback hell" associated with traditional async tasks.
+  - Lightweight: Crucial for parsing large GeoJSON building files on an IO dispatcher without freezing the UI (main) thread during campus switching.
 
-#### Firebase Alternatives
-*Research to be documented*
-
-#### Navigation Library Options
-*Research to be documented*
-
+#### 5. Data Parsing & Networking
+- Investigated: Jackson, Gson, Kotlin Serialization, org.json.
+- Selected: org.json (for GeoJSON) & Kotlin Serialization (for APIs)
+- Justification:
+  - GeoJSON Compatibility: The Google Maps Utility library expects JSONObject, making org.json the most direct path for our building data.
+  - Type Safety: We chose Kotlin Serialization for future Calendar API integration because it is type-safe and significantly faster than Gson or Jackson on Android.
 ---
 
 ## Diagram Hosting
@@ -184,5 +200,3 @@ All diagrams can be created using online tools such as:
 - [draw.io](https://draw.io)
 - [Lucidchart](https://www.lucidchart.com)
 - [PlantUML](https://plantuml.com)
-
-Links to diagrams will be provided here with public access for the instructor.
