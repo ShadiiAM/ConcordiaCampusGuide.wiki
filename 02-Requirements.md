@@ -11,12 +11,12 @@ User stories are grouped into EPICs (general features) and labeled with appropri
 
 ### View All User Stories
 
-[All User Stories](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Auser-story)
+[All User Stories](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues?q=label%3Astory)
 
 ## EPICs Overview
 
 ### EPIC 1: Explore the Campus Map
-[View Issues](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Aepic+label%3A%22EPIC+1%22)
+[View Issues](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/4)
 
 Basic campus map exploration features including:
 - Support for both SGW and Loyola campuses
@@ -26,7 +26,7 @@ Basic campus map exploration features including:
 - Building information pop-ups
 
 ### EPIC 2: Outdoor Directions
-[View Issues](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Aepic+label%3A%22EPIC+2%22)
+[View Issues](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/5)
 
 Outdoor navigation features including:
 - Building selection (tap or search)
@@ -36,7 +36,7 @@ Outdoor navigation features including:
 - Multiple transportation modes (Walk, Drive, Transit)
 
 ### EPIC 3: Shuttle Service Support
-[View Issues](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Aepic+label%3A%22EPIC+3%22)
+[View Issues](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/6)
 
 Concordia shuttle service integration including:
 - Shuttle stop locations on map
@@ -46,7 +46,7 @@ Concordia shuttle service integration including:
 - Trip planning between campuses
 
 ### EPIC 4A: Next Class Directions (Google Calendar Option)
-[View Issues](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Aepic+label%3A%22EPIC+4A%22)
+[View Issues](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/7)
 
 Google Calendar integration including:
 - Google Calendar connection
@@ -56,7 +56,7 @@ Google Calendar integration including:
 - Automatic directions generation
 
 ### EPIC 4B: Next Class Directions (Concordia API Option)
-[View Issues](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Aepic+label%3A%22EPIC+4B%22)
+[View Issues](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/8)
 
 Concordia Open Data API integration including:
 - API connection
@@ -68,7 +68,7 @@ Concordia Open Data API integration including:
 **Note**: EPICs 4A and 4B are alternative approaches. Both will be researched, but only one will be fully implemented.
 
 ### EPIC 5: Indoor Navigation
-[View Issues](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Aepic+label%3A%22EPIC+5%22)
+[View Issues](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/9)
 
 Indoor navigation features including:
 - Floor-specific indoor maps
@@ -80,7 +80,7 @@ Indoor navigation features including:
 - Cross-campus indoor navigation
 
 ### EPIC 6: Outdoor Points of Interest
-[View Issues](https://github.com/ShadiiAM/SOEN390-Project-W26/issues?q=label%3Aepic+label%3A%22EPIC+6%22)
+[View Issues](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/10)
 
 Points of interest features including:
 - Display outdoor POIs on map
