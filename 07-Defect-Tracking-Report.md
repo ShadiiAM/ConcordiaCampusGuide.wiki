@@ -68,7 +68,7 @@ Each bug report should include:
 - [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High`
 - [Screen ocasionally gets stuck and shakes when accessing building information pop up](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160)  `Low`
 - [Clicking on polygon's markers does not display the building informations](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/168)  `Medium`
-- [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169)  `Medium`
+- [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169)  `Medium` `Fixed`
 
 **Summary**:
 - Total Bugs: TBD
