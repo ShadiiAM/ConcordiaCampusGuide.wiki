@@ -23,8 +23,6 @@ While the current structure is layered, the project is designed with a future tr
 
 ## 4.2 Domain Model
 
-The domain model will illustrate the key entities and their relationships within the Campus Guide system. The class named 'Class' will be renamed to 'Lecture' because it is a reserved keyword. To be updated in the wiki.
-
 <img width="952" height="683" alt="image" src="https://github.com/user-attachments/assets/07cf6981-93f9-4719-aab4-29199c110fe1" />
 ---
 
