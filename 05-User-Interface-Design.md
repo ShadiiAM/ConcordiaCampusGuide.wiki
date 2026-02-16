@@ -135,19 +135,19 @@ Updates can be found highlighted in red and labelled as `UPDATE after meeting wi
 [Updated mockups for US 2.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%201/%5BUPDATE%5DUS-2-4_mockups.pdf)
 
 ### Sprint 3 Mockups
-[Mockups US 2.2](link)
+[Mockups US 2.2](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/US_2-2_mockups.pdf)
 
-[Mockups US 2.3](link)
+[Mockups US 2.3](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/US_2-3_mockups.pdf)
 
-[Mockups US 2.5](link)
+[Mockups US 2.5](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/US_2-5_mockups.pdf)
 
-[Mockups US 2.6](link)
+[Mockups US 2.6](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/US_2-6_mockups.pdf)
 
-[Mockups US 3.1](link)
+[Mockups US 3.1](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/US_3-1_mockups.pdf)
 
-[Mockups US 3.3](link)
+[Mockups US 3.3](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/US_3-3_mockups.pdf)
 
-[Mockups US 3.4](link)
+[Mockups US 3.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/US_3-4_mockups.pdf)
 
 
 #### Mockup Tools
