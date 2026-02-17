@@ -46,12 +46,12 @@ Each bug report should include:
 
 **Duration**: Jan 26 - Feb 8, 2026
 
-- [Old pin marker remains on SGW campus and persists across campus switches](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146)  `Medium` `Fixed`
-- [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)  `Low`
-- [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High`
-- [Screen ocasionally gets stuck and shakes when accessing building information pop up](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160)  `Low`
-- [Clicking on polygon's markers does not display the building informations](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/168)  `Medium`
-- [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169)  `Medium`
+- [Old pin marker remains on SGW campus and persists across campus switches](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146)  `Medium`  `Functionality` `Fixed`
+- [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)  `Low` `UI/UX`
+- [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High` `UI/UX`
+- [Screen ocasionally gets stuck and shakes when accessing building information pop up](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160)  `Low` `UI/UX`
+- [Clicking on polygon's markers does not display the building informations](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/168)  `Medium` `Functionality`
+- [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169)  `Medium` `Functionality`
 
 **Summary**:
 - Total Bugs: 6
@@ -64,8 +64,16 @@ Each bug report should include:
 
 ### Sprint 3 Bug Reports
 
-- [User settings does not save after closing app bug](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/173)  `Medium` `Fixed`
-- [Clicking on Map Markers creates a GoogleMaps Hyperlink Button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/179)  `Low`
+#### Original New Bugs:
+
+- [User settings does not save after closing app bug](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/173)  `Medium` `UI/UX` `Fixed`
+- [Clicking on Map Markers creates a GoogleMaps Hyperlink Button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/179)  `Low` `UI/UX`
+
+#### Bugs fixed from previous sprint(s):
+
+- [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)  `Low` `UI/UX` `Fixed`
+- [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High` `UI/UX` `Fixed`
+- [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169)  `Medium` `Functionality` `Fixed`
 
 
 
