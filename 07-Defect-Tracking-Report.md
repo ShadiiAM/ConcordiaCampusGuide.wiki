@@ -168,8 +168,8 @@ Defects by Status
 
 | Status | Count |
 | ------------- | ------------- |
-| Total Defects | 6 |
-| Open Defects  | 4 |
+| Total Defects | 8 |
+| Open Defects  | 6 |
 | Fixed Defects | 2 |
 | Reoppened Defects | 0 |
 | Closed Defects | 2 |
@@ -182,7 +182,7 @@ Defects by Severity
 | Critical | 0 |
 | High  | 1 |
 | Medium | 3 |
-| Low  | 2 |
+| Low  | 4 |
 
 ### Bug Trends
 
