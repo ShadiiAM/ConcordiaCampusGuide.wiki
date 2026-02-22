@@ -376,7 +376,28 @@ Overall Coverage: 92.8 %
                                                                                                                                                                                                                                        
   Expected Results: Profile menu is accessible from account icon in all pages, settings page displays correctly with all options                                                                                                                     
                                                                                                                                                                                                                                         
-  ---                                                                                                                                                                                                                                   
+  ---
+  US-1.8: Accessible Bottom Search Button
+                                                                                                                                                                                                                                        
+  ![AT 9 GIF, US 1 8](https://github.com/user-attachments/assets/c65fd1b9-350f-4c1d-b92e-6a190e54c6bb)           
+                                                                                                                                                                                                                             
+  Test File: AccessibilityButtonUITest.kt                                                                                                                                                                                                 
+                                                                                                                                                                                                                                        
+  Test Steps:                                                                                                                                                                                                                           
+  1. Launch main activity                                                                                                                                                                                                               
+  2. Wait for the app to load                                                                                                                                                                      
+  3. Click on the Accessibility bottom search button                                                                                                                                                                                              
+  4. Confirm the search bar is now focused
+  5. Type in the search bar
+  6. Click on toggle controls
+  7. Zoom in on the map  
+  8. Zoom out of the map
+  9. Move right and left using buttons on map
+  10. Accessible search button still visible and in place.
+                                                                                                                                                                                                                                       
+  Expected Results: Bottom Search button connects to top search bar and is maintained despite map movement or zooms                                                                                                                     
+                                                                                                                                                                                                                                        
+  ---                                                                                                                                                                                                                                              
   US-1.10: Implement Text Accessibility Features                                                                                                                                                                                        
                                                                                                                                                                                                                                         
    
