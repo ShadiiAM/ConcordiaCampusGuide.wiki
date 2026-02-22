@@ -345,21 +345,36 @@ Overall Coverage: 92.8 %
   ---                                                                                                                                                                                                                                   
   US-1.7: Access Profile Menu from Search Bar                                                                                                                                                                                           
                                                                                                                                                                                                                                         
-  ![us-1 7-profile-menu-access](https://github.com/user-attachments/assets/9a19e163-1075-4a6c-b588-3cf52f35e0cf)                                                                                                                                                   
+  ![AT 6 GIF, US 1 7](https://github.com/user-attachments/assets/664fe060-d21c-45f0-b150-fde0c2ebe1a9)                                                                                                                                               
                                                                                                                                                                                                                                         
   Test File: ProfileMenuAccessUITest.kt                                                                                                                                                                                                 
                                                                                                                                                                                                                                         
   Test Steps:                                                                                                                                                                                                                           
   1. Launch main activity                                                                                                                                                                                                               
-  2. Wait for app to load (2 seconds)                                                                                                                                                                                                   
-  3. Verify account icon (A) is visible in top bar using Compose Test                                                                                                                                                                   
-  4. Click account icon using Compose Test                                                                                                                                                                                              
-  5. Wait for profile screen to load and display (5 seconds)                                                                                                                                                                            
-  6. Verify user settings page opens                                                                                                                                                                                                    
-  7. Verify settings page displays correctly                                                                                                                                                                                            
-  8. Verify profile options are present (Accessibility, other settings)                                                                                                                                                                 
-                                                                                                                                                                                                                                        
-  Expected Results: Profile menu is accessible from account icon, settings page displays correctly with all options                                                                                                                     
+  2. Wait for app to load                                                                                                                                                                                                  
+  3. Verify account icon (A) is visible in top bar                                                                                                                                                                 
+  4. Click the account icon                                                                                                                                                                                              
+  5. Wait for the profile screen to load and display                                                                                                                                                              
+  6. Verify the user settings page opens                                                                                                                                                                                                    
+  7. Verify the settings page displays correctly                                                                                                                                                                                            
+  8. Verify profile options are present (Accessibility, other settings)     
+  9. Click go back
+  10. Confirm user goes back to originating screen (Maps)
+  11. Click on the Directions button
+  12. Wait for the directions screen to load
+  13. Click on the Profile button from the search bar in the directions screen.
+  14. Wait for the profile screen to load and display                                                                                                                                                              
+  15. Verify the user settings page opens                                                                                                                                                                                                    
+  16. Verify the settings page displays correctly                                                                                                                                                                                            
+  17. Verify profile options are present (Accessibility, other settings)     
+  18. Click go back
+  19. Confirm user goes back to originating screen (Directions)
+  20. Click on the Calendar button
+  21. Wait for the Calendar screen to load
+  22. Click on the Profile button from the search bar in the Calendar screen. 
+  23. Confirm the profile setting page loads correctly 
+                                                                                                                                                                                                                                       
+  Expected Results: Profile menu is accessible from account icon in all pages, settings page displays correctly with all options                                                                                                                     
                                                                                                                                                                                                                                         
   ---                                                                                                                                                                                                                                   
   US-1.10: Implement Text Accessibility Features                                                                                                                                                                                        
