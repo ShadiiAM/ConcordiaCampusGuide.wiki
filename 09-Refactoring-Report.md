@@ -60,7 +60,7 @@ for improved readability and testability.
 
 | Refactoring Type | Reason | Commit Link |
 |-----------------|--------|-------------|
-| TBD | TBD | TBD |
+| Activity to Compose Migration | Move all `MapsActivity` functionality into `MapScreen` to standardize compose | [Moved over functionality from MapsActivity to MapScreen](https://github.com/ShadiiAM/ConcordiaCampusGuide/commit/0ab0dec116d2b19a944e335845b90bee72843ee9) |
 
 ---
 
