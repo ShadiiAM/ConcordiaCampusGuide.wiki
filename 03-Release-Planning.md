@@ -204,6 +204,8 @@ The Sprint 2 retrospective was based on two team meetings held during the sprint
 
 *To be filled after Sprint 3 completion*
 
+[Sprint 3 retrospective](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Retrospectives/The%20Null%20Pointers%20Retrospective%203%20-%2021-02-2026.pdf)
+
 ---
 
 ### Sprint 4 Summary
