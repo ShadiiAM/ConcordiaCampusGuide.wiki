@@ -151,12 +151,6 @@ Updates can be found highlighted in red and labelled as `UPDATE after meeting wi
 
 [Mockups US 3.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/US_3-4_mockups.pdf)
 
-
-#### Mockup Tools
-
-Mockups will be created using:
-- Figma
-
 ### Product Owner Feedback
 
 #### Feedback Round 1
@@ -175,6 +169,28 @@ Updates can be found highlighted in red and labelled as `UPDATE after meeting wi
 [Updated mockups for 3.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/%5BUPDATE%5DUS_3-4_mockups.pdf)
 
 [Updated mockups for map ui](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/%5BUPDATE%5DmapUI_mockup.pdf)
+
+### Sprint 4 Mockups
+
+US-2.7 — Show step-by-step direction instructions
+
+US-4B.1 - Connect to Concordia Open Data API
+
+US-4B.2 - Allow the user to configure which courses to track
+
+US-4B.3 - Retrieve schedules and classroom locations for tracked courses
+
+US-4B.4 - Determine the next class based on current time
+
+US-4B.5 - Resolve classroom/building location to a campus destination
+
+### Product Owner Feedback
+
+#### Feedback Round 1
+- US-4B.1: Error message should be more general to not alarm user. Change error message to: 'App not responding. Please try again in a few minutes'
+- US-4B.3: Increase contrast on class cards for better readability.
+
+#### Updates Based on Feedback
 
 ---
 
