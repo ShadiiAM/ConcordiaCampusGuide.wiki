@@ -194,7 +194,7 @@ The Sprint 2 retrospective was based on two team meetings held during the sprint
 
 ## Release 2
 
-### Sprint 3 Summary
+# Sprint 3 Summary
 
 *To be filled during Sprint 3*
 
@@ -202,7 +202,55 @@ The Sprint 2 retrospective was based on two team meetings held during the sprint
 
 ### Sprint 3 Retrospective
 
-*To be filled after Sprint 3 completion*
+This sprint has been an overall rough time for the entire team. There has been a lack of communication, a lack of contribution, and time available for all members all around. The team acknowledges that we are behind schedule and aims to improve in future sprints to fix that.
+
+---
+
+## What Went Well (Keep Doing)
+
+- Documentation has gone well (for what work was done) and better than previous sprints. The wiki was updated regularly to match the current changes in the repo.
+- PR reviews are generally more professional and comprehensive now.
+- More than one person has access to the burndown chart generation now. This helps if someone is unavailable at the time needed to generate the burndown chart
+
+---
+
+## What We Should Improve (Start Doing)
+
+- Our Team is behind in progress. Exams and other projects have occupied most of the team members resulting in the team being behind the original schedule.
+- Lack of team coordination was an issue this sprint. Lack of communication in team channels.
+- PR review times need to be improved and made faster
+
+---
+
+## What We Should Stop Doing
+
+- Making multiple PRs without waiting for the previous PR to be approved and merged.
+- Taking long to approve or review PRs
+
+---
+
+## What We Should Do More Of
+
+- More work and testing are needed.
+- Update the wiki and documentation regularly after each update to the repo.
+
+---
+
+## What We Should Do Less Of
+
+- Less delay in responding to messages or updates in team communication channels
+- Less postponing of tasks until close to sprint deadlines.
+
+---
+
+## Action Items for the Next Sprint
+
+- More work overall for the team.
+- Increase communication by holding more meetings.
+- Discuss Plans to overcome the gap between our ideal burndown and current burndown.
+
+---
+
 
 [Sprint 3 retrospective](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Retrospectives/The%20Null%20Pointers%20Retrospective%203%20-%2021-02-2026.pdf)
 
