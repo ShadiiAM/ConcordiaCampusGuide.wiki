@@ -85,6 +85,7 @@ Many buttons are made available in the lower third of the screen to be more acce
 ## 5.3 Mockups
 
 UI mockups will be created for each user story planned for implementation in each sprint.
+[Link to view mockups per user story](https://docs.google.com/document/d/1GA44DJPIYCXBX2jeQEdbxUXoSRegnxfR7TmzFkSu0ms/edit?usp=sharing)
 
 ### Requirements for Mockups
 
