@@ -166,7 +166,9 @@ Coming after February 8th 2026
 Updates can be found highlighted in red and labelled as `UPDATE after meeting with PO`.
 
 [Updated mockups for 3.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/%5BUPDATE%5DUS_3-4_mockups.pdf)
+
 [Updated mockups for map ui](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%202/%5BUPDATE%5DmapUI_mockup.pdf)
+
 ---
 
 ## Design Guidelines
