@@ -160,7 +160,14 @@ Mockups will be created using:
 ### Product Owner Feedback
 
 #### Feedback Round 1
-Coming after February 8th 2026
+
+All updates pertain to US-3.4 — Get directions to a shuttle stop
+- When ‘walk’ travel mode is picked, the blue line to show the directions should be on the side of the street to indicate use of the sidewalk
+- Error message should be more user friendly/less intimidating and prompts users to check their internet connection before trying again. 
+- Remove all building pins from the map screen to avoid overcluttering. Building pin will appear if the user taps on a building overlay or searches for a building.
+  1. On tap of building overlay or building search, the according building information popup will appear
+  2. Closing the information popup will make the building pin retract and the map will be blank again
+
 
 #### Updates Based on Feedback
 Updates can be found highlighted in red and labelled as `UPDATE after meeting with PO`.
