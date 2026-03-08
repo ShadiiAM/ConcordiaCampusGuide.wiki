@@ -91,7 +91,7 @@ The following metrics are measured using SonarQube/SonarCloud:
 | Technical Debt | 0.5% | <5% | PASS |
 | Security Vulnerabilities | 0 | 0 | PASS |
 | Code Smells | 48 | <100 | PASS |
-| Convention Violations |  | <50 |  |
+| Convention Violations | 63 | <50 | FAIL |
 
 #### Key Findings
 
