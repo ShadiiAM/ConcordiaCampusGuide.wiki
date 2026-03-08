@@ -87,14 +87,27 @@ The following metrics are measured using SonarQube/SonarCloud:
 | Lines of Code | 5493 | N/A | - |
 | Code Duplication | 0% | <3% | PASS |
 | Comment Density | 6.2% | >10% | FAIL |
-| Cyclomatic Complexity | TBD | <10 avg | TBD |
+| Cyclomatic Complexity | 3.52 avg | <10 avg | PASS |
 | Technical Debt | 0.5% | <5% | PASS |
 | Security Vulnerabilities | 0 | 0 | PASS |
 | Code Smells | 48 | <100 | PASS |
-| Convention Violations | TBD | <50 | TBD |
+| Convention Violations |  | <50 |  |
 
-#### Actions Taken
-*To be documented*
+#### Key Findings
+
+1. **Comment Density is below target (6.4% vs >10%).** Most files have little to no comments. UI composables (`AccessibleText.kt`, `ColorFilterOverlay.kt`, `NavigationBar.kt`, `MapScreen.kt`, `CalendarScreen.kt`) have almost zero documentation.
+2. **14 functions exceed Cognitive Complexity > 10 (very high complexity).** The worst offenders are `ConcordiaCampusGuideApp` (CC=33), `BuildingDetailsBottomSheet()` (CC=58), `CompactHoursDisplay(hours: String)` (CC=44), `HoursLine(line: String, currentTime: CurrentTime)` (CC=35), and `BuildingAutocompleteField()` (CC=20). These are mainly driven by a high ammount of nesting. Functions extraction would be needed. However, the overall average of 3.52 is well within target.
+3. **Zero code duplication and zero security vulnerabilities** indicate solid structural hygiene and safe coding practices for the current sprint.
+4. **Technical debt is very low (0.5%)**, with all code smells estimated at only a day of remediation.
+
+#### Actions Taken or Planned
+
+- **[Planned] Increase comment density to meet >10% target.** Add comments to all public classes, functions, and composables — prioritizing UI composables: `AccessibleText.kt`, `ColorFilterOverlay.kt`, `NavigationBar.kt`, `MapScreen.kt`, `CalendarScreen.kt`.
+- **[Planned] Refactor high-complexity functions.** This can be done trough function extraction in most cases.
+- **[Ongoing] Newly implemented feature have higher comment density. The "Directions" folder being a good exemple of it. 
+- **[Ongoing] Maintain zero duplication, zero security vulnerabilities, and low technical debt** through continued code review practices.
+
+---
 
 ---
 
