@@ -116,7 +116,83 @@ If the application uses a database to persist data, an Entity-Relationship diagr
 - [Software Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
 - [Security Patterns](https://en.wikipedia.org/wiki/Security_pattern)
 
+ ### Release 2
+
+  Between Sprint 3 and Sprint 4, several new patterns were introduced and existing ones were extended.
+
+  
+
+  #### 1. Extract Class (Fowler) — PR #198
+
+  `MapScreen` was getting too large. All shuttle logic (stop retrieval, operational checks, next departure) got pulled out into its own class: `ShuttleTracker.kt`.
+
+  `ShuttleTracker` takes a `ShuttleDataSource` via constructor. `MapScreen` just calls its methods.
+
+  
+
+  #### 2. Strategy Pattern — extended — PR #198
+
+  `ShuttleDataSource` is a `fun interface` with one method: `getShuttleStops()`.
+  `StaticShuttleDataSource` is used in production.
+  In tests, a lambda is injected instead — `ShuttleTracker` doesn't change.
+
+  This extended the Strategy already used in Release 1 for `GeoJsonStyleMapper`, now applied to the shuttle data layer as well.
+
+  
+
+  #### 3. Introduce Parameter Object (Fowler) — PR #198
+
+  Stop fields (id, name, campus, latLng, description) were being passed around individually.
+  They got grouped into a single `ShuttleStop` data class.
+
+  
+
+  #### 4. Factory Pattern — extended — PR #198
+
+  `ShuttleMarkerFactory` was added as a Kotlin `object` (Factory + Singleton).
+  It renders blue rounded-rectangle shuttle stop markers with a downward triangle tip using Canvas/Paint.
+  This reused the same pattern as `MarkerIconFactory` from Release 1, but produces visually distinct shuttle markers.
+
+  
+
+  #### 5. Repository Pattern — PR #175, extended in PR #197
+
+  `DirectionsRepository` is an interface. `GoogleRoutesRepository` implements it — handles HTTP calls, JSON parsing, and errors.
+  The UI only depends on the interface.
+
+  In Sprint 4 (PR #197), `GoogleRoutesRepository` was extended to support TRANSIT mode and better JSON parsing for cross-campus routes. The interface stayed exactly the same.
+
+ 
+
+  #### 6. Singleton Pattern — extended — PR #203
+
+  `ShuttleSchedule` was added as a Kotlin `object`.
+  It holds the full Winter 2026 timetable (Mon–Thu and Friday) for SGW and Loyola.
+  Loaded once, reused everywhere.
+
+  
+
+  #### 7. Sealed Class State Machine — PR #175
+
+  `DirectionsStep` is a sealed class with four subtypes:
+  `PickDestination` → `ConfirmDestination` → `PlanRoute` → `ShowingRoute`
+
+  Kotlin forces you to handle every case in a `when` block — no missing states at runtime.
+
+  ---
+
+  #### How Patterns Grew Sprint by Sprint
+
+   | Sprint | Patterns Added | PRs |                                                                                                                                                                                                     
+  |--------|---------------|-----|                                                                                                                                                                                                      
+  | Sprint 1 | None — everything in `MapsActivity` | — |
+  | Sprint 2 | Factory, Adapter, Strategy, Singleton, Observer | #125, #142 |                                                                                                                                                           
+  | Sprint 3 | Repository, Sealed Class State Machine, Activity→Compose refactor | #175 |                                                                                                                                               
+  | Sprint 4 | Extract Class, Strategy (shuttle), Factory extended, Parameter Object, Singleton (schedule), Repository extended, Utility object | #197, #198, #203 |
+
+
 ---
+
 
 ## 4.7 External Libraries
 
