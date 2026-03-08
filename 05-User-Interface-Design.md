@@ -172,6 +172,8 @@ Updates can be found highlighted in red and labelled as `UPDATE after meeting wi
 
 ### Sprint 4 Mockups
 
+Please view google doc listed above for detailed mockups per user story.
+
 US-2.7 — Show step-by-step direction instructions
 
 US-4B.1 - Connect to Concordia Open Data API
@@ -191,6 +193,31 @@ US-4B.5 - Resolve classroom/building location to a campus destination
 - US-4B.3: Increase contrast on class cards for better readability.
 
 #### Updates Based on Feedback
+- Updates have been added to google doc and are labelled and bookmarked under their corresponding user story
+
+### Sprint 5&6 Mockups
+
+Please view google doc listed above for detailed mockups per user story.
+
+- US-5.1 - View an indoor floor map for a building
+- US-5.2 - Locate and select rooms on an indoor map (start and destination)
+- US-5.3 - Show the shortest indoor path on the same floor
+- US-5.4 - Provide accessible indoor routing (disability-friendly)
+- US-5.5 - Highlight indoor points of interest (POIs)
+- US-5.6 - Show indoor directions between floors
+- US-5.7 - Support indoor-to-indoor navigation across campuses (SGW <-> Loyola)
+- US-6.1 - View outdoor POIs on the map
+- US-6.2 - Filter POIs by category
+- US-6.4 - View details for a selected POI
+- US-6.5 - Get directions to a selected POI
+
+### Product Owner Feedback
+
+#### Feedback Round 1
+- To be added after meeting with PO (08/03)
+
+#### Updates Based on Feedback
+- To be added after meeting with PO (08/03)
 
 ---
 
