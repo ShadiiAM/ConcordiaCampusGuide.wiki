@@ -104,7 +104,7 @@ The following metrics are measured using SonarQube/SonarCloud:
 
 - **[Planned] Increase comment density to meet >10% target.** Add comments to all public classes, functions, and composables — prioritizing UI composables: `AccessibleText.kt`, `ColorFilterOverlay.kt`, `NavigationBar.kt`, `MapScreen.kt`, `CalendarScreen.kt`.
 - **[Planned] Refactor high-complexity functions.** This can be done trough function extraction in most cases.
-- **[Ongoing] Newly implemented feature have higher comment density. The "Directions" folder being a good exemple of it. 
+- **[Ongoing]** Newly implemented feature have higher comment density. The "Directions" folder being a good exemple of it. 
 - **[Ongoing] Maintain zero duplication, zero security vulnerabilities, and low technical debt** through continued code review practices.
 
 ---
