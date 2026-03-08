@@ -302,7 +302,234 @@ Major test suite expansion adding `TEST_SUMMARY.md` documentation and comprehens
 
 ### Top 5 Pull Requests - Release 2
 
-*To be filled with the most extensive and in-depth code reviews*
+#### PR #197: feat: Add cross-campus routing between SGW and Loyola (US-2.5)
+**Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/197](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/197)
+
+**Overview:**  
+This PR implements cross-campus routing between SGW and Loyola with automatic detection, clear UI indicators, and improved error handling. It introduces a dedicated utility layer for cross-campus detection/validation, improves route parsing (including TRANSIT support), and adds both unit tests and E2E tests to validate behavior end-to-end.
+
+**Key Issues Discussed**:
+1. **Issue: Cross-campus detection accuracy**
+   - **Problem:** Automatic detection must be correct to avoid false “cross-campus route” labeling.
+   - **Discussion:**
+     - Must correctly classify origin/destination campuses
+     - Needs validation logic to prevent inconsistent UI state
+   - **Resolution:** Added `CrossCampusUtils` with dedicated validation + unit tests
+   - **Priority:** High - Core routing correctness
+
+2. **Issue: UX for routing failures**
+   - **Problem:** Drive/Walk may fail for cross-campus scenarios; users need actionable guidance.
+   - **Discussion:**
+     - Better errors reduce confusion and improve usability
+     - Suggesting TRANSIT is a strong fallback in many cases
+   - **Resolution:** Added smart error messages + UI messaging updates
+   - **Priority:** High - User experience
+
+3. **Issue: Regression risk in map/routing flows**
+   - **Problem:** Routing flows are prone to silent breakage with UI refactors.
+   - **Discussion:**
+     - Unit tests validate business rules
+     - E2E tests validate real user journeys
+   - **Resolution:** Added E2E coverage (`CrossCampusRoutingE2ETest`) + unit tests
+   - **Priority:** High - Stability
+
+4. **Issue: Manual toggle removal**
+   - **Problem:** Manual cross-campus toggles can add confusion and extra steps.
+   - **Discussion:**
+     - Automatic behavior reduces cognitive load
+     - Must still keep behavior transparent via UI indicators
+   - **Resolution:** Removed manual toggle, added visual badge/indicators
+   - **Priority:** Medium - UX simplification
+
+**Reviewers**:
+- hossamgasser
+- hossamaldin
+- SamuelVachon
+
+**Outcome**:
+**Approved and Merged**: Strong feature addition with clean separation of concerns and robust automated testing.
+
+---
+
+#### PR #198: feat: Add shuttle stop markers on the map (US-3.1)
+**Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/198](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/198)
+
+**Overview:**  
+This PR adds shuttle stop markers on the map for both campuses, including a custom marker factory and a stop info dialog. It also introduces a dedicated shuttle domain layer (`ShuttleTracker`) and a Strategy-based data source design to support future API-backed shuttle data. Includes both unit tests and instrumented UI/E2E tests.
+
+**Key Issues Discussed**:
+1. **Issue: Keeping MapScreen maintainable**
+   - **Problem:** Adding shuttle logic directly into MapScreen risks making it too complex.
+   - **Discussion:**
+     - Domain logic should be extracted to keep UI lean
+     - Improves testability and readability
+   - **Resolution:** Introduced `ShuttleTracker` via Extract Class refactoring
+   - **Priority:** High - Maintainability
+
+2. **Issue: Future-proofing shuttle data**
+   - **Problem:** Static data is OK now, but a live API may be needed later.
+   - **Discussion:**
+     - Strategy pattern enables swapping implementations without changing domain logic
+   - **Resolution:** Added `ShuttleDataSource` interface + `StaticShuttleDataSource`
+   - **Priority:** Medium - Architecture flexibility
+
+3. **Issue: Visual clarity of shuttle markers**
+   - **Problem:** Shuttle markers must be visually distinct from building POIs.
+   - **Discussion:**
+     - Consistency with existing marker patterns helps UI coherence
+   - **Resolution:** Added `ShuttleMarkerFactory` with distinct styling
+   - **Priority:** Medium - UX clarity
+
+4. **Issue: Testing map-based interactions**
+   - **Problem:** Map interactions are difficult to validate without instrumentation.
+   - **Discussion:**
+     - Unit tests cover business logic
+     - E2E tests validate UI behavior without GPS dependency
+   - **Resolution:** Added unit + E2E tests for shuttle marker behaviors
+   - **Priority:** High - Regression prevention
+
+**Reviewers**:
+- adamoug
+- PenguKev
+
+**Outcome**:
+**Approved and Merged**: Well-architected feature with strong test strategy and clear UI differentiation.
+
+---
+
+#### PR #199: 2.7 directions display
+**Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/199](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/199)
+
+**Overview:**  
+This PR implements step-by-step directions instructions with a collapsible panel and structured state management. It applies multiple design patterns (Composite, Strategy, Singleton via object) and includes extensive testing: 32 JVM unit tests and 14 instrumented E2E tests.
+
+**Key Issues Discussed**:
+1. **Issue: UI state separation**
+   - **Problem:** Directions flow has multiple modes (search vs instructions) that can conflict.
+   - **Discussion:**
+     - Separate state variables reduce coupling and bugs
+   - **Resolution:** Refactored state into dedicated vars for instructions flow
+   - **Priority:** High - UX correctness
+
+2. **Issue: Extensible rendering of instruction steps**
+   - **Problem:** Different instruction types require different icons/behaviors.
+   - **Discussion:**
+     - Strategy approach reduces branching complexity
+   - **Resolution:** Implemented `directionIconFor` strategy logic
+   - **Priority:** Medium - Extensibility
+
+3. **Issue: Testing realistic user journeys**
+   - **Problem:** Directions features regress easily when UI changes.
+   - **Discussion:**
+     - Unit tests validate state transitions and edge cases
+     - E2E tests validate full flows
+   - **Resolution:** Added both unit + E2E tests with broad coverage
+   - **Priority:** High - Stability
+
+4. **Issue: Graceful handling of missing route values**
+   - **Problem:** Not all route data is always present.
+   - **Discussion:**
+     - Must avoid crashes and show appropriate messaging
+   - **Resolution:** Logic + tests cover missing value scenarios
+   - **Priority:** High - Reliability
+
+**Reviewers**:
+- adamoug
+- ShadiiAM
+
+**Outcome**:
+**Approved and Merged**: High-quality implementation with unusually strong automated test coverage for a UI-heavy feature.
+
+---
+
+#### PR #192: US-2.2 Building Autocomplete for Search and Routing
+**Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/192](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/192)
+
+**Overview:**  
+This PR adds autocomplete suggestions to the top search bar and route panel (From/To), enabling fast building lookup and routing setup. It introduces a reusable autocomplete field component and a building data model supporting both SGW and Loyola.
+
+**Key Issues Discussed**:
+1. **Issue: Relevance of suggestions**
+   - **Problem:** Suggestions must be filtered appropriately (campus-aware) to avoid noise.
+   - **Discussion:**
+     - Default campus filtering improves usability
+     - Cross-campus options should still be supported
+   - **Resolution:** Implemented campus filtering logic with cross-campus support
+   - **Priority:** High - UX correctness
+
+2. **Issue: Component reuse and consistency**
+   - **Problem:** Duplicate autocomplete implementations lead to inconsistent behavior.
+   - **Discussion:**
+     - Reusable composable reduces drift and improves maintainability
+   - **Resolution:** Added `BuildingAutocompleteField` for shared use
+   - **Priority:** Medium - Maintainability
+
+3. **Issue: Data model centralization**
+   - **Problem:** Building data should be centralized and easy to update.
+   - **Discussion:**
+     - Having one authoritative model reduces bugs
+   - **Resolution:** Added `CampusBuilding` model for SGW + Loyola buildings
+   - **Priority:** Medium - Long-term correctness
+
+4. **Issue: Selection-to-routing flow**
+   - **Problem:** Selecting a building should naturally connect to routing.
+   - **Discussion:**
+     - Pre-filling destination reduces friction
+   - **Resolution:** Selection drops a pin, zooms, and pre-fills To: destination
+   - **Priority:** Medium - UX improvement
+
+**Reviewers**:
+- Ren-cc
+- Tropometrie
+
+**Outcome**:
+**Approved and Merged**: Significant usability improvement that reduces friction across search and routing.
+
+---
+
+#### PR #203: [US-3.2]-Add shuttle schedule and next departure info
+**Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/203](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/203)
+
+**Overview:**  
+This PR implements shuttle schedule functionality and next-departure logic. It adds a full Winter 2026 shuttle timetable, updates shuttle UI components to show the next shuttle departure time, adds a dialog for viewing the full schedule, and includes unit tests validating schedule logic and edge cases.
+
+**Key Issues Discussed**:
+1. **Issue: Time-based edge cases**
+   - **Problem:** “No more shuttles today” must be handled cleanly.
+   - **Discussion:**
+     - End-of-day logic is a common source of bugs
+     - Next-day fallback is required for correct UX
+   - **Resolution:** Added `nextDepartureNextDay()` fallback logic
+   - **Priority:** High - Correctness
+
+2. **Issue: Consistency of campus-specific next departure**
+   - **Problem:** Next departure differs depending on campus (SGW vs Loyola).
+   - **Discussion:**
+     - Needs consistent selection logic across UI and tracker
+   - **Resolution:** Implemented `getNextShuttleForCampus()` behavior in tracker
+   - **Priority:** High - Feature correctness
+
+3. **Issue: UI discoverability**
+   - **Problem:** Users need quick “next departure” plus full schedule access.
+   - **Discussion:**
+     - Quick info supports immediate decisions
+     - Full schedule supports planning
+   - **Resolution:** Added next departure display + “View full schedule” button and dialog
+   - **Priority:** Medium - UX
+
+4. **Issue: Tests for schedule correctness**
+   - **Problem:** Schedule logic is easy to break when data/time logic changes.
+   - **Discussion:**
+     - Unit tests should lock in expected behavior
+   - **Resolution:** Added `ShuttleScheduleTest`
+   - **Priority:** High - Regression prevention
+
+**Reviewers**:
+- adamoug
+- abdeljalilsennaoui
+
+**Outcome**:
+**Approved and Merged**: Completes shuttle functionality with reliable time-based logic and user-friendly schedule UI.
 
 ---
 
