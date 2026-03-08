@@ -58,27 +58,7 @@ The following metrics are measured using SonarQube/SonarCloud:
 
 ---
 
-### Sprint 3
-
-#### Quality Metrics - Sprint 3
-
-| Metric | Value | Target | Status |
-|--------|-------|--------|--------|
-| Lines of Code | TBD | N/A | - |
-| Code Duplication | TBD | <3% | TBD |
-| Comment Density | TBD | >10% | TBD |
-| Cyclomatic Complexity | TBD | <10 avg | TBD |
-| Technical Debt | TBD | <5% | TBD |
-| Security Vulnerabilities | TBD | 0 | TBD |
-| Code Smells | TBD | <100 | TBD |
-| Convention Violations | TBD | <50 | TBD |
-
-#### Actions Taken
-*To be documented*
-
----
-
-### Sprint 4
+### Sprint 3 and 4
 
 #### Quality Metrics - Sprint 4
 
