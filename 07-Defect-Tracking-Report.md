@@ -183,11 +183,11 @@ Defects by Status
 
 | Status | Count |
 | ------------- | ------------- |
-| Total Defects | 8 |
-| Open Defects  | 6 |
-| Fixed Defects | 2 |
+| Total Defects | 11 |
+| Open Defects  | 4 |
+| Fixed Defects | 7 |
 | Reoppened Defects | 0 |
-| Closed Defects | 2 |
+| Closed Defects | 7 |
 | Won't Fix | 0 |
 
 Defects by Severity
@@ -196,8 +196,16 @@ Defects by Severity
 | ------------- | ------------- |
 | Critical | 0 |
 | High  | 1 |
-| Medium | 3 |
-| Low  | 4 |
+| Medium | 5 |
+| Low  | 5 |
+
+Defect by category
+
+| Type | Count |
+| ------------- | ------------- |
+| UI/UX | 7 |
+| Functionality| 3 |
+| Both | 1 |
 
 ### Bug Trends
 
