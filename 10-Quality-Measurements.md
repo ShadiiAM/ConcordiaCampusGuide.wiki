@@ -84,13 +84,13 @@ The following metrics are measured using SonarQube/SonarCloud:
 
 | Metric | Value | Target | Status |
 |--------|-------|--------|--------|
-| Lines of Code | TBD | N/A | - |
-| Code Duplication | TBD | <3% | TBD |
-| Comment Density | TBD | >10% | TBD |
+| Lines of Code | 5493 | N/A | - |
+| Code Duplication | 0% | <3% | PASS |
+| Comment Density | 6.2% | >10% | FAIL |
 | Cyclomatic Complexity | TBD | <10 avg | TBD |
-| Technical Debt | TBD | <5% | TBD |
-| Security Vulnerabilities | TBD | 0 | TBD |
-| Code Smells | TBD | <100 | TBD |
+| Technical Debt | 0.5% | <5% | PASS |
+| Security Vulnerabilities | 0 | 0 | PASS |
+| Code Smells | 48 | <100 | PASS |
 | Convention Violations | TBD | <50 | TBD |
 
 #### Actions Taken
