@@ -72,7 +72,9 @@ for improved readability and testability.
 
 | Refactoring Type | Reason | Commit Link |
 |-----------------|--------|-------------|
-| TBD | TBD | TBD |
+| Extract Class | needed to expose class values for U.S. 3.2 | [feat: Add shuttle stop markers on the map (US-3.1)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/198)|
+|Extract Method| Removes a cross-campus toggle and allow the app hand is scenario automatically|[feat: Add cross-campus routing between SGW and Loyola (US-2.5)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/197)|
+|Add Parameter| Added travelMode to RouteRequest to get transit details|[Transportation mode selection for directions (US-2.6)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/196)|
 
 ---
 
