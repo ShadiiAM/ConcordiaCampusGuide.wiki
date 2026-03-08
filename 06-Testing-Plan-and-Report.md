@@ -441,6 +441,13 @@ Overall Coverage: 92.8 %
                                                                                                                                                                                                                                         
   To be added  
 
+  ---
+  Screen Readers Accessibility test
+
+[![Screen Readers test](https://www.adshot.io/wp-content/uploads/2020/04/3.jpg)](https://www.youtube.com/watch?v=2a1mOusoqE4)
+
+
+
 ## 6.5 Usability Testing
 
 ### 6.5.1 Metrics
