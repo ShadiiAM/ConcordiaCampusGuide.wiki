@@ -73,11 +73,14 @@ for improved readability and testability.
 | Refactoring Type | Reason | Commit Link |
 |-----------------|--------|-------------|
 | Extract Method | Removes a cross-campus toggle and allows the app to handle the scenario automatically | [feat: Add cross-campus routing between SGW and Loyola (US-2.5)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/197) |
-| Add Parameter | Added `travelMode` to `RouteRequest` to get transit details | [Transportation mode selection for directions (US-2.6)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/196) |
+| Add Parameter | Added `travelMode` to `RouteRequest` to get the transit details | [Transportation mode selection for directions (US-2.6)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/196) |
+| Extract Method | Extracted the `directionIconFor()` private function to map navigation instruction strings to direction arrow icons, removing inlie conditional logic from the composable | [ directions display (US-2.7)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/199) |
+| Move Method | Moved the `showStepDetails` state into `DirectionsTopBar` so the step panel visibility is scoped locally not by `MapScreen` | [ directions display (US-2.7)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/199) |
 | Extract Class | Needed to expose class values for US-3.1 | [feat: Add shuttle stop markers on the map (US-3.1)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/198) |
 | Extract Class | Extracted `ShuttleSchedule` as a single entry point for all schedule queries so callers never need to know which list to pick (Mon–Thu vs Friday, SGW vs Loyola) | [feat: Add shuttle schedule and next departure info (US-3.2)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/203) |
 | Introduce Parameter Object | Wrapped raw `(hour, minute)` pair into an immutable `DepartureTime` data class with `localTime` and `toString()`, eliminating type-unsafe int pairs | [feat: Add shuttle schedule and next departure info (US-3.2)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/203) |
-| Seam for Testing | Made `now` parameter injectable in `nextDeparture(campus, now)` so unit tests are time-independent without mocking a system clock | [feat: Add shuttle schedule and next departure info (US-3.2)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/203) |
+| Seam for Testing | Made `now` parameter injectable in `nextDeparture(campus, now)` so unit tests are time-independent and isn't mocking a system clock | [feat: Add shuttle schedule and next departure info (US-3.2)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/203) |
+
 ---
 
 ## Sprint 5
