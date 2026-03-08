@@ -86,7 +86,7 @@ This PR implements comprehensive building information functionality, including a
      - Flexibility vs robustness trade-off
      - Allows partial data without crashes
      - May lead to excessive null checks in UI code
-   - **Resolution:** ✅ Approved - Nullable design appropriate for incomplete building data
+   - **Resolution:** Approved - Nullable design appropriate for incomplete building data
    - **Priority:** N/A - Design decision accepted
 
 2. **Issue: UI Component Complexity**
@@ -113,7 +113,7 @@ This PR implements comprehensive building information functionality, including a
      - Good practice: combines related functionality
      - Risk: harder to revert if issues arise
      - Comprehensive implementation across full feature
-   - **Resolution:** ✅ Approved - Related features appropriately combined
+   - **Resolution:** Approved - Related features appropriately combined
    - **Priority:** N/A - Best practice followed
 
 **Reviewers**:
@@ -143,7 +143,7 @@ Implements dynamic building highlighting based on real-time user location using 
 2. **Issue: Highlight Persistence**
    - **Problem:** Highlighted building resets when user moves outside perimeter; `setAllStyles()` resets all buildings
    - **Discussion:** No history of previously highlighted buildings; design choice to show only current building
-   - **Resolution:** ✅ Intentional behavior - highlights active building only
+   - **Resolution:** Intentional behavior - highlights active building only
    - **Priority:** N/A
 
 3. **Issue: Force Unwrap Null Safety**
@@ -217,31 +217,31 @@ Implements full campus switching functionality between SGW and Loyola campuses w
 1. **Issue: ANR (Application Not Responding) Crashes**
    - **Problem:** Main thread blocked during GeoJSON parsing causing app freezes
    - **Discussion:** Large GeoJSON files (SGW + Loyola buildings); coordinate parsing synchronous on main thread; users reported "App Not Responding" dialogs
-   - **Resolution:** ✅ **Critical Fix** - Moved parsing to `Dispatchers.IO`
+   - **Resolution:** **Critical Fix** - Moved parsing to `Dispatchers.IO`
    - **Priority:** Critical
 
 2. **Issue: Performance on Startup**
    - **Problem:** Loading both campus overlays on startup doubles initialization time
    - **Discussion:** User only sees one campus at a time; preloading unused campus wastes resources; cold start performance critical for UX
-   - **Resolution:** ✅ **Lazy Loading** - Only load active campus on startup
+   - **Resolution:** **Lazy Loading** - Only load active campus on startup
    - **Priority:** High
 
 3. **Issue: Camera Animation Smoothness**
    - **Problem:** Campus switch needs smooth transition
    - **Discussion:** Jarring instant camera movement bad UX; animation duration selection (1.5s chosen); overlay visibility timing during transition
-   - **Resolution:** ✅ Implemented 1.5s animated camera movement
+   - **Resolution:** Implemented 1.5s animated camera movement
    - **Priority:** Medium
 
 4. **Issue: Test Suite Impact**
    - **Problem:** Removing Google Maps UI controls broke 5 existing tests
    - **Discussion:** Tests assumed UI controls present; need to stub `UiSettings` on mock `GoogleMap`; demonstrates importance of comprehensive test suite
-   - **Resolution:** ✅ Fixed all 5 tests with proper mocking
+   - **Resolution:** Fixed all 5 tests with proper mocking
    - **Priority:** High
 
 5. **Issue: Multiple Issue Closure**
    - **Problem:** PR closes 5 issues (#13, #113, #114, #115, #116)
    - **Discussion:** Comprehensive feature implementation; related tasks appropriately bundled; well-documented in PR description
-   - **Resolution:** ✅ Excellent issue tracking and closure
+   - **Resolution:** Excellent issue tracking and closure
    - **Priority:** N/A
 
 **Reviewers:** 
@@ -269,13 +269,13 @@ Major test suite expansion adding `TEST_SUMMARY.md` documentation and comprehens
 2. **Issue: Test Documentation in TEST_SUMMARY.md**
    - **Problem:** Large test suite needs central documentation
    - **Discussion:** New team members need test overview; understanding what's tested vs untested; documenting expected behaviors
-   - **Resolution:** ✅ **Excellent** - Created `TEST_SUMMARY.md` as single source of truth
+   - **Resolution:** **Excellent** - Created `TEST_SUMMARY.md` as single source of truth
    - **Priority:** N/A
 
 3. **Issue: Edge Case Testing**
    - **Problem:** Production code often fails on edge cases
    - **Discussion:** Null inputs; invalid color strings; value clamping (min/max bounds); error handling paths
-   - **Resolution:** ✅ Comprehensive edge case coverage added
+   - **Resolution:** Comprehensive edge case coverage added
    - **Priority:** High
 
 4. **Issue: Mocking Strategy**
@@ -287,7 +287,7 @@ Major test suite expansion adding `TEST_SUMMARY.md` documentation and comprehens
 5. **Issue: Theme Testing Complexity**
    - **Problem:** Material 3 theming has many branches (static/dynamic/dark/light)
    - **Discussion:** Need to test all theme combinations; nested themes (app theme within activity theme); color scheme validation
-   - **Resolution:** ✅ Comprehensive theme test coverage
+   - **Resolution:** Comprehensive theme test coverage
    - **Priority:** Medium
 
 **Reviewers:** 
