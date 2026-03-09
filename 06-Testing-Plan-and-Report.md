@@ -512,7 +512,7 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
  ---
   US-2.5: Cross-Campus Routing SGW ↔ Loyola
 
-  [GIF — paste here]
+  ![ScreenRecording2026-03-08at9 53 49PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/035b48f6-476a-4698-9792-dd10a9a9bd08)
 
   Test File: CrossCampusRoutingE2ETest.kt
 
