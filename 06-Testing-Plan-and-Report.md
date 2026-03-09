@@ -615,13 +615,12 @@ Usability testing tools under consideration:
 
 - **Android Studio Profiler**: Capture slow loads from user tests
 - **Custom Log tracking and real system time (manual)**: track\log user interactions across app and times taken from previous interactions 
+- **Mixpanel **: event-based analytics where you define custom events
 - **Firebase Analytics**: logs custom events with timestamps
 
-Tool selection will be based on:
-- Cost and availability
-- Privacy compliance
-- Feature set
-- Integration ease
+Tool selection:
+
+For this pilot testing, Option 2 was chosen due to its ease of integration, variability and wide variety for custom implemetnations, and lack of cost. Android studio profile can be introduced for larger usability testing in the future to ensure that there are no inflated times due to slow rendering from the app itself and firebase analytics can serve as a backup/validator for the recorded data. Mixplan will not be chosen moving forward since a paid plan required for any meaningful scale and its complexity in integration and setup compared to the other coices.
 
 ### 6.5.3 User Group Characteristics
 
