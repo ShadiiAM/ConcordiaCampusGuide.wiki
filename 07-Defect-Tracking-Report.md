@@ -107,6 +107,11 @@ Each bug report should include:
 
 
 - [Accessibility direction button open when switching between tabs](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/181) `Low` `UI/UX`
+  - **Description**: Once the user returns to the map menu, the accessibility navigation buttons open regardless on whether or not they were open before.
+  - **Steps to reproduce the bug**: Open the app -> Go to the map page -> Ensure the accessibility controls are closed -> leave the map page to any other page/tab -> Go back to the map page -> Observe how the accessibility controls are expanded/opened
+  - **Root Cause**: The accessibility buttons are coded to be open by default.
+  - **Fix**: No fix yet, to be implemented.
+- [Calendar Page UI is not visible when loaded in phone emulator](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/186) `Medium` `UI/UX` `Functionality`
 - [Calendar Page UI is not visible when loaded in phone emulator](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/186) `Medium` `UI/UX` `Functionality`
     - **Description**: When running just the software emulator, the UI in the calendar page is visible. It is covered when the app is run in a phone emulator with the actual phone borders. This renders the functionality of the date picker useless.
   - **Steps to reproduce the bug**: Open the app -> Go to the calendar screen
