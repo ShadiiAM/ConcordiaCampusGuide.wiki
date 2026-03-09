@@ -616,7 +616,7 @@ The following usability metrics will be tracked:
 Usability testing tools under consideration:
 
 - **Android Studio Profiler**: Capture slow loads from user tests
-- **Custom Log tracking and real system time (manual)**: track\log user interactions across app and times taken from previous interactions 
+- **Custom Log tracking and real system time (manual)**: We ourselves code a usability tracker that tracks\logs user interactions across app and times taken from previous interactions 
 - **Mixpanel**: event-based analytics where you define custom events
 - **Firebase Analytics**: logs custom events with timestamps
 
