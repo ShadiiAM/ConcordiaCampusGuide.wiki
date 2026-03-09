@@ -71,6 +71,7 @@ Each bug report should include:
   - **Steps to reproduce the bug**: Open the app -> Go to the accessibility screen -> change the settings -> close the application -> relaunch the application -> settings will be back to default (before they were modified)
   - **Root Cause**: no persistence, therefore the application resets all settings values to default on launch
   - **Fix**: DataStore persistence was implemented. The settings are now saved whenever they are changed and are loaded on launch. The file `AccessibilityPreferencesTest.kt` was added to test and verify persistence.
+  - **Device**: Every devices) 
 
 
 
@@ -83,9 +84,28 @@ Each bug report should include:
 
 
 
+- [Accessibility direction buttons are open by default when loading the app](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/180) `Low` `UI/UX`
+
+  - **Description:** The accessibility direction controls are fully expanded whenever the application loads, regardless of the state they were previously left in by the user
+
+  - **Steps to reproduce:** Open the application -> Wait for the map screen to fully load -> The accessibility directional buttons are already expanded
+
+  - **Device**: Every device
+
+
+
 
 
 - [Accessibility direction buttons are open by default when loading the app](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/180) `Low` `UI/UX`
+  - **Description:** On the map screen, after collapsing the accessibility controls, navigating to another tab and returning will make them re-expand automatically
+
+  - **Steps to reproduce:** Open the application -> Wait for the map screen to be fully loaded -> Collapse the accessibility controls -> Navigate to any other tab -> Return to the map screen -> Controls have now re-expanded
+
+  - **Device:** Every device
+
+
+
+
 - [Accessibility direction button open when switching between tabs](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/181) `Low` `UI/UX`
 - [Calendar Page UI is not visible when loaded in phone emulator](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/186) `Medium` `UI/UX` `Functionality`
     - **Description**: When running just the software emulator, the UI in the calendar page is visible. It is covered when the app is run in a phone emulator with the actual phone borders. This renders the functionality of the date picker useless.
