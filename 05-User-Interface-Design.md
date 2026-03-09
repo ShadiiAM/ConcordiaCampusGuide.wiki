@@ -174,17 +174,17 @@ Updates can be found highlighted in red and labelled as `UPDATE after meeting wi
 
 Please view google doc listed above for detailed mockups per user story.
 
-US-2.7 — Show step-by-step direction instructions
+[US-2.7 — Show step-by-step direction instructions](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%203/US_2-7_mockups.pdf)
 
-US-4B.1 - Connect to Concordia Open Data API
+[US-4B.1 - Connect to Concordia Open Data API](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%203/US_4B-1_mockups.pdf)
 
-US-4B.2 - Allow the user to configure which courses to track
+[US-4B.2 - Allow the user to configure which courses to track](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%203/US_4B-2_mockups.pdf)
 
-US-4B.3 - Retrieve schedules and classroom locations for tracked courses
+[US-4B.3 - Retrieve schedules and classroom locations for tracked courses](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%203/US_4B-3_mockups.pdf)
 
-US-4B.4 - Determine the next class based on current time
+[US-4B.4 - Determine the next class based on current time](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%203/US_4B-4_mockups.pdf)
 
-US-4B.5 - Resolve classroom/building location to a campus destination
+[US-4B.5 - Resolve classroom/building location to a campus destination](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%203/US_4B-5_mockups.pdf)
 
 ### Product Owner Feedback
 
@@ -194,6 +194,10 @@ US-4B.5 - Resolve classroom/building location to a campus destination
 
 #### Updates Based on Feedback
 - Updates have been added to google doc and are labelled and bookmarked under their corresponding user story
+
+[Updated US-4B.1](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%203/%5BUPDATE%5DUS_4B-1_mockups.pdf)
+
+[Updated US-4B.3](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%203/%5BUPDATE%5DUS_4B-3_mockups.pdf)
 
 ### Sprint 5&6 Mockups
 
@@ -214,7 +218,13 @@ Please view google doc listed above for detailed mockups per user story.
 ### Product Owner Feedback
 
 #### Feedback Round 1
-- To be added after meeting with PO (08/03)
+- US-5.2: ‘Destination’ is a confusing term to use when referring to start/end destination. Suggestion: Use ‘starting floor/point’ and ‘destination floor/point’ instead
+- US-5.4:
+  - Stairs is not a necessary option. Suggestion: Merge it with the escalator option. Escalators will be the default and if not available then use stairs.
+  - Add an accessibility button to go to next set of directions so the button ‘9th floor →’. Suggestion: Add it to the right of ‘Current building’ tag for mobility accessibility. Make the button design more obvious to clearly show that it is a button
+
+
+
 
 #### Updates Based on Feedback
 - To be added after meeting with PO (08/03)
