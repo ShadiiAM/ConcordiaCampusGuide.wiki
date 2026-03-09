@@ -61,9 +61,9 @@ If the application uses a database to persist data, an Entity-Relationship diagr
 ### 1. Presentation Layer (MVVM & UI Patterns)
 **Observer Pattern (StateFlow / Compose State):**
 
-* **Implementation**: Used extensively for UI state management. For example, in `MapsActivity.kt`, `selectedBuildingInfo` is a `mutableStateOf` that Compose "observes" to show the building details bottom sheet.
+* **Implementation**: Used extensively for UI state management. For example, in `MapsActivity.kt`, `selectedBuildingInfo` is a `mutableStateOf` that Compose "observes" to show the building details in the bottom sheet.
 
-* **Usage:** ViewModel-to-UI communication (though some state currently resides in the Activity, it follows the reactive observation principle).
+* **Usage:** ViewModel-to-UI communication (though some state currently are in the Activity, it follows the reactive observation principle).
 
 
 **Composition Pattern (Jetpack Compose):**
@@ -74,7 +74,7 @@ If the application uses a database to persist data, an Entity-Relationship diagr
 
 **Overlay / Decorator Pattern (GeoJson):**
 
-* **Implementation:** `GeoJsonOverlay.kt` and `GeoJsonStyleMapper.kt` act as a layer on top of the Google Map to "decorate" it with campus-specific data (building polygons and markers).
+* **Implementation:** `GeoJsonOverlay.kt` and `GeoJsonStyleMapper.kt` act as a layer on top of the Google Map to overlay it with campus-specific data (building polygons and markers).
 
 ### 2. Behavioral Patterns
 
@@ -82,7 +82,7 @@ If the application uses a database to persist data, an Entity-Relationship diagr
 
 * **Implementation**: `GeoJsonStyleMapper.kt` and `GeoJsonStyle.kt`.
 
-* **Usage**: The app applies different styling "strategies" (e.g., `defaultOverlayStyle()` vs. `highlightedOverlayStyle()`) depending on whether a user is inside a building or just viewing the map.
+* **Usage**: The app applies different style choices (e.g., `defaultOverlayStyle()` vs. `highlightedOverlayStyle()`) depending on whether a user is inside a building or just viewing the map.
 
 **Callback Pattern:**
 
@@ -96,7 +96,7 @@ If the application uses a database to persist data, an Entity-Relationship diagr
 
 * **Implementation**: `MarkerIconFactory.kt` is defined as a Kotlin object.
 
-* **Usage**: Ensures a single point of access for generating and caching map marker icons, preventing redundant bitmap creation.
+* **Usage**: Ensures a single point of access for generating and caching map marker icons, preventing repetitive creation.
 
 **Factory Method:**
 
