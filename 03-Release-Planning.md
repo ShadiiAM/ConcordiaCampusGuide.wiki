@@ -441,17 +441,17 @@ The Sprint 4 burndown chart shows consistent progress throughout the sprint, wit
 
 ## Sprint 4 Retrospective
 
-The Sprint 2 retrospective was based on two team meetings held during the sprint. The discussions focused on how the team worked together, how tasks were coordinated, and what challenges arose around testing, bug tracking, and release readiness. All team members were present at both meetings, and feedback was openly shared.
+This sprint retrospective focused on the team’s feeling of being overwhelmed, behind on schedule and what we can do to amend it. Several reasons were discussed to consider what caused the team to lag behind heavily and some solutions were offered.
 
 ---
 
 ## What Went Well (Keep Doing)
 
-- Team members remained committed and collaborative throughout the sprint, with consistent attendance and participation in meetings.
-- The core campus map functionality was delivered successfully, despite strong dependencies between multiple user stories.
+- Team members performed helpful strong PRs and PR reviews
+- The user story mockups were done phenomenally with little to no notes from the PO 
 - Accessibility features were addressed during development rather than postponed, which reduced rework later in the sprint.
-- Many issues and bugs were identified and resolved early, preventing major blockers close to the release deadline.
-- The Product Owner expressed satisfaction with the overall execution and appreciated the team’s engagement and transparency.
+- lack of new bugs resulting from new code. Code is being checked more thoroughly on reviews
+- Managed to achieve screen readers for the app and most of the app is readable by them. The Product Owner expressed satisfaction with the screen reader proof.
 
 ---
 
@@ -459,24 +459,21 @@ The Sprint 2 retrospective was based on two team meetings held during the sprint
 
 - Assign tasks more clearly at the start of each sprint to avoid ambiguity and last-minute coordination.
 - Encourage more team-wide communication instead of limiting discussions to small groups until submission time.
-- Organize the team into smaller focus groups (e.g., UI/UX and backend/API), as suggested by the Product Owner, to reduce communication bottlenecks as the project grows.
-- Report bugs consistently as GitHub issues, even when they are fixed quickly, to improve visibility and traceability.
-- Decide on testing strategies earlier in the sprint, particularly for UI components, to avoid pressure around coverage near the end.
+- Team memebers should flag their issues in the team channels when they the face time hurdles or commitment issues to the project so others can pick up the slack.
 
 ---
 
 ### What We Should Stop Doing
 
-- Avoid relying on informal coordination when working on interconnected pull requests, as this previously caused confusion during merges.
-- Stop assuming that bugs do not need to be reported simply because they are fixed before being pushed.
-- Avoid underestimating the effort required to meet test coverage expectations.
+- Leaving unassigned userstories
+- Avoid underestimating the effort required to create E2E and usability tests.
 
 ---
 
 ### What We Should Do More Of
 
 - Test and validate features incrementally throughout the sprint rather than leaving most testing until the end.
-- Keep the GitHub project board and wiki more consistently updated as work progresses.
+- Communicate via team voice channels
 
 ---
 
@@ -488,9 +485,9 @@ The Sprint 2 retrospective was based on two team meetings held during the sprint
 
 ### Action Items for the Next Sprint
 
-- Complete all remaining user stories ahead of the Product Owner meeting deadline.
-- Apply consistent bug labels and categories in GitHub.
-- Define clearer pull request sequencing rules for interdependent features.
+- Complete Epic 3 features
+- Finish all acceptance tests and documentation and maintain them consistently to stay up to date
+- Increase pace for upcoming sprints and hopefully complete epic 4
 
 ---
 ### Sprint 4 Retrospective
