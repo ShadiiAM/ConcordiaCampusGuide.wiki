@@ -133,8 +133,19 @@ Each bug report should include:
 #### Bugs fixed from previous sprint(s):
 
 - [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)  `Low` `UI/UX` `Fixed`
+  - **Fix:** Implemented text scaling constraints via the `AccessibleText()` component. The navigation labels now correctly scale and remain fully readable, even at maximum font size.
+  - **Fixing PR:** [[#177](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177) — Commit `c3c9156` – *Fix font sizing so it fits correctly*
+
+
 - [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High` `UI/UX` `Fixed`
-- [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169)  `Medium` `Functionality` `Fixed`
+  - **Fix:** Ensured consistent Scaffold configuration across all navigation paths and applied proper system bars padding, regardless of the origin screen.
+
+- [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169) `Medium` `Functionality` `Fixed`
+  - **Description**: When a user moves directly from one building to another without going outside first, both buildings would remain highlighted at the same time instead of only the current one.
+  - **Steps to Reproduce**: Open the map → Accept location permissions → Set location to one building → Set location to another building directly → Both buildings are now highlighted.
+  - **Root Cause**: The map overlay reset logic only triggered when a user left a building to an outdoor area. Moving directly between buildings would skip the de-highlight step, leaving the previous building's overlay active.
+  - **Fix**: All polygon overlays are now reset to their default style before evaluating which building the user is currently in, ensuring only one building is highlighted at a time.
+  - **Fixing PR**: [#172 – fix(map): old building no longer stays highlighted on direct building switch](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/172) — Commit `b307aff`
 
 
 
