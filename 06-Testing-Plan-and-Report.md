@@ -14,6 +14,35 @@ The Campus Guide application will use the following tools for unit testing:
 
 The following components will have comprehensive unit test coverage:
 
+ ### What Is Covered
+
+  **Unit test files (JVM):**
+
+  | Test File | What It Covers |
+  |-----------|---------------|
+  | `ShuttleTrackerTest` | Shuttle business logic, graceful failure |
+  | `StaticShuttleDataSourceTest` | Strategy implementation, stop data |
+  | `ShuttleStopTest` | ShuttleStop data class properties |
+  | `ShuttleScheduleTest` | Timetable logic, next departure |
+  | `CrossCampusUtilsTest` | Cross-campus detection, error messages, route formatting |
+  | `DirectionsUiStateTest` | Sealed class state transitions |
+  | `RouteModelsTest` / `RouteRequestTest` | Data model correctness |
+  | `RoutesRepositoryTest` | Repository contract |
+  | `TravelModeTest` | Travel mode enum |
+  | `GeoJsonParserTest` | GeoJSON parsing |
+  | `GeoJsonColorUtilsTest` | Color parsing and opacity |
+  | `GeoJsonStyleMapperTest` / `GeoJsonStyleTest` | Style strategy |
+  | `GeoJsonOverlayTest` | Overlay logic |
+  | `MarkerIconFactoryTest` | Factory marker creation |
+  | `BuildingLocatorTest` | Point-in-polygon logic |
+  | `BuildingInfoTest` | Building data model |
+  | `BuildingSearchServiceTest` | Search logic |
+  | `AccessibilityStateTest` | Accessibility state callbacks |
+  | `AccessibilityPreferencesTest` | DataStore preferences |
+  | `CampusPreferencesTest` | SharedPreferences persistence |
+  | `CampusToggleTest` | Campus toggle logic |
+
+
 #### Testable Units
 
 1. **Business Logic Components**
@@ -43,6 +72,20 @@ The following components will have comprehensive unit test coverage:
    - Custom algorithms
 
 #### Components Not Suitable for Unit Tests
+
+  These packages are excluded from coverage metrics in SonarCloud:
+
+  | Excluded Area | Reason |
+  |--------------|--------|
+  | `ui/screens/` (MapScreen, CalendarScreen, etc.) | Compose screens require Android runtime — not testable on JVM |
+  | `ui/components/` (DirectionsTopBar, CampusToggle UI, etc.) | Same — Compose UI layer |
+  | `ui/map/` (GeoJsonOverlay, ShuttleMarkerFactory) | Canvas/Paint/Android Context required — no JVM equivalent |
+  | `ui/accessibility/` | Compose accessibility overlays |
+  | `ui/theme/` | Theme definitions, no logic |
+  | `MainActivity.kt` | UI entry point with Compose setContent |
+
+  These areas are covered instead by E2E instrumented tests running on a real device.
+
 
 Some components cannot be effectively tested with unit tests:
 
@@ -466,11 +509,71 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
   ---                                                                                                                                                                                                                                   
   Sprint 3 E2E Tests                                                                                                                                                                                                                    
                                                                                                                                                                                                                                         
-  To be added                                                                                                                                                                                                                           
+ ---
+  US-2.5: Cross-Campus Routing SGW ↔ Loyola
+
+  [GIF — paste here]
+
+  Test File: CrossCampusRoutingE2ETest.kt
+
+  Test Steps:
+  1. Launch main activity
+  2. Search for a building on SGW campus and select it as origin
+  3. Search for a building on Loyola campus and select it as destination
+  4. Confirm cross-campus badge appears
+  5. Confirm route is planned successfully
+  6. Repeat in reverse (Loyola → SGW)
+  7. Select two buildings on the same campus and confirm cross-campus badge does not appear
+  8. Attempt a cross-campus route with DRIVE mode and confirm error suggests Transit
+  9. Switch travel mode for a cross-campus route and confirm it works
+
+  Expected Results: Cross-campus routes are detected automatically, a badge is shown, errors suggest the correct travel mode, and same-campus routes show no badge.
+
+---
+US-2.7: Step-by-Step Direction Instructions
+
+  [GIF — paste here]
+
+  Test File: DirectionsStepByStepE2ETest.kt
+
+  Test Steps:
+  1. Launch main activity
+  2. Search for a building and select it
+  3. Confirm route options panel opens
+  4. Confirm travel mode chips (Drive, Walk, Transit) are visible
+  5. Confirm Go and Cancel buttons are visible
+  6. Tap Cancel and confirm directions bar is dismissed
+  7. Plan a route and confirm Go button is no longer visible in route summary
+  8. Confirm View Route Details button appears when route has steps
+  9. Tap View Route Details and confirm step list opens with a Hide button
+  10. Tap Hide and confirm step list collapses
+  11. Tap Cancel from step details and confirm directions are dismissed
+  12. Tap the X button on route options card and confirm it hides without cancelling the route
+
+  Expected Results: The full directions flow works end-to-end — planning, viewing steps, hiding steps, and cancelling all behave correctly.                                                                                                                                                                                                                       
                                                                                                                                                                                                                                         
   Sprint 4 E2E Tests                                                                                                                                                                                                                    
                                                                                                                                                                                                                                         
-  To be added  
+   ---
+  US-3.1: View Shuttle Stops on the Map
+
+  [GIF — paste here]
+
+  Test File: ShuttleStopsUITest.kt
+
+  Test Steps:
+  1. Launch main activity
+  2. Wait for the map to fully load with shuttle markers
+  3. Confirm map loads without crash
+  4. Zoom in toward a shuttle stop area
+  5. Zoom back out
+  6. Switch campus to Loyola
+  7. Confirm two Loyola shuttle stops are present and map is stable
+  8. Zoom in to Loyola shuttle stop area
+  9. Switch back to SGW and confirm all stops stable
+  10. Pan the map over a shuttle stop area
+
+  Expected Results: Shuttle stop markers are visible on both campuses, map remains stable and crash-free during all interactions.
 
   ---
   Screen Readers Accessibility test
