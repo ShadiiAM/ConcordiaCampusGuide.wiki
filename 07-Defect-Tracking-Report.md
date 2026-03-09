@@ -82,6 +82,8 @@ Each bug report should include:
 
   - **Device**: Pixel 3, Android 16 (API 36) 
 
+  - **Fix:** No fix yet, to be implemented
+
 
 
 - [Accessibility direction buttons are open by default when loading the app](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/180) `Low` `UI/UX`
@@ -92,7 +94,7 @@ Each bug report should include:
 
   - **Device**: Every device
 
-
+  - **Fix:** No fix yet, to be implemented
 
 
 
@@ -104,6 +106,7 @@ Each bug report should include:
   - **Device:** Every device
 
 
+  - **Fix:** No fix yet, to be implemented
 
 
 - [Accessibility direction button open when switching between tabs](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/181) `Low` `UI/UX`
