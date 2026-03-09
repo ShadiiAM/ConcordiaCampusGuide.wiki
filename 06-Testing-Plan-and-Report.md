@@ -7,8 +7,7 @@
 The Campus Guide application will use the following tools for unit testing:
 
   - **JUnit 4** (4.13.2): Primary unit testing framework                                                                                                                                                                                
-  - **Mockito** (5.21.0): Mocking framework for isolating units under test, including mockito-kotlin for Kotlin support                                                                                                                 
-  - **Robolectric** (4.16.1): Android framework simulation that allows unit tests to run on the JVM without requiring an emulator                                                                                                       
+  - **Mockito** (5.21.0): Mocking framework for isolating units under test, including mockito-kotlin for Kotlin support                                                                                                                                                                                                                     
   - **AndroidX Test Core**: Android testing utilities and test runners    
 
 ### Units to Test
@@ -68,6 +67,12 @@ Some components cannot be effectively tested with unit tests:
 #### Sprint 2
   360 Unit tests Total, with 92.8% Coverage for the overall project
 
+#### Sprint 3
+  86 Unit tests Total
+
+#### Sprint 4
+  183 Unit tests Total
+
 ---
 
 ## 6.2 Test Code Coverage
@@ -97,12 +102,19 @@ Overall Coverage: 92.8 %
 
 <img width="1561" height="859" alt="Screenshot 2026-02-08 at 9 35 44 PM" src="https://github.com/user-attachments/assets/122d756a-a25b-4ace-9738-3de946209e6a" />
 
+#### Sprint 3
+Overall Coverage: 89.6 %
+
+<img width="856" height="609" alt="Screenshot 2026-03-08 at 8 29 06 PM" src="https://github.com/user-attachments/assets/0c2b46d3-a16a-4c90-9fe7-52fab60ce2a3" />
+
+#### Sprint 4
+Overall Coverage: 87.8 %
+
+<img width="856" height="609" alt="Screenshot 2026-03-08 at 8 30 09 PM" src="https://github.com/user-attachments/assets/564fb2d0-4bdb-4caf-a490-a97dd0e9b7ef" />
 
 ### Coverage Goals
 
-- **Minimum Target**: 70% overall coverage
-- **Goal Target**: 80%+ overall coverage
-- **Critical Components**: 90%+ coverage (navigation, safety features)
+SonarQube enforces 80% minimum on new code. UI layers (screens, components, map rendering) are excluded from coverage. They require Android runtime and are covered by E2E instrumented tests instead.
 
 ---
 
@@ -121,23 +133,35 @@ Overall Coverage: 92.8 %
   concerns and suggesting changes.                                                                                                                                                                                                      
                                                                                                                                                                                                                                         
   ### Product Owner Sign-Off                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                   
                                                                                                                                                                                                                                         
-  #### Release 1 - Sprint 2                                                                                                                                                                                                             
+   #### Release 1 - Sprint 2 (Updated)                                                                                                                                                                                                   
                                                                                                                                                                                                                                         
   | User Story | Status | Notes |                                                                                                                                                                                                       
   |------------|--------|-------|                                                                                                                                                                                                       
-  | US-1.1: View SGW and Loyola Campus Maps | ⚠️ Partial Approval | Partial approval only |                                                                                                                                             
-  | US-1.2: Render Campus Building Shapes | ✅ Accepted | Accepted by PO |                                                                                                                                                              
-  | US-1.3: Switch Between SGW and Loyola | ✅ Accepted | Accepted by PO |                                                                                                                                                              
-  | US-1.4: Show the Building the User is Currently Located In | ✅ Accepted | Accepted by PO |                                                                                                                                         
-  | US-1.5: Show Building Information (Pop-up Details) | ⚠️ Partial Approval | Partial approval only |                                                                                                                                  
-  | US-1.6: Main App Navigation | ⚠️ Partial Approval | Partial approval only |                                                                                                                                                         
-  | US-1.7: Access Profile Menu from Search Bar | ⏸️ Not Reviewed | PO didn't look, no time |                                                                                                                                           
-  | US-1.8: Accessible Bottom Search Button | ❌ Not Implemented | Not implemented in Sprint 2 |                                                                                                                                        
-  | US-1.9: Map Navigation Controls | 📝 In Progress | Not merged, took notes of progress |                                                                                                                                             
-  | US-1.10: Text Accessibility Features | ⚠️ Partial Approval | Partial approval only |                                                                                                                                                
-                                                                                                                                                                                                                                        
-  **Legend:**                                                                                                                                                                                                                           
+  | US-1.1: View SGW and Loyola Campus Maps | ✅ Accepted | Initially partial — accepted March 8 after accessibility demo |                                                                                                              
+  | US-1.2: Render Campus Building Shapes | ✅ Accepted | Accepted by PO |                                                                                                                                                               
+  | US-1.3: Switch Between SGW and Loyola | ✅ Accepted | Accepted by PO |                                                                                                                                                               
+  | US-1.4: Show the Building the User is Currently Located In | ✅ Accepted | Accepted by PO |                                                                                                                                          
+  | US-1.5: Show Building Information (Pop-up Details) | ✅ Accepted | Initially partial — accepted March 8 after screen reader demo |                                                                                                   
+  | US-1.6: Main App Navigation | ✅ Accepted | Initially partial — accepted March 8 after accessibility confirmed |
+  | US-1.7: Access Profile Menu from Search Bar | ✅ Accepted | Initially partial — accepted March 8 after screen reader feature added |
+  | US-1.8: Accessible Bottom Search Button | ✅ Accepted | Accepted Feb 22 |
+  | US-1.9: Map Navigation Controls | ✅ Accepted | Accepted Feb 22 |
+  | US-1.10: Text Accessibility Features | ⚠️ Partial Approval | Colorblind mode cycling and settings persistence not fully checked off |                                                                                                                                              
+ 
+#### Release 2 - Sprint 3 & 4
+
+  | User Story | Status | Notes |
+  |------------|--------|-------|
+  | US-2.2: Building Autocomplete for Search and Routing | ✅ Accepted | Accepted by PO March 8 |
+  | US-2.5: Cross-Campus Routing SGW ↔ Loyola | ✅ Accepted | Accepted by PO March 8 |
+  | US-2.6: Transportation Mode Selection for Directions | ✅ Accepted | Accepted by PO March 8 |
+  | US-2.7: Step-by-Step Direction Instructions | ✅ Accepted | Accepted by PO March 8 |
+  | US-3.1: View Shuttle Stops on the Map | ✅ Accepted | Accepted by PO March 8 |
+  | US-3.2: View Shuttle Schedule Information | ✅ Accepted | Accepted by PO March 9 |                                                                                                                                                                                                                                        
+  
+**Legend:**                                                                                                                                                                                                                           
   - ✅ **Accepted** - Fully accepted by Product Owner                                                                                                                                                                                   
   - ⚠️ **Partial Approval** - Accepted with minor reservations or pending improvements                                                                                                                                                  
   - ⏸️ **Not Reviewed** - Not reviewed by PO yet                                                                                                                                                                                        
@@ -148,7 +172,7 @@ Overall Coverage: 92.8 %
                                                                                                                                                                                                                                         
   #### Release 1 - Sprint 2                                                                                                                                                                                                             
                                                                                                                                                                                                                                         
-  [View all Sprint 2 Acceptance Tests](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues?q=label%3Aacceptance-test+milestone%3A"Sprint+2")                                                                                        
+  [View all Acceptance Tests](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues?q=label%3Aacceptance-test)                                                                                        
                                                                                                                                                                                                                                         
   Individual acceptance test issues:                                                                                                                                                                                                    
   - [US-1.1 #11] #150 - View SGW and Loyola Campus Maps                                                                                                                          
@@ -161,10 +185,17 @@ Overall Coverage: 92.8 %
   - [US-1.10 #145] #164 - Text Accessibility Features                                                                                                                           
                                                                                                                                                                                                                                         
   #### Release 2 - Sprint 3                                                                                                                                                                                                             
-  To be added                                                                                                                                                                                                                           
+  - [US-1.8 #117] #165 - Accessible Bottom Search Button
+  - [US-1.9 #118] #166 - Map Navigation Controls 
+                                                                                                                                                                                                                          
                                                                                                                                                                                                                                         
   #### Release 2 - Sprint 4                                                                                                                                                                                                             
-  To be added                                                                                                                                                                                                                           
+  - [US-2.2] #204 - Building Autocomplete for Search and Routing
+  - [US-2.5] #205 - Cross-Campus Routing SGW <-> Loyola
+  - [US-2.6] #195 - Transportation Mode Selection for Directions
+  - [US-2.7] #206 - Step-by-Step Direction Instructions
+  - [US-3.1] #207 - View Shuttle Stops on the Map
+  - [US-3.2] #208 - View Shuttle Schedule Information                                                                                                                                                                                                                         
                                                                                                                                                                                                                                         
   ---                                                                                                                                                                                                                                   
                                                                                                                                                                                                                                         
