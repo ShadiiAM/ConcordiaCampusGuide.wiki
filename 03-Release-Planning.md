@@ -435,7 +435,7 @@ Sprint 4 delivered most of the routing features required for campus navigation w
 
 The Sprint 4 burndown chart shows consistent progress throughout the sprint, with a steady reduction of remaining work as routing and accessibility features were completed.
 
-![Sprint 4 Burndown Chart](#)
+![Sprint 4 Burndown Chart](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Burndown_Charts/S4_Burndown_chart.png)
 
 ---
 
