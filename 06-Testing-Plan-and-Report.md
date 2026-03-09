@@ -557,7 +557,9 @@ Test File: DirectionsStepByStepE2ETest.kt
    ---
   US-3.1: View Shuttle Stops on the Map
 
-  [GIF — paste here]
+ 
+![ScreenRecording2026-03-08at10 56 25PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/5dde054b-e76b-486f-b37a-f6b10e8cc543)
+
 
   Test File: ShuttleStopsUITest.kt
 
