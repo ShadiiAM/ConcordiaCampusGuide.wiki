@@ -281,7 +281,7 @@ Sprint 3 experienced reduced velocity due to academic workload. Several routing 
 
 The Sprint 3 burndown chart reflects slower progress during the early stages of the sprint, followed by steady completion of the core navigation features.
 
-![Sprint 3 Burndown Chart](#)
+![Sprint 3 Burndown Chart](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Burndown_Charts/S3_Burndown_chart.png)
 
 ---
 
