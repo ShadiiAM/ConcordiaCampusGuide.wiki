@@ -134,7 +134,7 @@ Each bug report should include:
 
 - [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)  `Low` `UI/UX` `Fixed`
   - **Fix:** Implemented text scaling constraints via the `AccessibleText()` component. The navigation labels now correctly scale and remain fully readable, even at maximum font size.
-  - **Fixing PR:** [[#177](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177) — Commit `c3c9156` – *Fix font sizing so it fits correctly*
+  - **Fixing PR:** [[#177] (https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177) — Commit `c3c9156` – *Fix font sizing so it fits correctly*
 
 
 - [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High` `UI/UX` `Fixed`
