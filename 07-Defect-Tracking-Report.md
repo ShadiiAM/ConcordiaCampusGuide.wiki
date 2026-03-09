@@ -67,6 +67,13 @@ Each bug report should include:
 #### Original New Bugs:
 
 - [User settings does not save after closing app bug](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/173)  `Medium` `UI/UX` `Fixed`
+  - **Description**: After changing accessibility settings (such as font size, bold text, colorblind mode, etc.) and closing the application, the accessibility settings will reset to default when launching the app again.
+  - **Steps to reproduce the bug**: Open the app -> Go to the accessibility screen -> change the settings -> close the application -> relaunch the application -> settings will be back to default (before they were modified)
+  - **Root Cause**: no persistence, therefore the application resets all settings values to default on launch
+  - **Fix**: DataStore persistence was implemented. The settings are now saved whenever they are changed and are loaded on launch. The file `AccessibilityPreferencesTest.kt` was added to test and verify persistence.
+
+
+
 - [Clicking on Map Markers creates a GoogleMaps Hyperlink Button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/179)  `Low` `UI/UX`
 - [Accessibility direction buttons are open by default when loading the app](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/180) `Low` `UI/UX`
 - [Accessibility direction button open when switching between tabs](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/181) `Low` `UI/UX`
