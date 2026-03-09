@@ -91,16 +91,14 @@ Each bug report should include:
 ### Sprint 4 Bug Reports
 
 #### Bugs persisting from previous sprint(s):
-
-- [Clicking on Map Markers creates a GoogleMaps Hyperlink Button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/179)  `Low` `UI/UX`
+- [Calendar Page UI is not visible when loaded in phone emulator](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/186) `Medium` `UI/UX` `Functionality`
 - [Accessibility direction buttons are open by default when loading the app](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/180) `Low` `UI/UX`
 - [Accessibility direction button open when switching between tabs](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/181) `Low` `UI/UX`
 
 #### Bugs fixed from previous sprint(s):
 
 - [User settings does not save after closing app bug](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/173)  `Medium` `UI/UX` `Fixed`
-
-- [Calendar Page UI is not visible when loaded in phone emulator](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/186) `Medium` `UI/UX` `Functionality`
+- [Clicking on Map Markers creates a GoogleMaps Hyperlink Button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/179)  `Low` `UI/UX`
 
 #### New Original bugs found:
 - None were found this sprint
