@@ -232,7 +232,9 @@ Please view google doc listed above for detailed mockups per user story.
 Linked pdfs will be added for shortcut purposes shortly.
 
 [Updated US-5.2](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/%5BUPDATE%5DUS_5-2_mockups.pdf)
+
 [Updated-5.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/%5BUPDATE%5DUS_5-4_mockups.pdf)
+
 ---
 
 ## Design Guidelines
