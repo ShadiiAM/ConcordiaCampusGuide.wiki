@@ -4,7 +4,7 @@ This section will be updated after each Sprint with summaries, retrospectives, a
 
 # Release 1
 
-### Sprint 1 Summary
+## Sprint 1 Summary
 
 **Duration**: Jan 12 - Jan 25, 2026
 
@@ -23,7 +23,7 @@ within 2 weeks)
 8. Conduct and document your Sprint 1 Retrospective. Meet with your product owner and get feedback for your mockups and
 your backlog.
 
-#### Overview
+### Overview
 
 Sprint 1 focused on establishing the project foundation including repository setup, documentation structure, user story creation, and initial planning. This sprint was primarily planning-focused with no feature implementation.
 
@@ -35,9 +35,9 @@ Sprint 1 focused on establishing the project foundation including repository set
 
 ---
 
-# Sprint 2 Summary
+## Sprint 2 Summary
 
-## Sprint Goal
+### Sprint Goal
 
 This sprint focused on delivering the core interactive campus map features that form the foundation of the application. The main objectives of the sprint were:
 
@@ -49,7 +49,7 @@ This sprint focused on delivering the core interactive campus map features that 
 
 ---
 
-## Sprint Execution
+### Sprint Execution
 
 - The team worked on multiple tightly related user stories under **Epic 1 (Explore the Campus Map)**.
 - Several user stories, such as campus switching, polygon rendering, and building interaction, were implemented in parallel due to strong functional dependencies.
@@ -58,7 +58,7 @@ This sprint focused on delivering the core interactive campus map features that 
 
 ---
 
-## Scope Adjustments
+### Scope Adjustments
 
 - The primary focus of Sprint 2 was the completion of core campus map functionality under **Epic 1 (Explore the Campus Map)**.
 - No user stories were removed from the backlog during Sprint 2.
@@ -73,7 +73,7 @@ This sprint focused on delivering the core interactive campus map features that 
 
 ---
 
-## Story Tracking Notes
+### Story Tracking Notes
 
 - Only **user-facing features** are included in the sprint table.
 - Course deliverables and documentation tasks were intentionally excluded from the user story list, in accordance with agile best practices.
@@ -81,7 +81,7 @@ This sprint focused on delivering the core interactive campus map features that 
 
 ---
 
-## Planned User Stories (Epic 1 – Explore the Campus Map)
+### Planned User Stories (Epic 1 – Explore the Campus Map)
 
 | Story ID | User Story | Planned USP | Status |
 |--------|-----------|-------------|--------|
@@ -98,7 +98,7 @@ This sprint focused on delivering the core interactive campus map features that 
 
 ---
 
-## Release Outcome
+### Release Outcome
 
 By the end of Sprint 2, the application supports:
 - Viewing and switching between SGW and Loyola campuses
@@ -109,7 +109,7 @@ By the end of Sprint 2, the application supports:
 
 ---
 
-## Project Velocity After Sprint 2
+### Project Velocity After Sprint 2
 
 - **Planned User Story Points:** 29  
 - **Completed User Story Points:** 22  
@@ -120,14 +120,14 @@ The sprint achieved completion of all remaining committed scope except for US 1.
 
 ---
 
-## Burndown Chart
+### Burndown Chart
 
 The Sprint 2 burndown chart shows steady progress throughout the sprint and closely follows the ideal burndown trend, indicating effective planning and execution.
 
 <img width="1200" height="500" alt="Burndown_chart" src="https://github.com/user-attachments/assets/e0fca8f2-65d1-4d44-9b34-2075388c2cb1" />
 ---
 
-# Sprint 2 Retrospective
+## Sprint 2 Retrospective
 
 The Sprint 2 retrospective was based on two team meetings held during the sprint. The discussions focused on how the team worked together, how tasks were coordinated, and what challenges arose around testing, bug tracking, and release readiness. All team members were present at both meetings, and feedback was openly shared.
 
@@ -143,7 +143,7 @@ The Sprint 2 retrospective was based on two team meetings held during the sprint
 
 ---
 
-## What We Should Improve (Start Doing)
+### What We Should Improve (Start Doing)
 
 - Assign tasks more clearly at the start of each sprint to avoid ambiguity and last-minute coordination.
 - Encourage more team-wide communication instead of limiting discussions to small groups until submission time.
@@ -153,7 +153,7 @@ The Sprint 2 retrospective was based on two team meetings held during the sprint
 
 ---
 
-## What We Should Stop Doing
+### What We Should Stop Doing
 
 - Avoid relying on informal coordination when working on interconnected pull requests, as this previously caused confusion during merges.
 - Stop assuming that bugs do not need to be reported simply because they are fixed before being pushed.
@@ -161,20 +161,20 @@ The Sprint 2 retrospective was based on two team meetings held during the sprint
 
 ---
 
-## What We Should Do More Of
+### What We Should Do More Of
 
 - Test and validate features incrementally throughout the sprint rather than leaving most testing until the end.
 - Keep the GitHub project board and wiki more consistently updated as work progresses.
 
 ---
 
-## What We Should Do Less Of
+### What We Should Do Less Of
 
 - Packing sprints with tightly coupled user stories without explicitly planning integration and merge order.
 
 ---
 
-## Action Items for the Next Sprint
+### Action Items for the Next Sprint
 
 - Complete all remaining user stories ahead of the Product Owner meeting deadline.
 - Apply consistent bug labels and categories in GitHub.
@@ -192,21 +192,106 @@ The Sprint 2 retrospective was based on two team meetings held during the sprint
 
 ---
 
-## Release 2
+# Release 2
 
-# Sprint 3 Summary
+## Sprint 3 Summary
 
-*To be filled during Sprint 3*
+### Sprint Goal
+
+Sprint 3 focused on introducing the **first version of the outdoor navigation system**. The sprint aimed to allow users to select start and destination locations from the campus map and then generate navigation routes between buildings.
+
+The main objectives of this sprint were:
+
+- Allow users to select start and destination buildings directly from the map
+- Allow users to use their **current location or detected building** as the starting point
+- Improve map usability with navigation controls
+- Begin integrating the **Google Directions API** for route generation
+- Prepare the UI for transportation mode selection and step-by-step directions
 
 ---
 
-### Sprint 3 Retrospective
+### Sprint Execution
+
+- The team began by completing several navigation features, like building selection and current location routing.
+- Map navigation controls were finished to improve usability when navigating the campus map.
+- Initial work was started on integrating the **Google Directions API** to generate routes between buildings.
+- Due to heavy academic workload, several features were pushed to Sprint 4.
+
+---
+
+### Scope Adjustments
+
+- The core routing functionality using the Google Directions API was successfully implemented during this sprint.
+- However, additional work was required to integrate **route metadata such as estimated travel time and distance**, which required further parsing and UI integration.
+- As a result, several related user stories were **pushed to Sprint 4** so that route summaries, transportation modes, and step-by-step instruction displays could be fully implemented and validated.
+- Accessibility improvements and additional search functionality were also postponed.
+
+---
+
+### Story Tracking Notes
+
+- Only **user-facing functionality** is listed as user stories.
+- Supporting tasks such as API configuration, route parsing, and map state management were tracked as development tasks.
+- Documentation and course deliverables are not included as user stories.
+
+---
+
+### Planned User Stories
+
+| Story ID | User Story | Planned USP | Status |
+|--------|-----------|-------------|--------|
+| US-2.3 | Use my current location/current building as the start location | 2 | DONE |
+| US-2.1 | Select start and destination by tapping buildings on the map | 3 | DONE |
+| US-1.9 | Map Navigation Controls | 5 | DONE |
+| US-2.4 | Display route directions on the map using Google Directions API | 5 | PUSHED to Sprint 4 |
+| US-2.6 | Choose transportation mode (Walk, Car, Public transport) | 3 | PUSHED to Sprint 4 |
+| US-2.7 | Show step-by-step direction instructions | 3 | PUSHED to Sprint 4 |
+| US-2.5 | Support SGW <-> Loyola routing | 3 | PUSHED to Sprint 4 |
+| US-2.2 | Select start and destination by searching building name | 3 | PUSHED to Sprint 4 |
+| US-1.8 | Accessible Bottom Search Button | 2 | PUSHED to Sprint 4 |
+| US-1.10 | Accessible Building Status Labels | 2 | PUSHED to Sprint 4 |
+| **Total** |  | **31** | **10 Completed** |
+
+---
+
+### Release Outcome
+
+By the end of Sprint 3, the application supports:
+
+- Selecting start and destination buildings directly from the map
+- Using the user's current building or location as a route starting point
+- Improved map usability through navigation controls
+
+Although several routing features were postponed, the sprint successfully delivered the **core interaction mechanics required for navigation**, allowing the team to complete the routing system during Sprint 4.
+
+---
+
+### Project Velocity After Sprint 3
+
+- **Planned User Story Points:** 31  
+- **Completed User Story Points:** 10  
+- **User Stories Pushed to Next Sprint:** 7  
+- **User Stories Removed:** 0  
+
+Sprint 3 experienced reduced velocity due to academic workload. Several routing features required additional integration time and were scheduled for completion in Sprint 4.
+
+---
+
+### Burndown Chart
+
+The Sprint 3 burndown chart reflects slower progress during the early stages of the sprint, followed by steady completion of the core navigation features.
+
+![Sprint 3 Burndown Chart](#)
+
+---
+
+## Sprint 3 Retrospective
 
 This sprint has been an overall rough time for the entire team. There has been a lack of communication, a lack of contribution, and time available for all members all around. The team acknowledges that we are behind schedule and aims to improve in future sprints to fix that.
 
 ---
 
-## What Went Well (Keep Doing)
+### What Went Well (Keep Doing)
 
 - Documentation has gone well (for what work was done) and better than previous sprints. The wiki was updated regularly to match the current changes in the repo.
 - PR reviews are generally more professional and comprehensive now.
@@ -214,7 +299,7 @@ This sprint has been an overall rough time for the entire team. There has been a
 
 ---
 
-## What We Should Improve (Start Doing)
+### What We Should Improve (Start Doing)
 
 - Our Team is behind in progress. Exams and other projects have occupied most of the team members resulting in the team being behind the original schedule.
 - Lack of team coordination was an issue this sprint. Lack of communication in team channels.
@@ -222,28 +307,28 @@ This sprint has been an overall rough time for the entire team. There has been a
 
 ---
 
-## What We Should Stop Doing
+### What We Should Stop Doing
 
 - Making multiple PRs without waiting for the previous PR to be approved and merged.
 - Taking long to approve or review PRs
 
 ---
 
-## What We Should Do More Of
+### What We Should Do More Of
 
 - More work and testing are needed.
 - Update the wiki and documentation regularly after each update to the repo.
 
 ---
 
-## What We Should Do Less Of
+### What We Should Do Less Of
 
 - Less delay in responding to messages or updates in team communication channels
 - Less postponing of tasks until close to sprint deadlines.
 
 ---
 
-## Action Items for the Next Sprint
+### Action Items for the Next Sprint
 
 - More work overall for the team.
 - Increase communication by holding more meetings.
@@ -256,39 +341,131 @@ This sprint has been an overall rough time for the entire team. There has been a
 
 ---
 
-### Sprint 4 Summary
+## Sprint 4 Summary
 
-*To be filled during Sprint 4*
+### Sprint Goal
+
+Sprint 4 focused on **completing the outdoor navigation system** and introducing the first features of the **Concordia shuttle integration**. This sprint finalized the routing features that were postponed from Sprint 3 while expanding the application to support cross-campus travel scenarios.
+
+The main objectives of this sprint were:
+
+- Complete the Google Directions API routing integration
+- Provide step-by-step navigation instructions
+- Allow users to choose different transportation modes
+- Enable cross-campus routing between SGW and Loyola
+- Introduce shuttle stop visibility on the map
+- Improve search functionality and accessibility features
 
 ---
 
-### Sprint 4 Retrospective
+### Sprint Execution
+
+- The team prioritized completing the routing functionality that had been pushed from Sprint 3.
+- The Google Directions API integration was finalized, enabling route visualization and step-by-step instructions.
+- Transportation mode selection was implemented to allow users to switch between walking, driving, and public transit routes.
+- The first shuttle-related feature was added, allowing users to **view shuttle stops directly on the map**.
+- Several additional shuttle planning features were started but postponed to Sprint 5.
+
+---
+
+### Scope Adjustments
+
+- Shuttle-related features required additional design and integration work.
+- As a result, several shuttle planning stories were **pushed to Sprint 5**.
+- Core routing functionality and accessibility improvements were prioritized to ensure a stable navigation experience before expanding shuttle planning features.
+
+---
+
+### Story Tracking Notes
+
+- Only features visible to users are included in the sprint table.
+- Internal development tasks such as API request optimization, route parsing improvements, and UI refactoring were tracked separately.
+- Documentation tasks were not included as user stories.
+
+---
+
+### Planned User Stories
+
+| Story ID | User Story | Planned USP | Status |
+|--------|-----------|-------------|--------|
+| US-3.1 | View shuttle stops on the map | 2 | DONE |
+| US-1.10 | Accessible Building Status Labels | 2 | DONE |
+| US-2.4 | Display route directions on the map using Google Directions API | 5 | DONE |
+| US-2.6 | Choose transportation mode (Walk, Car, Public transport) | 3 | DONE |
+| US-2.7 | Show step-by-step direction instructions | 3 | DONE |
+| US-1.8 | Accessible Bottom Search Button | 2 | DONE |
+| US-2.2 | Select start and destination by searching building name | 3 | DONE |
+| US-2.5 | Support SGW <-> Loyola routing | 3 | DONE |
+| US-3.2 | Show time-aware shuttle schedule information | 5 | PUSHED to Sprint 5 |
+| US-3.3 | Provide location-aware nearest shuttle stop | 3 | PUSHED to Sprint 5 |
+| US-3.4 | Get directions to a shuttle stop | 2 | PUSHED to Sprint 5 |
+| US-3.5 | Plan a trip between SGW and Loyola using the shuttle | 8 | PUSHED to Sprint 5 |
+| **Total** |  | **41** | **23 Complete** |
+
+---
+
+### Release Outcome
+
+By the end of Sprint 4, the application supports:
+
+- Displaying navigation routes between buildings
+- Showing step-by-step route instructions
+- Allowing users to choose between walking, driving, and public transit
+- Supporting cross-campus navigation between SGW and Loyola
+- Searching for buildings by name
+- Viewing shuttle stops directly on the campus map
+- Improved accessibility for building status and search interactions
+
+These improvements significantly expand the application's navigation capabilities and prepare the system for **full shuttle route planning features in Sprint 5**.
+
+---
+
+### Project Velocity After Sprint 4
+
+- **Planned User Story Points:** 41  
+- **Completed User Story Points:** 23  
+- **User Stories Pushed to Next Sprint:** 4  
+- **User Stories Removed:** 0  
+
+Sprint 4 delivered most of the routing features required for campus navigation while laying the groundwork for the shuttle-based trip planning system.
+
+---
+
+### Burndown Chart
+
+The Sprint 4 burndown chart shows consistent progress throughout the sprint, with a steady reduction of remaining work as routing and accessibility features were completed.
+
+![Sprint 4 Burndown Chart](#)
+
+---
+
+## Sprint 4 Retrospective
 
 *To be filled after Sprint 4 completion*
 
 ---
 
-## Release 3
+# Release 3
 
-### Sprint 5 Summary
+## Sprint 5 Summary
 
 *To be filled during Sprint 5*
 
 ---
 
-### Sprint 5 Retrospective
+## Sprint 5 Retrospective
 
 *To be filled after Sprint 5 completion*
 
 ---
 
-### Sprint 6 Summary
+## Sprint 6 Summary
 
 *To be filled during Sprint 6*
 
 ---
 
-### Sprint 6 Retrospective
+## Sprint 6 Retrospective
 
 *To be filled after Sprint 6 completion*
 
