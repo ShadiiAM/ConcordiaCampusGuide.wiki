@@ -75,6 +75,16 @@ Each bug report should include:
 
 
 - [Clicking on Map Markers creates a GoogleMaps Hyperlink Button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/179)  `Low` `UI/UX`
+  - **Description**: Tapping a map marker causes Google Map's deeplink button to appear at the bottom-right of the screen. If accidently clicked, this will result in the user exiting the app.
+
+  - **Steps to reproduce the bug**: Go to the map's screen -> Search "Concordia University" -> Press Enter -> Tap/click a map marker -> Google map button appears at the bottom-right corner of the screen
+
+  - **Device**: Pixel 3, Android 16 (API 36) 
+
+
+
+
+
 - [Accessibility direction buttons are open by default when loading the app](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/180) `Low` `UI/UX`
 - [Accessibility direction button open when switching between tabs](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/181) `Low` `UI/UX`
 - [Calendar Page UI is not visible when loaded in phone emulator](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/186) `Medium` `UI/UX` `Functionality`
