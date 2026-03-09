@@ -47,8 +47,34 @@ Each bug report should include:
 **Duration**: Jan 26 - Feb 8, 2026
 
 - [Old pin marker remains on SGW campus and persists across campus switches](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/146)  `Medium`  `Functionality` `Fixed`
+  - **Description:** An old (legacy) map pin with an outdated design is staying visible on the SGW Campus. It does not go away when switching between campus (Loyola/SGW) back and forth.
+
+  - **Steps to reproduce:** Launch the app -> Wait for the SGW map to fully load -> Old pin maker appears -> Switch to Loyola Campus -> Switch back to SGW Campus -> Pin still appearing
+
+  - **Root cause:** A marker was hardcoded directly on the `onMapReady()`, so it could not be removed by the overlay system when switching campus.
+
+  - **Fix:** remove from `onMapReady()` the hardcoded `addMarker()`
+
+  - **Fixing PR:** #152
+
+  - **Device: Pixel 9A (Emulator), Android 14
+
+
+
 - [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)  `Low` `UI/UX`
+
+  - **Description:** When setting the font size to maximum in the accessibility settings, the word "Directions", found in the bottom navigation bar, doesn't fit and the 's' gets pushed to a new line.
+
+  - **Steps to reproduce:** Go to accessibility settings -> Set the font size to maximum -> Go back to the main menu screen -> "Directions" is split across two different lines
+
+  - **Root cause:** The nav bar labels did not have a maximum text size limit. Therefore, they were overflowing at large font sizes
+
+  - **Device:** Google Pixel 8, Android 16
+
 - [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High` `UI/UX`
+
+  -*
+
 - [Screen ocasionally gets stuck and shakes when accessing building information pop up](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160)  `Low` `UI/UX`
   - **Description**: When opening the information pop up menu in the extended view, if the view is capable of filling the screen there is a chance that swiping upwards causes the menu to shake uncontrollably
   - **Steps to reproduce the bug**: Open the app -> Open the map -> Click on a building -> Tap the View More Button -> Swipe up from the top part of the building until it starts shaking.
@@ -106,16 +132,6 @@ Each bug report should include:
   - **Fix:** No fix yet, to be implemented
 
 
-
-- [Accessibility direction buttons are open by default when loading the app](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/180) `Low` `UI/UX`
-  - **Description:** On the map screen, after collapsing the accessibility controls, navigating to another tab and returning will make them re-expand automatically
-
-  - **Steps to reproduce:** Open the application -> Wait for the map screen to be fully loaded -> Collapse the accessibility controls -> Navigate to any other tab -> Return to the map screen -> Controls have now re-expanded
-
-  - **Device:** Every device
-
-
-  - **Fix:** No fix yet, to be implemented
 
 
 - [Accessibility direction button open when switching between tabs](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/181) `Low` `UI/UX`
