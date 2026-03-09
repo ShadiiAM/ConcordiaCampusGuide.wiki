@@ -203,17 +203,17 @@ Please view google doc listed above for detailed mockups per user story.
 
 Please view google doc listed above for detailed mockups per user story.
 
-- US-5.1 - View an indoor floor map for a building
-- US-5.2 - Locate and select rooms on an indoor map (start and destination)
-- US-5.3 - Show the shortest indoor path on the same floor
-- US-5.4 - Provide accessible indoor routing (disability-friendly)
-- US-5.5 - Highlight indoor points of interest (POIs)
-- US-5.6 - Show indoor directions between floors
-- US-5.7 - Support indoor-to-indoor navigation across campuses (SGW <-> Loyola)
-- US-6.1 - View outdoor POIs on the map
-- US-6.2 - Filter POIs by category
-- US-6.4 - View details for a selected POI
-- US-6.5 - Get directions to a selected POI
+- [US-5.1 - View an indoor floor map for a building](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_5-1_mockups.pdf)
+- [US-5.2 - Locate and select rooms on an indoor map (start and destination)](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_5-2_mockups.pdf)
+- [US-5.3 - Show the shortest indoor path on the same floor](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_5-3_mockups.pdf)
+- [US-5.4 - Provide accessible indoor routing (disability-friendly)](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_5-4_mockups.pdf)
+- [US-5.5 - Highlight indoor points of interest (POIs)](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_5-5_mockups.pdf)
+- [US-5.6 - Show indoor directions between floors](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_5-6_mockups.pdf)
+- [US-5.7 - Support indoor-to-indoor navigation across campuses (SGW <-> Loyola)](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_5-7_mockups.pdf)
+- [US-6.1 - View outdoor POIs on the map](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_6-1_mockups.pdf)
+- [US-6.2 - Filter POIs by category](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_6-2_mockups.pdf)
+- [US-6.4 - View details for a selected POI](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_6-4_mockups.pdf)
+- [US-6.5 - Get directions to a selected POI](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/US_6-5_mockups.pdf)
 
 ### Product Owner Feedback
 
@@ -231,6 +231,8 @@ Please view google doc listed above for detailed mockups per user story.
 
 Linked pdfs will be added for shortcut purposes shortly.
 
+[Updated US-5.2](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/%5BUPDATE%5DUS_5-2_mockups.pdf)
+[Updated-5.4](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/UI%20mockups/Sprint%204%20%26%205/%5BUPDATE%5DUS_5-4_mockups.pdf)
 ---
 
 ## Design Guidelines
