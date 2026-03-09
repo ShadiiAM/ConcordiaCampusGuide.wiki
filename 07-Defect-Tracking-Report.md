@@ -57,7 +57,7 @@ Each bug report should include:
 
  - **Fixing PR:** [#152](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/152)
 
-  - **Device: Pixel 9A (Emulator), Android 14
+  - **Device:** Pixel 9A (Emulator), Android 14
 
 
 
