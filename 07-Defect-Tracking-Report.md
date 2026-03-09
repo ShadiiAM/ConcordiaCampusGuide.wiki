@@ -50,8 +50,17 @@ Each bug report should include:
 - [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)  `Low` `UI/UX`
 - [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High` `UI/UX`
 - [Screen ocasionally gets stuck and shakes when accessing building information pop up](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160)  `Low` `UI/UX`
+  - **Description**: When opening the information pop up menu in the extended view, if the view is capable of filling the screen there is a chance that swiping upwards causes the menu to shake uncontrollably
+  - **Steps to reproduce the bug**: Open the app -> Open the map -> Click on a building -> Tap the View More Button -> Swipe up from the top part of the building until it starts shaking.
+  - **Fix**: [#175](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/175) refactored the app to make the map screen composable and removed all map markers as there was too much clutter. This inadvertently fixed the issue.
 - [Clicking on polygon's markers does not display the building informations](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/168)  `Medium` `Functionality`
+  - **Description**: Clicking on polygon's markers does not display the building information, as opposed to clicking on the polygons directly.
+  - **Steps to reproduce the bug**: Open the app -> Open the map -> Click on a building's marker -> The information does not display
+  - **Fix**: [#175](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/175) refactored the app to make the map screen composable and removed all map markers as there was too much clutter. This fixed the issue as there were no longer any map markers.
 - [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169)  `Medium` `Functionality`
+  - **Description**: When changing building, the old highlighted one stays highlighted. This does not happen if the user steps outside than enter another building. Only happens when the user step from one building directly into an other.
+  - **Steps to reproduce the bug**: Open the app -> Open the map -> Accept the location permissions -> Set the location to one building -> Set the location to another building -> The 2 are highlighted
+  - **Fix**: [#172](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/172) was made to fix the issue by modifying the code to reset all overlays to default style before checking which building is hit.
 
 **Summary**:
 - Total Bugs: 6
