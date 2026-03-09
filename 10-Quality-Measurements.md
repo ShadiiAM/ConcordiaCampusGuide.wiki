@@ -86,7 +86,7 @@ The following metrics are measured using SonarQube/SonarCloud:
 - **[Planned] Refactor high-complexity functions.** This can be done trough function extraction in most cases.
 - **[Ongoing]** Newly implemented feature have higher comment density. The "Directions" folder being a good exemple of it. 
 - **[Ongoing] Maintain zero duplication, zero security vulnerabilities, and low technical debt** through continued code review practices.
-- **[Ongoing]** Fixing code violations. Specifically replace wildcard imports with explicit imports. Remove duplicate imports in `MapsScreen.kt` during refactor commit. Change `var` to `val`. 
+- **[Ongoing]** Fixing code violations. Specifically replace wildcard imports with explicit imports. Remove duplicate imports in `MapsScreen.kt` during refactor pull request: https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/175. Change `var` to `val`. 
 
 ---
 
