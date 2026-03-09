@@ -88,6 +88,9 @@ Each bug report should include:
 - [Accessibility direction buttons are open by default when loading the app](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/180) `Low` `UI/UX`
 - [Accessibility direction button open when switching between tabs](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/181) `Low` `UI/UX`
 - [Calendar Page UI is not visible when loaded in phone emulator](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/186) `Medium` `UI/UX` `Functionality`
+    - **Description**: When running just the software emulator, the UI in the calendar page is visible. It is covered when the app is run in a phone emulator with the actual phone borders. This renders the functionality of the date picker useless.
+  - **Steps to reproduce the bug**: Open the app -> Go to the calendar screen
+  - **Fix**: No fix yet, to be implemented.
 
 #### Bugs fixed from previous sprint(s):
 
