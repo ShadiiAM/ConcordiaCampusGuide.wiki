@@ -658,7 +658,7 @@ Example: Full heatmap chart:
 
 <img width="1788" height="627" alt="image" src="https://github.com/user-attachments/assets/92bc6dbd-d066-4219-96c4-e91c22d50ea8" />
 
-Full reports are in [Analysis folder](https://github.com/ShadiiAM/ConcordiaCampusGuide/tree/Usability-IRL-USERS-TRACKER/Documentation/Usability/analysis)
+Full reports are in [Analysis folder](https://github.com/ShadiiAM/ConcordiaCampusGuide/tree/main/Documentation/Usability/analysis)
 
 
 
