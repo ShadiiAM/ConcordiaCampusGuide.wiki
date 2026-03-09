@@ -227,7 +227,9 @@ Please view google doc listed above for detailed mockups per user story.
 
 
 #### Updates Based on Feedback
-- To be added after meeting with PO (08/03)
+- Updates have been completed and can be found in the google document linked above. Updates can be found highlighted in red and labelled as `UPDATE after meeting with PO`.
+
+Linked pdfs will be added for shortcut purposes shortly.
 
 ---
 
