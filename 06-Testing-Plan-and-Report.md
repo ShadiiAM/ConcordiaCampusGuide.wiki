@@ -588,20 +588,34 @@ US-2.7: Step-by-Step Direction Instructions
 
 The following usability metrics will be tracked:
 
-1. **Task Completion Rate**: Percentage of users who complete tasks successfully
+1. **Task Completion Rate**: 100%   (some, 0 to 2 per task no more, users didnt perfectly complete task (stopped at building suggestion etc)) 
 2. **Time on Task**: Average time to complete each task
+
+| Task | Average Time |
+| --- | --- |
+| Task 1 (Change accessibility settings ) | 107.46 seconds |    (contained large outlier without which it is 53 second mean)
+| Task 2 (Change calendar date) | 15.6 seconds |
+| Task 3 (Get shuttle full schedule) | 34.3 seconds |
+| Task 4 (Find directions to building) | 36.7 seconds |
+
 3. **Error Rate**: Number of errors per task
-4. **Satisfaction Score**: User satisfaction rating (1-5 scale)
-5. **Navigation Efficiency**: Number of steps to reach goal
+4. **Satisfaction Score**: 4.2 / 5
+5. **Navigation Efficiency**: 
+
+| Task | Average steps taken (floor function applied)|
+| --- | --- |
+| Task 1 (Change accessibility settings ) | 9 steps |
+| Task 2 (Change calendar date) | 5 steps |
+| Task 3 (Get shuttle full schedule) | 4 steps |
+| Task 4 (Find directions to building) | 4 steps |
 
 ### 6.5.2 Tools
 
 Usability testing tools under consideration:
 
-- **Firebase Analytics**: User behavior tracking
-- **Hotjar** or **FullStory**: Session recording and heatmaps
-- **UserTesting.com**: Remote usability testing
-- **Google Analytics**: User flow analysis
+- **Android Studio Profiler**: Capture slow loads from user tests
+- **Custom Log tracking and real system time (manual)**: track\log user interactions across app and times taken from previous interactions 
+- **Firebase Analytics**: logs custom events with timestamps
 
 Tool selection will be based on:
 - Cost and availability
@@ -613,38 +627,40 @@ Tool selection will be based on:
 
 #### Test User Demographics
 
-- **Age Range**: 18-30 (primary student demographic)
-- **Gender**: Balanced representation
-- **Technical Expertise**: Mix of tech-savvy and average users
-- **Campus Familiarity**: Mix of new and experienced students
-- **Accessibility Needs**: Include users with various accessibility requirements
+- **Age Range**: 2 users in 20s, 2 users in 30s, and 3 users in 50s
+- **Gender**: 4 Females, 3 males
+- **Technical Expertise**: balanced split with 1 to 2 users across each category(not used to apps, familiar but not saavy, average, tech saavy, very tech saavy)
+- **Campus Familiarity**: 3 never visted, 3 familiar, and 1 visited once or twice
+- **Accessibility Needs**: Include users with various accessibility requirements (not currently met)
 
 #### Sample Size
 
-- Minimum 10 users per round of testing
+- Minimum 7 users per round of testing
 - Include representatives from each persona group
 
 ### 6.5.4 Test Results
 
-*To be filled after usability testing sessions*
 
-Results will include:
-- Heatmaps showing interaction patterns
-- Misclick analysis
-- Task completion times
-- User error reports
-- Engagement metrics
+Results:
+
+Example: Full heatmap chart:
+
+<img width="1788" height="627" alt="image" src="https://github.com/user-attachments/assets/92bc6dbd-d066-4219-96c4-e91c22d50ea8" />
+
+Full reports are in [Analysis folder](https://github.com/ShadiiAM/ConcordiaCampusGuide/tree/Usability-IRL-USERS-TRACKER/Documentation/Usability/analysis)
+
+
 
 ### 6.5.5 Analysis and Actions
 
-*To be filled with analysis of test results*
-
-Analysis will identify:
+Analysis:
 - UI pain points
-- Navigation issues
-- Confusing elements
+   - Shuttle dismiss is maybe unclear? users took an average 16s to close the shuttle stop schedule. (maybe they were checking their remaining tasks)
+- Confusing elements: 
+   - Two different route completion methods (Top Bar vs Bottom Card)
 - Areas for improvement
-
+   - Profile button not prominent enough, some users took too long to get it (ignoring the very large outlier)
+   - Change of design colors or default theme. Two users complained about theme and one stated they would prefer a dark mode.
 #### UI Improvement Pull Requests
 
 Links to pull requests implementing UI improvements based on usability testing:
