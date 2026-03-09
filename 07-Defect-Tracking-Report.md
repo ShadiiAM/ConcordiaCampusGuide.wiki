@@ -55,7 +55,7 @@ Each bug report should include:
 
   - **Fix:** remove from `onMapReady()` the hardcoded `addMarker()`
 
-  - **Fixing PR:** #152
+ - **Fixing PR:** [#152](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/152)
 
   - **Device: Pixel 9A (Emulator), Android 14
 
@@ -73,7 +73,13 @@ Each bug report should include:
 
 - [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High` `UI/UX`
 
-  -*
+  - **Description:** When opening the user settings from the map screen, the page's content is pushed too high, which covers the back button and makes it impossible to go back. Opening the same page from the home screen works fine.
+
+  - **Steps to reproduce:** Launch the app -> Go to the map screen -> Tap the 'Account' icon -> Page content is too high and the back button gets blocked
+
+  - **Root cause:** The map screen was not properly applying the padding for the system bars. The settings page layout would shift upward compared to when it was opened from the home screen
+
+  - **Device:** Pixel 9A (Emulator), Android 14
 
 - [Screen ocasionally gets stuck and shakes when accessing building information pop up](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/160)  `Low` `UI/UX`
   - **Description**: When opening the information pop up menu in the extended view, if the view is capable of filling the screen there is a chance that swiping upwards causes the menu to shake uncontrollably
@@ -150,11 +156,13 @@ Each bug report should include:
 
 - [At max Text size value, "Directions" doesn's fit in the bottom menu](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/147)  `Low` `UI/UX` `Fixed`
   - **Fix:** Implemented text scaling constraints via the `AccessibleText()` component. The navigation labels now correctly scale and remain fully readable, even at maximum font size.
-  - **Fixing PR:** [[#177] (https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177)](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177) — Commit `c3c9156` – *Fix font sizing so it fits correctly*
+  - **Fixing PR:** [#177](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177) — Commit `c3c9156` – *Fix font sizing so it fits correctly*
 
 
 - [User settings page renders too high when accessed from map screen, blocking back button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/148)  `High` `UI/UX` `Fixed`
   - **Fix:** Ensured consistent Scaffold configuration across all navigation paths and applied proper system bars padding, regardless of the origin screen.
+ 
+  - **Fixing PR:** [#177](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177)
 
 - [When changing building, the old highlighted one stays highlighted](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/169) `Medium` `Functionality` `Fixed`
   - **Description**: When a user moves directly from one building to another without going outside first, both buildings would remain highlighted at the same time instead of only the current one.
