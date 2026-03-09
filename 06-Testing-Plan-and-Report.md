@@ -628,9 +628,9 @@ Issues found this pilot testing:
 
 Steps for future full usability testing plan:
 
-- Android studio profile can be introduced for larger usability testing in the future to ensure that there are no inflated times due to slow rendering from the app itself.
+- Android studio Profiler can be introduced for larger usability testing in the future to ensure that there are no inflated times due to slow rendering from the app itself.
 - Firebase analytics can serve as a backup/validator for the recorded data. 
-- Mixplan will not be chosen moving forward since a paid plan required for any meaningful scale and its complexity in integration and setup compared to the other coices.
+- Mixpanel will not be chosen moving forward since a paid plan required for any meaningful scale and its complexity in integration and setup compared to the other coices.
 
 ### 6.5.3 User Group Characteristics
 
