@@ -532,9 +532,9 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
 ---
 US-2.7: Step-by-Step Direction Instructions
 
-  [GIF — paste here]
-
-  Test File: DirectionsStepByStepE2ETest.kt
+  ![ScreenRecording2026-03-08at10 08 33PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/62f9f74b-a1b6-4bdb-831d-d20b4db4e485)
+  
+Test File: DirectionsStepByStepE2ETest.kt
 
   Test Steps:
   1. Launch main activity
