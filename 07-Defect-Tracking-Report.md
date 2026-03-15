@@ -207,11 +207,15 @@ Each bug report should include:
 
 ### Sprint 5 Bug Reports
 
+#### Bugs fixed from previous sprint(s):
+- [Calendar Page UI is not visible when loaded in phone emulator](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/186) `Medium` `UI/UX` `Functionality` `Fixed`
+- [Accessibility direction buttons are open by default when loading the app](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/180) `Low` `UI/UX` `Fixed`
+- [Accessibility direction button open when switching between tabs](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/181) `Low` `UI/UX` `Fixed`
 
 **Summary**:
-- Total Bugs: TBD
-- Fixed: TBD
-- Remaining: TBD
+- Total Bugs: 3
+- Fixed: 3
+- Remaining: 0
 
 ---
 
