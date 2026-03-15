@@ -191,6 +191,9 @@ Each bug report should include:
 #### Bugs fixed from previous sprint(s):
 
 - [User settings does not save after closing app bug](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/173)  `Medium` `UI/UX` `Fixed`
+  - **Fix:** Implemented proper data persistence for user settings using SharedPreferences/DataStore and ensured settings are saved immediately when changed. Then added proper initialization to load saved settings on app launch
+  - **Fixing PR:** [#177](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/177)
+
 - [Clicking on Map Markers creates a GoogleMaps Hyperlink Button](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/179)  `Low` `UI/UX`
 
 #### New Original bugs found:
@@ -209,8 +212,18 @@ Each bug report should include:
 
 #### Bugs fixed from previous sprint(s):
 - [Calendar Page UI is not visible when loaded in phone emulator](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/186) `Medium` `UI/UX` `Functionality` `Fixed`
+  - **Fix:** Refactored the code, making the calendar page anchored to the bottom of the screen and added spacers to mitigate issues with varying phone types. 
+  - **Fixing PR:** [#201](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/201)
+
 - [Accessibility direction buttons are open by default when loading the app](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/180) `Low` `UI/UX` `Fixed`
+
+  - **Fix:** Set visibleControls variable as false.
+ 
+  - **Fixing PR:** [#216](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/216)
 - [Accessibility direction button open when switching between tabs](https://github.com/ShadiiAM/ConcordiaCampusGuide/issues/181) `Low` `UI/UX` `Fixed`
+ 
+  - **Fix:** Introduced view model that stores visibleControls boolean value outside map screen to maintain between screen switches.
+  - **Fixing PR:** [#216](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/216)
 
 **Summary**:
 - Total Bugs: 3
