@@ -92,7 +92,8 @@ for improved readability and testability.
 
 | Refactoring Type | Reason | Commit Link |
 |-----------------|--------|-------------|
-| TBD | TBD | TBD |
+| Substitute Algorithm | Changed testing rule from ActivityScenarioRule` to `createAndroidComposeRule` | [Merge PR - Fix Accessibility Direction Button reported Bugs
+](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/216) |
 
 ---
 
