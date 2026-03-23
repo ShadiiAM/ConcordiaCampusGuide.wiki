@@ -476,8 +476,9 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
                                                                                                                                                                                                                                         
    
 ![ us-1 10-text-accessibility](https://github.com/user-attachments/assets/550f76f5-50be-4f0e-9799-8a4ff7abce71)
-                                                                                                                                                      
-                                                                                                                                                                                                                                        
+           
+                                                                                                                                           
+  [US-1.10 AT](https://drive.google.com/file/d/1sKXod-DnYwtkshYUbBgL0vODFxui_KwX/view?usp=sharing)                                                                                                                                                                                                                                   
   Test File: TextAccessibilityUITest.kt                                                                                                                                                                                                 
                                                                                                                                                                                                                                         
   Test Steps:                                                                                                                                                                                                                           
@@ -577,12 +578,61 @@ Test File: DirectionsStepByStepE2ETest.kt
 
   Expected Results: Shuttle stop markers are visible on both campuses, map remains stable and crash-free during all interactions.
 
-  ---
+   ---
+   US-3.2 — Show time-aware shuttle schedule information
+   US-3.3 — Provide location-aware nearest shuttle stop
+   US-3.4 — Get directions to a shuttle stop
+
+   A single E2E test shows all the needed criteria
+   [AT 19 GIF](https://drive.google.com/file/d/1Tl3cCPgMTtc8dKpqlsID03dR-nbbdH3E/view?usp=sharing)
+
+  Test File: AT19GetDirectionToShuttleStop.kt
+
+  Test Steps:
+  1. Launch main activity
+  2. Wait for the map to fully load
+  3. Click Shuttle Marker
+  4. See Time Aware schedule information
+  5. Click on directions
+  6. Wait for route to load
+---- Test 2
+  1. Launch main activity
+  2. Wait for the map to fully load
+  3. Click on search bar
+  4. search "Shu"
+  5. Find the nearest aware shuttle suggestions with [nearest] tag
+  6. Click on SGW shuttle suggestion
+  7. Click on go
+  8. Wait for route to load
+  9. See route to shuttle stop
+
+
+  Expected Results: Can see a directions button from the shuttle marker and time aware schedule information. Additonally can see nearest tag in shuttle search
+
+   ---
+  US-3.5: Plan a trip between SGW and Loyola using the shuttle
+
+![AT 20 GIF](https://github.com/user-attachments/assets/47d2e138-33b1-4983-8d7d-9cc931112941)
+
+  Test File: AT20PlanTripUsingShuttle.kt
+
+  Test Steps:
+  1. Launch main activity
+  2. Wait for the map to fully load
+  3. Search For Location on other campus than user (H building)
+  4. Click H building Suggestion
+  5. Choose transit travel mode
+  6. Click GO
+  7. Confirm tag states that the path uses concordia shuttle
+  8. Confirm path is red to signify change from normal transit paths
+
+  Expected Results: Red path with tag stating that this path uses Concordia Shuttle and creates route from user to other campus.
+
+   ---
+
   Screen Readers Accessibility test
 
 [![Screen Readers test](https://www.adshot.io/wp-content/uploads/2020/04/3.jpg)](https://www.youtube.com/watch?v=2a1mOusoqE4)
-
-
 
 ## 6.5 Usability Testing
 
