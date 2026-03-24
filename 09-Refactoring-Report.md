@@ -96,7 +96,7 @@ for improved readability and testability.
 |Extract Class| `NearestShuttleStopFinder` isolated from `MapScreen` |[feat: implement US-3.3 nearest shuttle stop](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/218)|
 |Substitute Algorithm| Updated the `buildingSuggestions` with a scoring system based on relevance |[Add scoring and ranked building suggestions](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/222)|
 |Substitute Algorithm| reworked `buildingSuggestions`|[Merge directions modals](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/223)|
-||||
+|Introduce Local Extension|creates a `ShuttleViewModel` to hold all shuttle states to reduce complexity|[Fix: Merge shuttle and building search results + extract ShuttleViewModel](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/231)|
 
 ---
 
