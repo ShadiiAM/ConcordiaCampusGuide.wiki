@@ -92,8 +92,11 @@ for improved readability and testability.
 
 | Refactoring Type | Reason | Commit Link |
 |-----------------|--------|-------------|
-| Substitute Algorithm | Changed testing rule from ActivityScenarioRule` to `createAndroidComposeRule` | [Merge PR - Fix Accessibility Direction Button reported Bugs
-](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/216) |
+| Substitute Algorithm | Changed testing rule from ActivityScenarioRule` to `createAndroidComposeRule` | [Merge PR - Fix Accessibility Direction Button reported Bugs](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/216) |
+|Extract Class| `NearestShuttleStopFinder` isolated from `MapScreen` |[feat: implement US-3.3 nearest shuttle stop](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/218)|
+|Substitute Algorithm| Updated the `buildingSuggestions` with a scoring system based on relevance |[Add scoring and ranked building suggestions](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/222)|
+|Substitute Algorithm| reworked `buildingSuggestions`|[Merge directions modals](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/223)|
+||||
 
 ---
 
