@@ -108,7 +108,7 @@ The following metrics are measured using SonarQube/SonarCloud:
 | Convention Violations | TBD | <50 | TBD |
 
 #### Actions Taken
-*To be documented*
+[Planned] We need to create more comments to increase the comment density.
 
 ---
 
