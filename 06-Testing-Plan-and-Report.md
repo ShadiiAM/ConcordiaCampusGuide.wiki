@@ -627,7 +627,29 @@ Test File: DirectionsStepByStepE2ETest.kt
   8. Confirm path is red to signify change from normal transit paths
 
   Expected Results: Red path with tag stating that this path uses Concordia Shuttle and creates route from user to other campus.
+---
 
+ US-6.1: View outdoor POIs on the map
+
+![AT36 GIF](https://github.com/user-attachments/assets/3082eee7-f100-4f53-833c-5f168d44fdc3)
+
+  Test File: AT36ViewOutdoorPOI.kt
+
+  Test Steps:
+  1. Launch main activity
+  2. Navigate to POI screen
+  4. Verify that **outdoor POIs** appear on the map as **markers**.
+  5. Compare marker visuals and verify POI markers are **visually distinct** from:
+   - building markers/polygons
+   - shuttle stop markers
+  6. Verify the displayed POIs remain **within specified distance**
+  7. **Error handling check:** disable network (or simulate API failure if supported) or restrict filters to no possible POIs.
+  8. Verify the app shows a **clear error message** (toast/snackbar/dialog) and **does not crash**.
+  9. Navigate to a POI marker (tap/select it or focus it using accessibility navigation).
+ 10. Verify each POI marker has an accessible **label/description** that the screen reader can read.
+
+
+  Expected Results: Distinct POIs load successfully, the app does not crash and the labels are shown with accessible messages.
    ---
 
   Screen Readers Accessibility test
