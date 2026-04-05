@@ -227,7 +227,7 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
   | US-5.2: Locate and Select Rooms on Indoor Map | ✅ Accepted | Accepted by PO March 22nd |                                                                                                                                                                                                                                  
   | US-5.3: Show the shortest indoor path on the same floor | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
   | US-5.4: Accessible Indoor Routing | ✅ Accepted | Accepted by PO March 22nd |                                                                                                                                                                                                                                  
-  | US-5.5:  | ✅ Accepted | Accepted by PO  |                                                                                                                                                                                                                                  
+  | US-5.5: Highlight indoor points of interest | ✅ Accepted | Accepted by PO  |                                                                                                                                                                                                                                  
   | US-5.6: Indoor Directions Between Floors | ✅ Accepted | Accepted by PO March 22nd |                                                                                                                                                                                                                                  
   | US-5.7: Indoor-to-Indoor Navigation Across Campuses | ✅ Accepted | Accepted by PO March 22nd |     
   | | |   |                                                                                                                                                                                                                                                                                                                                                                                                                                                            
@@ -282,7 +282,30 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
   - [US-5.7] #255 - Indoor-to-Indoor Navigation Across Campuses
 
   #### Release 3 - Sprint 6                                                                                                                                                                                                             
+  - [US-2.1] #251 - Select start and destination by tapping buildings on the map
+  - [US-2.3] #251 - Use my current location/current building as the start location
+  - [US-2.4] #251 - Display route directions on the map using Google Directions
 
+  - [US-3.3] #251 - Nearest Shuttle Stop
+  - [US-3.4] #251 - Get directions to a shuttle stop
+  - [US-3.5] #251 - Plan a trip between SGW and Loyola using the shuttle
+
+  - [US-4B.1] #251 - Connect to Concordia Open Data API
+  - [US-4B.2] #251 - Allow user to configure which courses to track
+  - [US-4B.3] #251 - Retrieve schedules and classroom locations for tracked courses
+  - [US-4B.4] #251 - Determine the next class based on current time
+  - [US-4B.5] #251 - Resolve classroom/building location to a campus destination
+  - [US-4B.6] #251 - Generate directions to the next class
+
+  - [US-5.3] #251 - Show the shortest indoor path on the same floor
+  - [US-5.5] #251 - Highlight indoor points of interest
+
+  - [US-6.1] #251 - View outdoor POIs on the map
+  - [US-6.2] #251 - Filter POIs by category
+  - [US-6.3] #251 - Show nearest POIs based on current location
+  - [US-6.4] #251 - View details for a selected POI
+  - [US-6.5] #251 - Get directions to a selected POI
+  - [US-6.6] #251 - Support range-based POI search
                                                                                                                                                                                                                                         
   ---                                                                                                                                                                                                                                   
                                                                                                                                                                                                                                         
