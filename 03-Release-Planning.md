@@ -573,6 +573,8 @@ By the end of Sprint 5, the app supports:
 --- 
 ### Burndown Chart
 
+![Sprint 5 burndown chart](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Burndown_Charts/S5_Burndown_chart.png)
+
 ### Sprint 5 Retrospective
 
 ### What went well
@@ -662,6 +664,8 @@ The app is fully implemented and has all the functionalities required!
 ---
 
 ### Burndown Chart
+
+![Sprint 6 burndown chart](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Burndown_Charts/S6_Burndown_chart.png)
 
 ---
 
