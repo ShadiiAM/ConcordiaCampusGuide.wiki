@@ -202,8 +202,42 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
   | US-2.6: Transportation Mode Selection for Directions | ✅ Accepted | Accepted by PO March 8 |
   | US-2.7: Step-by-Step Direction Instructions | ✅ Accepted | Accepted by PO March 8 |
   | US-3.1: View Shuttle Stops on the Map | ✅ Accepted | Accepted by PO March 8 |
-  | US-3.2: View Shuttle Schedule Information | ✅ Accepted | Accepted by PO March 9 |                                                                                                                                                                                                                                        
-  
+  | US-3.2: View Shuttle Schedule Information | ✅ Accepted | Accepted by PO March 9 |             
+
+#### Release 3 - Sprint 5 & 6
+
+  | User Story | Status | Notes |
+  |------------|--------|-------|
+  | US-2.1: Select start and destination by tapping buildings on the map | ✅ Accepted | Accepted by PO April 5th |
+  | US-2.3: Use my current location/current building as the start location  | ✅ Accepted | Accepted by PO April 5th |
+  | US-2.4: Display route directions on the map using Google Directions | ✅ Accepted | Accepted by PO April 5th |
+  | | |   |                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+  | US-3.3: Nearest Shuttle Stop | ✅ Accepted | Accepted by PO April 5th |
+  | US-3.4: Get directions to a shuttle stop | ✅ Accepted | Accepted by PO April 5th |
+  | US-3.5: Plan a trip between SGW and Loyola using the shuttle | ✅ Accepted | Initial Partial Rejection march 22 - Accepted PO April 5th |  
+  | | |   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+  | US-4B.1: Connect to Concordia Open Data API | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+  | US-4B.2: Allow user to configure which courses to track | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+  | US-4B.3: Retrieve schedules and classroom locations for tracked courses | ✅ Accepted | Accepted by PO April 5th  |                                                                                                                                                                                                                                  
+  | US-4B.4: Determine the next class based on current time | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+  | US-4B.5: Resolve classroom/building location to a campus destination | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+  | US-4B.6: Generate directions to the next class | ✅ Accepted | Accepted by PO April 5th |  
+  | | |   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+  | US-5.1: View Indoor Floor Map for a Building | ✅ Accepted | Accepted by PO March 22nd |                                                                                                                                                                                                                                  
+  | US-5.2: Locate and Select Rooms on Indoor Map | ✅ Accepted | Accepted by PO March 22nd |                                                                                                                                                                                                                                  
+  | US-5.3: Show the shortest indoor path on the same floor | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+  | US-5.4: Accessible Indoor Routing | ✅ Accepted | Accepted by PO March 22nd |                                                                                                                                                                                                                                  
+  | US-5.5:  | ✅ Accepted | Accepted by PO  |                                                                                                                                                                                                                                  
+  | US-5.6: Indoor Directions Between Floors | ✅ Accepted | Accepted by PO March 22nd |                                                                                                                                                                                                                                  
+  | US-5.7: Indoor-to-Indoor Navigation Across Campuses | ✅ Accepted | Accepted by PO March 22nd |     
+  | | |   |                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+  | US-6.1: View outdoor POIs on the map | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+  | US-6.2: Filter POIs by category | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+  | US-6.3: Show nearest POIs based on current location | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+  | US-6.4: View details for a selected POI | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+  | US-6.5: Get directions to a selected POI | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+  | US-6.6: Support range-based POI search | ✅ Accepted | Accepted by PO April 5th |                                                                                                                                                                                                                                  
+
 **Legend:**                                                                                                                                                                                                                           
   - ✅ **Accepted** - Fully accepted by Product Owner                                                                                                                                                                                   
   - ⚠️ **Partial Approval** - Accepted with minor reservations or pending improvements                                                                                                                                                  
@@ -238,7 +272,17 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
   - [US-2.6] #195 - Transportation Mode Selection for Directions
   - [US-2.7] #206 - Step-by-Step Direction Instructions
   - [US-3.1] #207 - View Shuttle Stops on the Map
-  - [US-3.2] #208 - View Shuttle Schedule Information                                                                                                                                                                                                                         
+  - [US-3.2] #208 - View Shuttle Schedule Information   
+
+  #### Release 3 - Sprint 5                                                                                                                                                                                                             
+  - [US-5.1] #251 - View Indoor Floor Map for a Building
+  - [US-5.2] #252 - Locate and Select Rooms on Indoor Map
+  - [US-5.4] #253 - Accessible Indoor Routing
+  - [US-5.6] #254 - Indoor Directions Between Floors 
+  - [US-5.7] #255 - Indoor-to-Indoor Navigation Across Campuses
+
+  #### Release 3 - Sprint 6                                                                                                                                                                                                             
+
                                                                                                                                                                                                                                         
   ---                                                                                                                                                                                                                                   
                                                                                                                                                                                                                                         
