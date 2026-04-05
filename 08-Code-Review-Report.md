@@ -535,77 +535,301 @@ This PR implements shuttle schedule functionality and next-departure logic. It a
 
 ## Release 3
 
-### Top 5 Pull Requests - Release 3
+ ### Top 5 Pull Requests - Release 3
 
-*To be filled with the most extensive and in-depth code reviews*
+  #### PR #247: Indoor Navigation (EPIC 5)
+  **Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/247](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/247)
 
----
+  **Overview:**
+  The largest PR of Release 3, implementing the full indoor navigation epic (US-5.1, US-5.2, US-5.3, US-5.4, US-5.6, US-5.7). It introduces the indoor data layer (`IndoorGraphLoader`, `IndoorGraphRegistry`), room search
+  (`IndoorRoomSearchService`), same-floor routing (`IndoorPathfinder`), accessible routing with `avoidStairs`/`avoidEscalators` preferences, cross-floor routing (`CrossFloorRouter`), and a full indoor → outdoor → indoor multi-leg
+  flow (`IndoorOutdoorRouteRequest`). The `TopSearchSuggestion` sealed class unifies search results. Test coverage spans `IndoorPathfinderTest`, `IndoorGraphRegistryTest`, `IndoorNavigationViewModelTest`,
+  `IndoorOutdoorRouteRequestTest`, `AccessibilityStateTest`, and `AccessibilityPreferencesTest`. Closes #40, #41, #43, #45, #46.
 
-## Code Review Examples
+  **Key Issues Discussed**:
+  1. **Issue: Startup Performance — Eager Graph Loading**
+     - **Problem:** All indoor floor graphs are loaded at startup regardless of which floor the user visits, causing a noticeable increase in cold start time.
+     - **Discussion:**
+       - anhvimac, adamoug, and abdeljalilsennaoui all flagged a slower-than-usual app launch
+       - anhvimac asked whether lazy loading per floor was feasible
+     - **Resolution:** Approved with a recommendation to adopt lazy loading in a follow-up PR
+     - **Priority:** Medium — UX impact on startup
 
-### Example: Potential Concurrency Bug
+  2. **Issue: Callback Typo Causing Double Invocation + Leftover Placeholder Text**
+     - **Problem:** `onIndoorTopCardactiveChanged` (lowercase `a`) in `MapScreen.kt` duplicates `onIndoorTopCardActiveChanged`, causing both callbacks to fire on every state change. Additionally, leftover placeholder strings
+  (`"Building name or code???"`, `??` separators in suggestion rows, `// ??? add` comments) were left in the code.
+     - **Discussion:**
+       - ShadiiAM flagged both as "fix before next PR" items
+       - The typo is a silent functional regression; the placeholder strings are developer noise that should not ship
+     - **Resolution:** Both flagged for cleanup in a follow-up PR
+     - **Priority:** High — functional regression (typo) / code quality (placeholders)
 
-```kotlin
-// BEFORE: Incorrect usage
-val map = ConcurrentHashMap<String, Int>()
-if (!map.containsKey(key)) {
-    map[key] = computeValue()  // Race condition!
-}
+  3. **Issue: Dead Code in IndoorMapScreen**
+     - **Problem:** `IndoorTopBar()` and `IndoorRouteCard()` composables are defined in `IndoorMapScreen.kt` but never called anywhere.
+     - **Discussion:**
+       - Creates confusion about the canonical rendering approach for future contributors
+     - **Resolution:** Noted by ShadiiAM and abdeljalilsennaoui; removal deferred to follow-up
+     - **Priority:** Low — code clarity
 
-// AFTER: Correct usage
-val map = ConcurrentHashMap<String, Int>()
-map.computeIfAbsent(key) { computeValue() }
-```
+  4. **Issue: Test Isolation via Reflection**
+     - **Problem:** `TestIndoorRegistry` uses reflection to access a private field on `IndoorGraphRegistry` for test teardown.
+     - **Discussion:**
+       - Brittle: breaks if the private field name changes
+       - A `@VisibleForTesting fun resetForTests()` on the registry would be more maintainable
+     - **Resolution:** Accepted for this PR; ShadiiAM recommended the cleaner approach in a follow-up
+     - **Priority:** Low — test maintainability
 
-**Issue**: The check-then-act pattern with `containsKey()` is not atomic, creating a race condition.
+  5. **Issue: Growing ViewModel State in ConcordiaCampusGuideApp**
+     - **Problem:** `ConcordiaCampusGuideApp()` is managing approximately 25 state variables after this PR.
+     - **Discussion:**
+       - Extracting indoor coordination state into a dedicated ViewModel would reduce the app composable's complexity
+     - **Resolution:** Noted by ShadiiAM as a "nice to have" for a follow-up
+     - **Priority:** Medium — architecture maintainability
 
-**Resolution**: Use `computeIfAbsent()` which is atomic.
+  **Reviewers**:
+  - ShadiiAM
+  - anhvimac
+  - adamoug
+  - abdeljalilsennaoui
 
----
+  **Outcome**:
+  **Approved and Merged** — Foundational indoor navigation epic with clean separation across data, domain, and UI layers. Several cleanup items acknowledged and tracked for subsequent PRs.
 
-### Example: Resource Leak
+  ---
 
-```kotlin
-// BEFORE: Potential resource leak
-val input = FileInputStream(file)
-val data = input.readBytes()
-input.close()  // Won't execute if readBytes() throws
+  #### PR #300: Concordia Open Data API Integration + Calendar UI
+  **Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/300](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/300)
 
-// AFTER: Proper resource handling
-FileInputStream(file).use { input ->
-    val data = input.readBytes()
-}
-```
+  **Overview:**
+  This PR integrates the Concordia Open Data API to retrieve real course schedules, determine the user's next class based on real-time date/time, and surface navigation shortcuts from the calendar view. It introduces
+  `ConcordiaApiService` and `ConcordiaApiClient` via Retrofit, a `ConcordiaScheduleRepository` with an in-memory caching layer, `nextUpcomingCourse` 7-day lookahead logic in `CalendarViewModel`, and new UI composables
+  (`OpenDataScheduleSection`, `CourseItemCard`) with "Find Next Class" and "Directions to Next Class" actions. Automated acceptance tests `AT26NextClassTest` and `AT28DirectionsToNextClassTest` verify the end-to-end scheduling flow.
+   Closes #8, #34–#39.
 
-**Issue**: If an exception occurs, the file stream won't be closed.
+  **Key Issues Discussed**:
+  1. **Issue: API Credentials Management**
+     - **Problem:** `CONCORDIA_API_USER` and `CONCORDIA_API_KEY` are empty placeholders in `BuildConfig`. New developers have no documentation telling them they need to supply real values via `local.properties` to hit the live API.
+     - **Discussion:**
+       - Empty values are fine for CI but will silently fail for any developer trying to use the live API
+     - **Resolution:** Flagged by abdeljalilsennaoui; `local.properties` documentation recommended
+     - **Priority:** Medium — developer experience
 
-**Resolution**: Use Kotlin's `use` function for automatic resource management.
+  2. **Issue: Thread.sleep in Acceptance Tests**
+     - **Problem:** Several acceptance tests use `Thread.sleep` for navigation delays, making them fragile when the emulator is under load.
+     - **Discussion:**
+       - `waitUntil` is already used elsewhere in the same test files and is the correct pattern
+       - `Thread.sleep` causes flaky CI failures under slow emulators
+     - **Resolution:** Approved; replacing sleeps with idle/condition waits recommended
+     - **Priority:** Medium — test reliability
 
----
+  3. **Issue: Over-Permissive Assertion in AT23**
+     - **Problem:** The valid-request assertion in `AT23` passes even when the response is `"Network Error: Check connection."`, defeating the intent of the test.
+     - **Discussion:**
+       - The test should verify a real API response, not just any non-empty string
+     - **Resolution:** Flagged by abdeljalilsennaoui; tightening recommended if the test environment has network access
+     - **Priority:** Medium — test correctness
 
-### Example: Complex Function
+  4. **Issue: isReturnDefaultValues = true in Unit Tests**
+     - **Problem:** Using `isReturnDefaultValues = true` in Mockito can silently swallow missing mock setups, masking future gaps in test coverage.
+     - **Discussion:**
+       - Acceptable given the current test structure, but requires awareness when new tests are added
+     - **Resolution:** Acknowledged; existing tests are solid so the risk is low
+     - **Priority:** Low — testing robustness
 
-```kotlin
-// BEFORE: Too complex
-fun processUserData(user: User): Result {
-    // 100+ lines of nested logic
-    // Multiple responsibilities
-    // Hard to test
-}
+  **Reviewers**:
+  - abdeljalilsennaoui
+  - hossamaldin
 
-// AFTER: Refactored
-fun processUserData(user: User): Result {
-    val validated = validateUser(user)
-    val normalized = normalizeData(validated)
-    val enriched = enrichWithMetadata(normalized)
-    return saveUser(enriched)
-}
-```
+  **Outcome**:
+  **Approved and Merged** — Well-structured API integration with clean caching, robust scheduling logic, and a clear user journey from schedule to navigation. Minor test quality improvements noted for follow-up.
 
-**Issue**: Function was too long and had multiple responsibilities.
+  ---
 
-**Resolution**: Split into smaller, focused functions following Single Responsibility Principle.
+  #### PR #285: feat(US-5.5): Highlight Indoor POIs with Icons and Popups
+  **Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/285](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/285)
 
+  **Overview:**
+  Implements US-5.5 — Points of Interest (washrooms, water fountains, emergency staircases) are rendered as distinct pictograms on the indoor floor canvas via `drawPoiIcon()`. Tapping a POI opens `PoiInfoPopup`, an `AlertDialog`
+  with the POI name and a human-readable description. Display logic is extracted into `PoiUtils.kt` (`poiDisplayName()`, `poiInferredDescription()`) for testability. Invisible tappable `Box` overlays and a canvas-level
+  `contentDescription` provide TalkBack accessibility. Includes 19 JVM unit tests (`PoiUtilsTest`) and 3 E2E instrumented tests (`AT33IndoorPOIHighlightTest`). Closes #44.
+
+  **Key Issues Discussed**:
+  1. **Issue: Tappable Overlay Missing for Elevator and Escalator Nodes**
+     - **Problem:** `poisOnFloor` only filters `IndoorNodeType.POI`, so elevator and escalator nodes get icons drawn on the canvas but have no tappable `Box` overlay and are invisible to TalkBack.
+     - **Discussion:**
+       - Accessibility gap: screen reader users cannot discover elevator/escalator POIs
+       - Flagged independently by both abdeljalilsennaoui and Tropometrie
+       - Fix: extend the filter to include `IndoorNodeType.ELEVATOR` and `IndoorNodeType.ESCALATOR`
+     - **Resolution:** Approved; fix deferred to follow-up
+     - **Priority:** Medium — accessibility regression
+
+  2. **Issue: Hardcoded Purple Color in PoiInfoPopup**
+     - **Problem:** The popup accent color is hardcoded rather than referencing a Material 3 theme token.
+     - **Discussion:**
+       - Inconsistent with the theming approach used elsewhere in the app
+     - **Resolution:** Minor nit; deferred to a future styling pass
+     - **Priority:** Low — design consistency
+
+  3. **Issue: Thread.sleep in E2E Tests**
+     - **Problem:** `Thread.sleep(4000)` at the end of each E2E test case slows down CI unnecessarily.
+     - **Discussion:**
+       - Likely added for demo GIF recording; should be replaced with condition waits or removed
+       - Flagged by both abdeljalilsennaoui and Tropometrie
+     - **Resolution:** Cleanup deferred to follow-up
+     - **Priority:** Low — CI performance
+
+  4. **Issue: Unused Import**
+     - **Problem:** `androidx.compose.ui.unit.IntOffset` is imported in `IndoorMapScreen.kt` but not referenced.
+     - **Discussion:**
+       - Will trigger a lint warning in CI
+     - **Resolution:** Flagged for cleanup
+     - **Priority:** Low — code hygiene
+
+  **Reviewers**:
+  - Ren-cc
+  - abdeljalilsennaoui
+  - hossamgasser
+  - Tropometrie
+
+  **Outcome**:
+  **Approved and Merged** — Clean separation of display logic into `PoiUtils.kt` makes the feature well-tested and maintainable. TalkBack support is a notable strength. Elevator/escalator tappability gap noted for follow-up.
+
+  ---
+
+  #### PR #263: US-3.5 Shuttle Routes + Refactoring + Search Bar Focus + Location Accuracy Prompt
+  **Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/263](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/263)
+
+  **Overview:**
+  A broad improvement PR combining: full shuttle route validation (rejects routes when user/destination is too far from stops or shuttle is not operational), a `DepartureResult` sealed class replacing the nullable `DepartureTime?`,
+  a generic `SearchBarWithProfile<T>` refactor for search bar reuse, `FocusClearWrapper` to collapse suggestions on outside taps, per-mode polyline styling in `drawRoute.kt`, a package reorganization under `ui/screens/map/`, and a
+  system prompt guiding users to enable "Improved Location Accuracy" when it is off. Closes #27.
+
+  **Key Issues Discussed**:
+  1. **Issue: Race Condition in ShuttleRoute.kt (Crash Risk)**
+     - **Problem:** `getShuttleRoute` re-calls `ShuttleSchedule.nextDeparture()` and force-casts to `DepartureResult.Soon`. If the result changed since `canUseShuttle` checked it, a `ClassCastException` is thrown.
+     - **Discussion:**
+       - Classic TOCTOU (time-of-check/time-of-use) race: the `DepartureResult.Soon` from `canUseShuttle` should be passed directly into `getShuttleRoute` instead of re-fetching
+     - **Resolution:** Flagged by abdeljalilsennaoui; deferred to follow-up
+     - **Priority:** High — potential crash in production
+
+  2. **Issue: `context as ComponentActivity` Unsafe Cast (Crash Risk)**
+     - **Problem:** A direct cast of `context` to `ComponentActivity` will throw a `ClassCastException` if `context` is ever a `ContextThemeWrapper`.
+     - **Discussion:**
+       - Using `context.findActivity()` or `LocalActivity` would be safer and is the recommended pattern in Compose
+     - **Resolution:** Flagged by abdeljalilsennaoui; deferred to follow-up
+     - **Priority:** High — potential crash
+
+  3. **Issue: `lateinit var drawRouteResult` in MapScreen (Crash Risk)**
+     - **Problem:** If an exception occurs before `drawRouteResult` is assigned in a conditional branch, accessing it later throws `UninitializedPropertyAccessException`.
+     - **Discussion:**
+       - Initializing with a safe default would cover the uninitialized path
+     - **Resolution:** Flagged by abdeljalilsennaoui; deferred to follow-up
+     - **Priority:** Medium — crash risk on error paths
+
+  4. **Issue: DepartureResult.toString() Side Effect**
+     - **Problem:** After the `DepartureResult` API change, calling `.toString()` on a `Soon` result now produces `"Soon(departure=09:30)"` instead of a plain formatted time string. Any UI call site relying on `.toString()` for
+  display will show the wrong format.
+     - **Discussion:**
+       - All UI call sites of `ShuttleTracker.getNextShuttleForCampus` need to be audited
+     - **Resolution:** Flagged by abdeljalilsennaoui; worth verifying before next release
+     - **Priority:** Medium — potential display bug
+
+  5. **Issue: Duplicated Guard + Minor Code Quality**
+     - **Problem:** Inside the `onFailure` lambda in `drawRoute.kt`, the same stale-request guard (`if (requestGeneration != routeRequestGeneration) return@onFailure`) appears twice consecutively — a copy-paste leftover.
+  Additionally: `val allLegs = legs + shuttleLegs` is assigned but never read; `ALL_SUGGESTIONS` is imported but unused in `UserLocationViewModel.kt`; `drawRoute` has grown to 8+ parameters; and a large commented-out block remains
+  in `MapScreen.kt`.
+     - **Discussion:**
+       - ShadiiAM flagged all of these; none are blockers but together they add noise
+     - **Resolution:** All noted for cleanup after merge
+     - **Priority:** Low — code quality
+
+  **Reviewers**:
+  - abdeljalilsennaoui
+  - ShadiiAM
+
+  **Outcome**:
+  **Approved and Merged** — Significant multi-front improvement. The `DepartureResult` sealed class, `SearchBarWithProfile<T>` refactor, and `FocusClearWrapper` are all clean, reusable additions. Three crash-risk items flagged for
+  follow-up.
+
+  ---
+
+  #### PR #301: feat: Building Location Banner + AT-11/AT-13 Acceptance Tests
+  **Link:** [https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/301](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/301)
+
+  **Overview:**
+  Adds a persistent banner at the bottom of the map displaying the full name of the building the user is currently inside (US-1.4). The GeoJSON overlay hit-testing is updated to return `buildingName` (e.g. `"Henry F. Hall
+  Building"`) instead of just the building code (`"H"`). Also adds 7 AT-11 acceptance tests (select start and destination by tapping buildings), 6 AT-13 acceptance tests (use current location as start), and fixes the `AT26`/`AT28`
+  course section value from `"UU"` to `"Q QC"`.
+
+  **Key Issues Discussed**:
+  1. **Issue: Location Permission Guard Too Strict**
+     - **Problem:** `startLocationTracking` only starts updates when *both* FINE and COARSE permissions are granted. On Android, users can grant approximate-only (COARSE); in that case the condition is never satisfied and the
+  building banner never updates.
+     - **Discussion:**
+       - Surfaced by the GitHub Copilot automated code review
+       - Using `hasLocationPermission(context)` or accepting either permission, and adjusting accuracy based on which is granted, would be more robust
+     - **Resolution:** Noted; fix recommended
+     - **Priority:** Medium — functional gap for users who grant approximate location only
+
+  2. **Issue: isDisplayed Compile-Time Risk**
+     - **Problem:** The `isDisplayed` matcher used in acceptance tests may cause compile-time issues depending on the import path.
+     - **Discussion:**
+       - Arzulun flagged Copilot's suggestion and recommended reviewing the import before merge
+     - **Resolution:** Approved with the note to review; not a blocker
+     - **Priority:** Low — test stability
+
+  3. **Issue: Banner as Future Navigation Entry Point**
+     - **Problem:** The banner currently only displays the building name with no interaction.
+     - **Discussion:**
+       - hossamgasser noted it could be made tappable to navigate directly to the indoor map for that building in a future PR
+     - **Resolution:** Not a blocker; enhancement noted for future work
+     - **Priority:** N/A — future improvement
+
+  **Reviewers**:
+  - Arzulun
+  - hossamgasser
+
+  **Outcome**:
+  **Approved and Merged** — Clean feature addition with solid acceptance test coverage across 4 ATs. Permission handling noted for follow-up.
+
+  ---
+
+  ## Code Review Metrics
+
+  ### Release 3 Overview
+
+  | Metric | Value |
+  |--------|-------|
+  | Total PRs merged | 39 |
+  | PRs with code review | 39 |
+  | Minimum approvals required | 2 |
+
+  ### Participation — Release 3
+
+  | Reviewer | Reviews Given |
+  |----------|--------------|
+  | hossamgasser | 32 |
+  | abdeljalilsennaoui | 22 |
+  | adamoug | 12 |
+  | hossamaldin | 6 |
+  | PenguKev | 6 |
+  | ShadiiAM | 5 |
+  | anhvimac | 5 |
+  | SamuelVachon | 4 |
+  | Tropometrie | 4 |
+  | Ren-cc | 4 |
+  | Arzulun | 2 |
+
+  ### Quality Indicators — Release 3
+
+  - Issues caught in review vs production: Several crash-risk issues (race conditions, unsafe casts, `lateinit` access, missing permission guards) identified during review before reaching production
+  - Most common review themes: crash-path safety, test reliability (Thread.sleep vs idle waits), and dead code cleanup
+  - Notable patterns: reviewers consistently structured feedback into "fix before next PR" and "nice to have" tiers, enabling authors to prioritize follow-up work
+
+  ### Team Involvement
+
+  All team members actively participated in code reviews across Release 3, with broad distribution across feature, infrastructure, and testing PRs. Reviews were substantive, consistently identifying crash-risk issues and actionable
+  improvement suggestions.
 ---
 
 ## Code Review Metrics
