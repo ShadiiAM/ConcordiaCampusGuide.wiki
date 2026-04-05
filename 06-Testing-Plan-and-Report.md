@@ -191,7 +191,7 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
   | US-1.7: Access Profile Menu from Search Bar | ✅ Accepted | Initially partial — accepted March 8 after screen reader feature added |
   | US-1.8: Accessible Bottom Search Button | ✅ Accepted | Accepted Feb 22 |
   | US-1.9: Map Navigation Controls | ✅ Accepted | Accepted Feb 22 |
-  | US-1.10: Text Accessibility Features | ⚠️ Partial Approval | Colorblind mode cycling and settings persistence not fully checked off |                                                                                                                                              
+  | US-1.10: Text Accessibility Features | ✅ Accepted | Initially partial acceptance due to undemonstrated colorblind cycle and persistence - Fully accepted by March 23 |                                                                                                                                              
  
 #### Release 2 - Sprint 3 & 4
 
