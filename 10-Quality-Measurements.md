@@ -101,7 +101,7 @@ The following metrics are measured using SonarQube/SonarCloud:
 | Lines of Code | 8.8k | N/A | - |
 | Code Duplication | 0% | <3% | PASS |
 | Comment Density | 7.3 | >10% | FAIL |
-| Cyclomatic Complexity | TBD | <10 avg | TBD |
+| Cyclomatic Complexity | 4 | <10 avg | TBD |
 | Technical Debt | 0.6 | <5% | PASS |
 | Security Vulnerabilities | 0 | 0 | PASS |
 | Code Smells | 91 | <100 | PASS |
@@ -118,14 +118,14 @@ The following metrics are measured using SonarQube/SonarCloud:
 
 | Metric | Value | Target | Status |
 |--------|-------|--------|--------|
-| Lines of Code | TBD | N/A | - |
-| Code Duplication | TBD | <3% | TBD |
-| Comment Density | TBD | >10% | TBD |
-| Cyclomatic Complexity | TBD | <10 avg | TBD |
-| Technical Debt | TBD | <5% | TBD |
-| Security Vulnerabilities | TBD | 0 | TBD |
+| Lines of Code | 12k | N/A | - |
+| Code Duplication | 0 | <3% | TBD |
+| Comment Density | 7.2% | >10% | TBD |
+| Cyclomatic Complexity | 4 | <10 avg | TBD |
+| Technical Debt | 1% | <5% | TBD |
+| Security Vulnerabilities | 0 | 0 | TBD |
 | Code Smells | TBD | <100 | TBD |
-| Convention Violations | TBD | <50 | TBD |
+| Convention Violations | 22 | <50 | TBD |
 
 #### Actions Taken
 *To be documented*
