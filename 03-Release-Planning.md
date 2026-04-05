@@ -579,6 +579,10 @@ By the end of Sprint 5, the app supports:
 
 ### Sprint 5 Retrospective
 
+[Retrospective 5](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Retrospectives/Retrospective%205.pdf)
+
+---
+
 ### What went well
 - Good progress on multiple user stories (Indoor navigation, outdoor navigation, calendar)
 - Improved collaboration across multiple branches without major conflicts or blocking
@@ -672,6 +676,10 @@ The app is fully implemented and has all the functionalities required!
 ---
 
 ### Sprint 6 Retrospective
+
+[Retrospective 6](https://github.com/ShadiiAM/ConcordiaCampusGuide/blob/main/Documentation/Retrospectives/Retrospective%206.pdf)
+
+---
 
 ### What went well
 
