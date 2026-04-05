@@ -84,33 +84,36 @@ for improved readability and testability.
 
 ---
 
-## Sprint 5
-
-### Refactoring Activities
-
-*To be filled as refactoring occurs*
-
-| Refactoring Type | Reason | Commit Link |
-|-----------------|--------|-------------|
-| Substitute Algorithm | Changed testing rule from ActivityScenarioRule` to `createAndroidComposeRule` | [Merge PR - Fix Accessibility Direction Button reported Bugs](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/216) |
-|Extract Class| `NearestShuttleStopFinder` isolated from `MapScreen` |[feat: implement US-3.3 nearest shuttle stop](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/218)|
-|Substitute Algorithm| Updated the `buildingSuggestions` with a scoring system based on relevance |[Add scoring and ranked building suggestions](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/222)|
-|Substitute Algorithm| reworked `buildingSuggestions`|[Merge directions modals](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/223)|
-|Introduce Local Extension|creates a `ShuttleViewModel` to hold all shuttle states to reduce complexity|[Fix: Merge shuttle and building search results + extract ShuttleViewModel](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/231)|
-
----
-
-## Sprint 6
-
-### Refactoring Activities
-
-*To be filled as refactoring occurs*
-
-| Refactoring Type | Reason | Commit Link |
-|-----------------|--------|-------------|
-| TBD | TBD | TBD |
-
----
+ ## Sprint 5                                                                                                                                                                                                                           
+   
+  ### Refactoring Activities                                                                                                                                                                                                            
+                                                  
+  | Refactoring Type | Reason | Commit Link |                                                                                                                                                                                           
+  |-----------------|--------|-------------|
+  | Substitute Algorithm | Replaced `ActivityScenarioRule` with `createAndroidComposeRule` to align test setup with Compose | [PR #216](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/216) |                                    
+  | Extract Class | Isolated `NearestShuttleStopFinder` (Haversine distance, `find()`, `formatDistance()`) out of `MapScreen` into its own utility object | [PR #218](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/218) |      
+  | Substitute Algorithm | Replaced the existing building suggestion filter with a relevance-based scoring algorithm that ranks results by match quality | [PR #222](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/222) |       
+  | Substitute Algorithm | Reworked `buildingSuggestions` filtering logic to improve result accuracy alongside directions modal changes | [PR #224](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/224) |                        
+  | Extract Class | Extracted shuttle state and logic from `MainActivity` into a new `ShuttleViewModel`, following the same pattern as `ControlsViewModel` | [PR #231](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/231) |     
+                                                                                                                                                                                                                                        
+  ---                                                                                                                                                                                                                                   
+                                                                                                                                                                                                                                        
+  ## Sprint 6                                     
+                                         
+  ### Refactoring Activities                                                                                                                                                                                                            
+   
+  | Refactoring Type | Reason | Commit Link |                                                                                                                                                                                           
+  |-----------------|--------|-------------|      
+  | Extract Superclass | Created `TopSearchSuggestion` sealed class to unify building and indoor room search results under a common type hierarchy | [PR #247](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/247) |
+  | Add Parameter | Expanded `DirectionsTopBar` with parameters for editable start/destination, configurable button labels, and enablement flags for indoor flows | [PR #247](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/247)|                                                                                                                                                                                                                                    
+  | Replace Type Code with State/Strategy | Replaced nullable `DepartureTime?` with a `DepartureResult` sealed class (`Soon`, `TooFarAway`, `NoMoreToday`) for explicit exhaustive handling | [PR #263](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/263) |                                                                                                                                                                    
+  | Parameterize Method | Made `SearchBar` generic (`SearchBarWithProfile<T>`) to handle different suggestion types without duplicate implementations | [PR #263](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/263) |
+  | Extract Class | Created `FocusClearWrapper` composable to centralize the focus-clearing-on-outside-tap pattern previously handled inline across screens | [PR #263](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/263) |    
+  | Move Class | Reorganized map-related files from `ui/screens/` into `ui/screens/map/` package to improve package cohesion | [PR #263](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/263) |                                   
+  | Extract Method | Extracted `poiDisplayName()` and `poiInferredDescription()` from inline composable logic into `PoiUtils.kt` for independent testability | [PR #285](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/285) |   
+  | Extract Class | Extracted POI browsing from `MainActivity` into a dedicated `POIScreen` composable with its own filter state management | [PR #288](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/288) |                    
+  | Move Method | Moved `isLoadingRoute` flag management and directions cancel logic to correct lifecycle points in `MapScreen` and `POIScreen` | [PR #294](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/294) |                
+  | Add Parameter | Added `onBuildingDetected: (String?) -> Unit` callback to `startLocationTracking` to propagate detected building name to the UI | [PR #301](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/301) |       
 
 ## Common Refactoring Types
 
