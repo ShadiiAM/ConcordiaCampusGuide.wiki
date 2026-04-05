@@ -550,59 +550,149 @@ The team picked up the pace since the last release and was able to deliver a big
 
 ### Release Outcome
 
+By the end of Sprint 5, the app supports:
+- Find time aware shuttle schedule
+- Find nearest shuttle stop
+- Directions to a shuttle stop
+- View the indoor map of a building for floors with maps
+- Can locate and select rooms of an indoor map (at this stage, only Hall building floor 8 was fully mapped)
+- Show the shortest indoor path (only for floor 8 as other floors are not mapped yet)
+- Provide accessible indoor routing (tested with added nodes on other floors for this feature)
+- Show indoor directions between floors (tested with added nodes on other floors for this feature)
+- Supports indoor direction to different buildings (tested with added nodes on other floors for this feature)
+
+---
+
 ### Project Velocity after Sprint 5
 
+- Planned User Story Points: 73
+- Completed User Story Points: 57
+- User Stories Pushed to Next Sprint: 16
+- User Stories Removed: 0
+
+--- 
 ### Burndown Chart
 
 ### Sprint 5 Retrospective
 
 ### What went well
+- Good progress on multiple user stories (Indoor navigation, outdoor navigation, calendar)
+- Improved collaboration across multiple branches without major conflicts or blocking
+
+---
 
 ### What we should improve
+- Merge into main more frequently
+- Create checklist for indoor maps to avoid having to fix post-merge
+
+---
 
 ### What we should stop doing
 
+---
+
 ### What we should do more of
+- Plan the scope while thinking ahead
+- Communicate more frequently to stay up to date with each other's work
+---
 
 ### What we should do less of
 
+---
+
 ### Action plan for the next sprint
+
+- Complete the 2 US that were pushed
+- Complete Epic 4 and Epic 6
 
 ---
 
 ## Sprint 6 Summary
 
+Sprint 6 went well, we completed all the user stories we set out to do and finished the scope of this project. The team worked well and collaborated on a few branches to get it done: front-end, back-end, and testing.
+
+---
+
 ### Sprint Goal
+
+The goal was to finish all remaining user stories and meet all our acceptance tests by the end of this sprint. We set out to have less merge conflicts and collaborate to finish it all.
+
+---
 
 ### Sprint Execution
 
+The indoor floor mapping was completed by multiple people to speed up the process with an agreed upon structure and naming convention. Implementation of indoor POI was tested on the first sets of indoor maps done and did not run into too many issues due to following naming conventions. Calendar integration went well and was also worked on by multiple people. Outdoor POI was well scoped and completed very well. All user stories are completed and accepted pending a few minor UI changes.
+
+---
+
 ### Scope Adjustments
+
+No scope adjustments.
+
+---
 
 ### Story Tracking Notes
 
+- Only features visible to users are included in the sprint table.
+- Internal development tasks such as API request optimization, route parsing improvements, and UI refactoring were tracked separately.
+- Documentation tasks were not included as user stories.
+
+---
+
 ### Planned User Stories
+
+| Story ID | User Story | Planned USP | Status |
+|--------|-----------|-------------|--------|
+| US-3.5 | Plan a trip between SGW and Loyola using the shuttle | 8 | DONE |
+| US-4B.1 | Connect to Concordia Open Data API | 5 | DONE |
+| US-4B.2 | Allow the user to configure which courses to track | 3 | DONE |
+| US-4B.3 | Retrieve schedules and classroom locations for tracked courses | 5 | DONE |
+| US-4B.4 | Determine the next class based on current time | 3 | DONE |
+| US-4B.5 | Resolve classroom/building location to a campus destination | 3 | DONE |
+| US-4B.6 | Generate directions to the next class | 2 | DONE |
+| US-5.3 | Show the shortest indoor path on the same floor | 13 | DONE |
+| US-5.5 | Highlight indoor points of interest (POIs) | 3 | DONE |
+| US-6.1 | View outdoor POIs on the map | 3 | DONE |
+| US-6.2 | Filter POIs by category | 2 | DONE |
+| US-6.3 | Show nearest POIs based on current location | 3 | DONE |
+| US-6.4 | View details for a selected POI | 2 | DONE |
+| US-6.5 | Get directions to a selected POI | 2 | DONE |
+| US-6.6 | Support range-based POI search (optional enhancement) | 3 | DONE |
+| **Total** |  | **60** | **60 Complete** |
+
+---
 
 ### Release Outcome
 
-### Project Velocity after Sprint 6
+The app is fully implemented and has all the functionalities required!
+
+---
 
 ### Burndown Chart
+
+---
 
 ### Sprint 6 Retrospective
 
 ### What went well
 
-### What we should improve
-
-### What we should stop doing
-
-### What we should do more of
-
-### What we should do less of
-
-### Action plan for the next sprint
+- Calendar feature (Epic 4B) came together well — schedule retrieval, caching, offline support, and the Concordia API integration all shipped together
+- Strong test coverage: unit tests for CalendarRepository and acceptance tests AT23–AT28 all written and fixed                                        
+- "Directions to next class" was a nice end-to-end feature that tied the calendar and navigation systems together
+- Bug fixes were handled proactively (safety checks for duplicate course tracking, blank API response body handling)  
+- Epic 6 full implementation was easy to execute as a result of our reusable code from previous sprints
 
 ---
+
+
+### What did not go well
+
+- Several acceptance tests (AT23–AT28) required multiple rounds of fixes before passing, suggesting they weren't run against the actual feature early enough                                           
+- Some Android unit tests needed mock return values enabled late in the sprint, indicating the testing setup wasn't validated up front                                                                 
+- CI environment issues (JVM settings, runner config) caused friction and took time to resolve
+
+---
+
 
 ## Notes
 
