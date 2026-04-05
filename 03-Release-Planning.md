@@ -587,16 +587,9 @@ By the end of Sprint 5, the app supports:
 
 ---
 
-### What we should stop doing
-
----
-
 ### What we should do more of
 - Plan the scope while thinking ahead
 - Communicate more frequently to stay up to date with each other's work
----
-
-### What we should do less of
 
 ---
 
