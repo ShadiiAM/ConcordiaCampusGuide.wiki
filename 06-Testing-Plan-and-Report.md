@@ -282,30 +282,26 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
   - [US-5.7] #255 - Indoor-to-Indoor Navigation Across Campuses
 
   #### Release 3 - Sprint 6                                                                                                                                                                                                             
-  - [US-2.1] #251 - Select start and destination by tapping buildings on the map
-  - [US-2.3] #251 - Use my current location/current building as the start location
-  - [US-2.4] #251 - Display route directions on the map using Google Directions
-
-  - [US-3.3] #251 - Nearest Shuttle Stop
-  - [US-3.4] #251 - Get directions to a shuttle stop
-  - [US-3.5] #251 - Plan a trip between SGW and Loyola using the shuttle
-
-  - [US-4B.1] #251 - Connect to Concordia Open Data API
-  - [US-4B.2] #251 - Allow user to configure which courses to track
-  - [US-4B.3] #251 - Retrieve schedules and classroom locations for tracked courses
-  - [US-4B.4] #251 - Determine the next class based on current time
-  - [US-4B.5] #251 - Resolve classroom/building location to a campus destination
-  - [US-4B.6] #251 - Generate directions to the next class
-
-  - [US-5.3] #251 - Show the shortest indoor path on the same floor
-  - [US-5.5] #251 - Highlight indoor points of interest
-
-  - [US-6.1] #251 - View outdoor POIs on the map
-  - [US-6.2] #251 - Filter POIs by category
-  - [US-6.3] #251 - Show nearest POIs based on current location
-  - [US-6.4] #251 - View details for a selected POI
-  - [US-6.5] #251 - Get directions to a selected POI
-  - [US-6.6] #251 - Support range-based POI search
+  - [US-2.1] #264 - Select start and destination by tapping buildings on the map
+  - [US-2.3] #265 - Use my current location/current building as the start location
+  - [US-2.4] #266 - Display route directions on the map using Google Directions
+  - [US-3.3] #217 - Nearest Shuttle Stop
+  - [US-3.4] #249 - Get directions to a shuttle stop
+  - [US-3.5] #250 - Plan a trip between SGW and Loyola using the shuttle
+  - [US-4B.1] #267 - Connect to Concordia Open Data API
+  - [US-4B.2] #268 - Allow user to configure which courses to track
+  - [US-4B.3] #269 - Retrieve schedules and classroom locations for tracked courses
+  - [US-4B.4] #270 - Determine the next class based on current time
+  - [US-4B.5] #271 - Resolve classroom/building location to a campus destination
+  - [US-4B.6] #272 - Generate directions to the next class
+  - [US-5.3] #273 - Show the shortest indoor path on the same floor
+  - [US-5.5] #274 - Highlight indoor points of interest
+  - [US-6.1] #275 - View outdoor POIs on the map
+  - [US-6.2] #276 - Filter POIs by category
+  - [US-6.3] #277 - Show nearest POIs based on current location
+  - [US-6.4] #278 - View details for a selected POI
+  - [US-6.5] #279 - Get directions to a selected POI
+  - [US-6.6] #280 - Support range-based POI search
                                                                                                                                                                                                                                         
   ---                                                                                                                                                                                                                                   
                                                                                                                                                                                                                                         
