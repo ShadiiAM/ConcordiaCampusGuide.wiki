@@ -502,25 +502,105 @@ This sprint retrospective focused on the team’s feeling of being overwhelmed, 
 
 ## Sprint 5 Summary
 
-*To be filled during Sprint 5*
+### Sprint Goal
+
+Sprint 5 was focused on completing epic 3 (shuttle service) and the implementation of indoor path finding logic. Epic 3 still had missing user stories for time aware shuttle schedule information, location awareness to nearest shuttle stop and directions to a shuttle stop. The indoor path finding logic supports same floor, cross-floor, and building-to-building path logic as well as accessible routing based-off of accessibility settings.
 
 ---
 
-## Sprint 5 Retrospective
+### Sprint Execution
 
-*To be filled after Sprint 5 completion*
+- Completed three user stories for epic 3
+- Completed the indoor path finding logic (epic 5)
+- Discussed and started mapping indoor floor plans
+
+---
+
+### Scope Adjustments
+
+The team picked up the pace since the last release and was able to deliver a big majority of the user stories planned. 1 user story in epic 5 was not fully completed because floor mapping was a long manual process. That US was split up among a few team members with an agreed upon notation to get it done more quickly.
+
+---
+
+### Story Tracking Notes
+
+- Only features visible to users are included in the sprint table.
+- Internal development tasks such as API request optimization, route parsing improvements, and UI refactoring were tracked separately.
+- Documentation tasks were not included as user stories.
+
+---
+
+### Planned User Stories
+
+| Story ID | User Story | Planned USP | Status |
+|--------|-----------|-------------|--------|
+| US-3.2 | Show time-aware shuttle schedule information | 5 | DONE |
+| US-3.3 | Provide location-aware nearest shuttle stop | 3 | DONE |
+| US-3.4 | Get directions to a shuttle stop | 2 | DONE |
+| US-5.1 | View an indoor floor map for a building | 8 | DONE |
+| US-5.2 | Locate and select rooms on an indoor map (start and destination) | 5 | DONE |
+| US-5.3 | Show the shortest indoor path on the same floor | 13 | PUSHED to Sprint 6 |
+| US-5.4 | Provide accessible indoor routing (disability-friendly) | 8 | DONE |
+| US-5.5 | Highlight indoor points of interest (POIs) | 3 | PUSHED to Sprint 6 |
+| US-5.6 | Show indoor directions between floors | 13 | DONE |
+| US-5.7 | Support indoor-to-indoor navigation across campuses (SGW <-> Loyola) | 13 | DONE |
+| **Total** |  | **73** | **57 Complete** |
+
+---
+
+### Release Outcome
+
+### Project Velocity after Sprint 5
+
+### Burndown Chart
+
+### Sprint 5 Retrospective
+
+### What went well
+
+### What we should improve
+
+### What we should stop doing
+
+### What we should do more of
+
+### What we should do less of
+
+### Action plan for the next sprint
 
 ---
 
 ## Sprint 6 Summary
 
-*To be filled during Sprint 6*
+### Sprint Goal
 
----
+### Sprint Execution
 
-## Sprint 6 Retrospective
+### Scope Adjustments
 
-*To be filled after Sprint 6 completion*
+### Story Tracking Notes
+
+### Planned User Stories
+
+### Release Outcome
+
+### Project Velocity after Sprint 6
+
+### Burndown Chart
+
+### Sprint 6 Retrospective
+
+### What went well
+
+### What we should improve
+
+### What we should stop doing
+
+### What we should do more of
+
+### What we should do less of
+
+### Action plan for the next sprint
 
 ---
 
