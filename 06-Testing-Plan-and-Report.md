@@ -545,7 +545,11 @@ Analysis:
 
 Links to pull requests implementing UI improvements based on usability testing:
 
-*To be added in Release 3*
+- Improve Accessibility screen navigability: [PR #304](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/304)
+- Improve Outdoor POI rating filter intuitiveness: [PR #309](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/309) (small commit in PR)
+- Improve Indoor POI color: [PR #311](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/311)
+
+
 
 ---
 
