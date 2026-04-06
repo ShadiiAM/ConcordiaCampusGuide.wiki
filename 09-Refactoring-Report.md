@@ -114,7 +114,7 @@ for improved readability and testability.
   | Extract Class | Extracted POI browsing from `MainActivity` into a dedicated `POIScreen` composable with its own filter state management | [PR #288](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/288) |                    
   | Move Method | Moved `isLoadingRoute` flag management and directions cancel logic to correct lifecycle points in `MapScreen` and `POIScreen` | [PR #294](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/294) |                
   | Add Parameter | Added `onBuildingDetected: (String?) -> Unit` callback to `startLocationTracking` to propagate detected building name to the UI | [PR #301](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/301) |       
-| Extract Method | Extracted `nextDirectionsEditMode(), `indoorSearchFieldLabel()`,`indoorSearchFieldPlaceholder()`, `applyIndoorSuggestionSelection()` and `handleCalendarDirectionsRequest()` from inline ConcordiaCampusGuideApp() function in MainActivity.kts as methods to be called| [PR #302](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/302) |
+| Extract Method | Extracted `nextDirectionsEditMode()`, `indoorSearchFieldLabel()`,`indoorSearchFieldPlaceholder()`, `applyIndoorSuggestionSelection()` and `handleCalendarDirectionsRequest()` from the `ConcordiaCampusGuideApp()` function in `MainActivity` as methods to be called| [PR #302](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/302) |
 
 ## Common Refactoring Types
 
