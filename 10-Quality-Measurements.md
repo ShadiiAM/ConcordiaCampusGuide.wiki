@@ -101,7 +101,7 @@ The following metrics are measured using SonarQube/SonarCloud:
 | Lines of Code | 8.8k | N/A | - |
 | Code Duplication | 0% | <3% | PASS |
 | Comment Density | 7.3 | >10% | FAIL |
-| Cyclomatic Complexity | 4 | <10 avg | TBD |
+| Cyclomatic Complexity | 4 | <10 avg | PASS|
 | Technical Debt | 0.6 | <5% | PASS |
 | Security Vulnerabilities | 0 | 0 | PASS |
 | Code Smells | 91 | <100 | PASS |
@@ -120,12 +120,16 @@ The following metrics are measured using SonarQube/SonarCloud:
 |--------|-------|--------|--------|
 | Lines of Code | 12k | N/A | - |
 | Code Duplication | 0 | <3% | PASS |
-| Comment Density | 7.2% | >10% | TBD |
-| Cyclomatic Complexity | 4 | <10 avg | TBD |
-| Technical Debt | 1% | <5% | TBD |
+| Comment Density | 7.1% | >10% | FAIL |
+| Cyclomatic Complexity | 4.4 | <10 avg | Pass|
+| Technical Debt | 0.3% | <5% | PASS |
 | Security Vulnerabilities | 0 | 0 | PASS|
-| Code Smells | TBD | <100 | TBD |
-| Convention Violations | 22 | <50 | TBD |
+| Code Smells | 52 | <100 | PASS |
+| Convention Violations | 22 | <50 | PASS|
+
+#### Key Findings
+1. **Comment density remains low.** Most files still have minimal or no comments at all.
+2. **Various issues with SonarQube**. SonarQube seems to have many issues in the metrics, while going through the 122 issues, 70 of them where either duplicates where one issue would repeat each time the file was created, causing an unnatural bloating of data, or some issues were completely deprecated, such as the issues marked under screens/MapScreen.kt which are all irrelevant as the file was modified and then moved to screens/map/MapScreen.kt (which created no issues of its own). The number issues shown in the analytics screen also differs from the number in the measures menu (122 and 22 respectively), so we have decided to stick with the number 52 that was manually counted from the 122 issues after removing the 70 duplicated or deprecated entries.
 
 #### Actions Taken
 * [TAKEN] PR #302 refactored MainActivity.kt by extracting the logic in ConcordiaCampusGuideApp() into more manageable helper functions (nextDirectionsEditMode(), indoorSearchFieldLabel(),indoorSearchFieldPlaceholder(), applyIndoorSuggestionSelection() and handleCalendarDirectionsRequest())
