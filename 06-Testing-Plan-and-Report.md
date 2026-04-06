@@ -459,6 +459,8 @@ US-2.7: Step-by-Step Direction Instructions
 
 ![AT 20 GIF](https://github.com/user-attachments/assets/47d2e138-33b1-4983-8d7d-9cc931112941)
 
+Sprint 6 E2E Tests
+
 ---
 
  US-6.1: View outdoor POIs on the map
