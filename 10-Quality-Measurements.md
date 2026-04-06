@@ -119,16 +119,16 @@ The following metrics are measured using SonarQube/SonarCloud:
 | Metric | Value | Target | Status |
 |--------|-------|--------|--------|
 | Lines of Code | 12k | N/A | - |
-| Code Duplication | 0 | <3% | TBD |
+| Code Duplication | 0 | <3% | PASS |
 | Comment Density | 7.2% | >10% | TBD |
 | Cyclomatic Complexity | 4 | <10 avg | TBD |
 | Technical Debt | 1% | <5% | TBD |
-| Security Vulnerabilities | 0 | 0 | TBD |
+| Security Vulnerabilities | 0 | 0 | PASS|
 | Code Smells | TBD | <100 | TBD |
 | Convention Violations | 22 | <50 | TBD |
 
 #### Actions Taken
-*To be documented*
+[TAKEN] PR #302 refactored MainActivity.kt by extracting the logic in ConcordiaCampusGuideApp() into more manageable helper functions (nextDirectionsEditMode(), indoorSearchFieldLabel(),indoorSearchFieldPlaceholder(), applyIndoorSuggestionSelection() and handleCalendarDirectionsRequest())
 
 ---
 
