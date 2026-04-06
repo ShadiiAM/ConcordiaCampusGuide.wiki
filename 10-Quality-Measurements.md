@@ -130,9 +130,10 @@ The following metrics are measured using SonarQube/SonarCloud:
 #### Key Findings
 1. **Comment density remains low.** Most files still have minimal or no comments at all.
 2. **Various issues with SonarQube**. SonarQube seems to have many issues in the metrics, while going through the 122 issues, 70 of them where either duplicates where one issue would repeat each time the file was created, causing an unnatural bloating of data, or some issues were completely deprecated, such as the issues marked under screens/MapScreen.kt which are all irrelevant as the file was modified and then moved to screens/map/MapScreen.kt (which created no issues of its own). The number issues shown in the analytics screen also differs from the number in the measures menu (122 and 22 respectively), so we have decided to stick with the number 52 that was manually counted from the 122 issues after removing the 70 duplicated or deprecated entries.
+3. **High Complexity** Despite the small refactors done in PR #302, some functions such as ConcordiaCampusGuideApp() and MapScreen() still have high complexities due to their sizes. However refactoring these functions that are central to the application at this stage would cause a large regression risk, so we have decided to leave them as is and focused on lower risk fixes.
 
 #### Actions Taken
-* [TAKEN] PR #302 refactored MainActivity.kt by extracting the logic in ConcordiaCampusGuideApp() into more manageable helper functions (nextDirectionsEditMode(), indoorSearchFieldLabel(),indoorSearchFieldPlaceholder(), applyIndoorSuggestionSelection() and handleCalendarDirectionsRequest())
+* [TAKEN] [PR #302](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/302) refactored MainActivity.kt by extracting the logic in ConcordiaCampusGuideApp() into more manageable helper functions (nextDirectionsEditMode(), indoorSearchFieldLabel(),indoorSearchFieldPlaceholder(), applyIndoorSuggestionSelection() and handleCalendarDirectionsRequest())
 
 ---
 
