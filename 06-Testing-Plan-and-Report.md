@@ -41,7 +41,9 @@ The following components will have comprehensive unit test coverage:
   | `AccessibilityPreferencesTest` | DataStore preferences |
   | `CampusPreferencesTest` | SharedPreferences persistence |
   | `CampusToggleTest` | Campus toggle logic |
-
+  | `PoiUtilsTest` | `poiDisplayName` and `poiInferredDescription` branch coverage (all POI label types) |
+  | `CalendarViewModelTest` | Next-class scheduling logic, 7-day scan, `jumpToNextClass()` |
+  | `CourseScheduleTest` | API response parsing, building code + room mapping |
 
 #### Testable Units
 
@@ -116,6 +118,11 @@ Some components cannot be effectively tested with unit tests:
 #### Sprint 4
   183 Unit tests Total
 
+#### Sprint 5
+9 unit tests added (`PoiUtilsTest`) — total: 591
+
+#### Sprint 6
+175 unit tests added (`CalendarViewModelTest`, `CourseScheduleTest`, and others) — total: 766
 ---
 
 ## 6.2 Test Code Coverage
@@ -154,6 +161,17 @@ Overall Coverage: 89.6 %
 Overall Coverage: 87.8 %
 
 <img width="856" height="609" alt="Screenshot 2026-03-08 at 8 30 09 PM" src="https://github.com/user-attachments/assets/564fb2d0-4bdb-4caf-a490-a97dd0e9b7ef" />
+
+#### Sprint 5
+Overall coverage: 82.6%
+
+<img width="1985" height="1022" alt="image" src="https://github.com/user-attachments/assets/641e1c1a-3de3-4b56-9ca8-103c7259ca6d" />
+
+#### Sprint 6
+Overall coverage: 89.0%
+
+<img width="1992" height="1042" alt="image" src="https://github.com/user-attachments/assets/c71de2c1-c281-4315-85ad-3350f15865f5" />
+
 
 ### Coverage Goals
 
