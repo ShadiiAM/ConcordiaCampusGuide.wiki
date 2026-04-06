@@ -128,7 +128,7 @@ The following metrics are measured using SonarQube/SonarCloud:
 | Convention Violations | 22 | <50 | TBD |
 
 #### Actions Taken
-[TAKEN] PR #302 refactored MainActivity.kt by extracting the logic in ConcordiaCampusGuideApp() into more manageable helper functions (nextDirectionsEditMode(), indoorSearchFieldLabel(),indoorSearchFieldPlaceholder(), applyIndoorSuggestionSelection() and handleCalendarDirectionsRequest())
+* [TAKEN] PR #302 refactored MainActivity.kt by extracting the logic in ConcordiaCampusGuideApp() into more manageable helper functions (nextDirectionsEditMode(), indoorSearchFieldLabel(),indoorSearchFieldPlaceholder(), applyIndoorSuggestionSelection() and handleCalendarDirectionsRequest())
 
 ---
 
