@@ -570,6 +570,9 @@ Links to pull requests implementing UI improvements based on usability testing:
 - Improve Indoor POI color: [PR #311](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/311)
 
 
+Heatmap examples:
+
+<img width="620" height="691" alt="image" src="https://github.com/user-attachments/assets/bd18f9d0-16a7-419c-9078-71580eeb7f1b" />
 
 ---
 
