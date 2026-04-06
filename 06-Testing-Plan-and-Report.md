@@ -353,101 +353,31 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
   US-1.1: View SGW and Loyola Campus Maps                                                                                                                                                                                                    
                                                                                                                                                                                                                                         
   ![us-1 1-view-campus-maps](https://github.com/user-attachments/assets/83745966-6546-48d8-b9e2-a9dff12c5334)                                                                                                                                                    
-                                                                                                                                                                                                                                        
-  Test File: ViewCampusMapsUITest.kt                                                                                                                                                                                                    
-                                                                                                                                                                                                                                        
-  Test Steps:                                                                                                                                                                                                                           
-  1. Launch application                                                                                                                                                                                                                 
-  2. Verify map screen displays by default                                                                                                                                                                                              
-  3. Verify SGW campus map loads and is visible                                                                                                                                                                                         
-  4. Test map interactivity (pan, zoom, rotate)                                                                                                                                                                                         
-  5. Verify Google Maps renders correctly                                                                                                                                                                                               
-  6. Verify campus buildings are visible on the map                                                                                                                                                                                     
-                                                                                                                                                                                                                                        
-  Expected Results: All steps pass, map is fully interactive and displays campus buildings                                                                                                                                              
+                                                                                                                                
                                                                                                                                                                                                                                         
   ---                                                                                                                                                                                                                                   
   US-1.2: Render Campus Building Shapes (Polygons)                                                                                                                                                                                      
                                                                                                                                                                                                                                         
   ![us-1 2-building-polygons](https://github.com/user-attachments/assets/a072a5e8-6907-4dbd-b5ac-ef9f9b8cce69)                                                                                                                                                      
-                                                                                                                                                                                                                                        
-  Test File: BuildingPolygonsUITest.kt                                                                                                                                                                                                  
-                                                                                                                                                                                                                                        
-  Test Steps:                                                                                                                                                                                                                           
-  1. Launch map activity                                                                                                                                                                                                                
-  2. Wait for building polygons to load (3 seconds)                                                                                                                                                                                     
-  3. Verify campus buildings are rendered as colored polygons                                                                                                                                                                           
-  4. Verify building polygons are distinct from city buildings                                                                                                                                                                          
-  5. Verify polygons match actual building footprints                                                                                                                                                                                   
-  6. Verify building shapes are visible at appropriate zoom levels                                                                                                                                                                      
-  7. Verify polygons render for both SGW and Loyola campuses                                                                                                                                                                            
-                                                                                                                                                                                                                                        
-  Expected Results: Building polygons render correctly with proper styling and are distinguishable from city buildings                                                                                                                  
+                                                                                                                 
                                                                                                                                                                                                                                         
   ---                                                                                                                                                                                                                                   
   US-1.3: Switch Between SGW and Loyola                                                                                                                                                                                                 
                                                                                                                                                                                                                                         
   
 ![us-1 3-campus-switching](https://github.com/user-attachments/assets/145d5661-18b5-4d3a-8f40-694d1e7a414f)
-                                                                                                                                                     
-                                                                                                                                                                                                                                        
-  Test File: CampusSwitchingUITest.kt                                                                                                                                                                                                   
-                                                                                                                                                                                                                                        
-  Test Steps:                                                                                                                                                                                                                           
-  1. Launch map activity (SGW by default)                                                                                                                                                                                               
-  2. Verify campus toggle switch is visible                                                                                                                                                                                             
-  3. Click toggle to switch to Loyola campus                                                                                                                                                                                            
-  4. Wait for map camera to move to Loyola                                                                                                                                                                                              
-  5. Verify SGW buildings are hidden                                                                                                                                                                                                    
-  6. Verify Loyola buildings are visible                                                                                                                                                                                                
-  7. Click toggle to switch back to SGW campus                                                                                                                                                                                          
-  8. Wait for map camera to move to SGW                                                                                                                                                                                                 
-  9. Verify Loyola buildings are hidden                                                                                                                                                                                                 
-  10. Verify SGW buildings are visible                                                                                                                                                                                                  
-                                                                                                                                                                                                                                        
-  Expected Results: Campus switching works correctly, map overlays update, and only relevant campus buildings are displayed                                                                                                             
+                                                                                                   
                                                                                                                                                                                                                                         
   ---                                                                                                                                                                                                                                   
   US-1.4: Show the Building the User is Currently Located In                                                                                                                                                                            
                                                                                                                                                                                                                                         
   ![us-1 4-current-building-location](https://github.com/user-attachments/assets/bbb21705-b791-4b7f-b536-980563cacfc0)                                                                                                                                                      
                                                                                                                                                                                                                                         
-  Test File: CurrentBuildingLocationUITest.kt                                                                                                                                                                                           
-                                                                                                                                                                                                                                        
-  Test Steps:                                                                                                                                                                                                                           
-  1. Launch map activity with location feature                                                                                                                                                                                          
-  2. Grant location permission if prompted (manual action)                                                                                                                                                                              
-  3. Simulate user location inside a building (Hall Building coordinates: 45.497, -73.578)                                                                                                                                              
-  4. Verify user location marker appears on map (blue marker)                                                                                                                                                                           
-  5. Verify building is highlighted (pink/red color)                                                                                                                                                                                    
-  6. Verify camera zooms to user location (zoom level 18)                                                                                                                                                                               
-  7. Simulate user location outside buildings (street location: 45.500, -73.580)                                                                                                                                                        
-  8. Verify no building highlighting occurs                                                                                                                                                                                             
-  9. Simulate user moving between buildings (Hall Building to EV Building)                                                                                                                                                              
-  10. Verify building highlight updates correctly when moving                                                                                                                                                                           
-                                                                                                                                                                                                                                        
-  Expected Results: User location is displayed with blue marker, buildings highlight when user is inside, highlight updates when moving between buildings                                                                               
-                                                                                                                                                                                                                                        
   ---                                                                                                                                                                                                                                   
   US-1.5: Show Building Information (Pop-up Details)                                                                                                                                                                                    
                                                                                                                                                                                                                                         
   ![ us-1 5-building-info-popup](https://github.com/user-attachments/assets/655897f9-3459-49a3-931a-35e36a0775dc)                                                                                                                                                      
                                                                                                                                                                                                                                         
-  Test File: BuildingInfoPopupUITest.kt                                                                                                                                                                                                 
-                                                                                                                                                                                                                                        
-  Test Steps:                                                                                                                                                                                                                           
-  1. Launch map activity                                                                                                                                                                                                                
-  2. Wait for building polygons to load (4 seconds)                                                                                                                                                                                     
-  3. Manually tap on a building polygon (5 second window for manual interaction)                                                                                                                                                        
-  4. Wait to display popup (5 seconds)                                                                                                                                                                                                  
-  5. Verify popup appears with building name and code                                                                                                                                                                                   
-  6. Verify popup displays correctly over the map                                                                                                                                                                                       
-  7. Manually dismiss popup (tap X or tap outside - 5 second window)                                                                                                                                                                    
-  8. Manually tap on a different building (5 second window)                                                                                                                                                                             
-  9. Wait to display updated popup (4 seconds)                                                                                                                                                                                          
-  10. Verify popup updates with new building information                                                                                                                                                                                
-                                                                                                                                                                                                                                        
-  Expected Results: Tapping buildings shows popup with correct information, popup can be dismissed, different buildings show different information                                                                                      
                                                                                                                                                                                                                                         
   Note: This test requires manual tapping on building polygons during recording, as they are rendered on the map canvas and cannot be clicked programmatically by Espresso.                                                             
                                                                                                                                                                                                                                         
@@ -455,84 +385,17 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
   US-1.6: Implement Main App Navigation                                                                                                                                                                                                 
                                                                                                                                                                                                                                         
 ![AT5-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/1613fd58-ba6c-4a3b-a1ad-f0be4b9f1c4b)   
-                                                                                                                                                                                                                                     
-  Test File: MainNavigationUITest.kt                                                                                                                                                                                                    
-                                                                                                                                                                                                                                        
-  Test Steps:                                                                                                                                                                                                                           
-  1. Launch main activity                                                                                                                                                                                                               
-  2. Wait for app to load                                                                                                                                                                                                  
-  3. Verify bottom navigation bar is visible                                                                                                                                                                                            
-  4. Verify all 4 tabs are present (Map, Directions, Calendar, POI)                                                                                                                                                                     
-  5. Click Directions tab                                                                                                                                                                                           
-  6. Wait and verify Directions screen opens                                                                                                                                                                                 
-  7. Click Calendar tab                                                                                                                                                                                              
-  8. Wait and verify Calendar screen opens                                                                                                                                                                                
-  9. Click POI tab                                                                                                                                                                                       
-  10. Wait and verify POI screen opens                                                                                                                                                                                 
-  11. Click Map tab using Compose Test                                                                                                                                                                                                  
-  12. Wait and verify Map screen opens                                                                                                                                                                                   
-  13. Verify app didn't crash throughout navigation
-  14. Click the profile button at the search bar
-  15. Wait and verify setting screen opens
-  16. Click the back button
-  17. Wait and verify user is back to map screen.                                                                                                                                                                                     
-                                                                                                                                                                                                                                        
-  Expected Results: All navigation tabs work correctly, appropriate screens open, active tabs are highlighted, no crashes or duplicated screens, settings        screen opens when profile button is pressed, back button navigates back.                                                                                         
-                                                                                                                                                                                                                                        
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
   ---                                                                                                                                                                                                                                   
   US-1.7: Access Profile Menu from Search Bar                                                                                                                                                                                           
                                                                                                                                                                                                                                         
   ![AT 6 GIF, US 1 7](https://github.com/user-attachments/assets/664fe060-d21c-45f0-b150-fde0c2ebe1a9)                                                                                                                                               
-                                                                                                                                                                                                                                        
-  Test File: ProfileMenuAccessUITest.kt                                                                                                                                                                                                 
-                                                                                                                                                                                                                                        
-  Test Steps:                                                                                                                                                                                                                           
-  1. Launch main activity                                                                                                                                                                                                               
-  2. Wait for app to load                                                                                                                                                                                                  
-  3. Verify account icon (A) is visible in top bar                                                                                                                                                                 
-  4. Click the account icon                                                                                                                                                                                              
-  5. Wait for the profile screen to load and display                                                                                                                                                              
-  6. Verify the user settings page opens                                                                                                                                                                                                    
-  7. Verify the settings page displays correctly                                                                                                                                                                                            
-  8. Verify profile options are present (Accessibility, other settings)     
-  9. Click go back
-  10. Confirm user goes back to originating screen (Maps)
-  11. Click on the Directions button
-  12. Wait for the directions screen to load
-  13. Click on the Profile button from the search bar in the directions screen.
-  14. Wait for the profile screen to load and display                                                                                                                                                              
-  15. Verify the user settings page opens                                                                                                                                                                                                    
-  16. Verify the settings page displays correctly                                                                                                                                                                                            
-  17. Verify profile options are present (Accessibility, other settings)     
-  18. Click go back
-  19. Confirm user goes back to originating screen (Directions)
-  20. Click on the Calendar button
-  21. Wait for the Calendar screen to load
-  22. Click on the Profile button from the search bar in the Calendar screen. 
-  23. Confirm the profile setting page loads correctly 
-                                                                                                                                                                                                                                       
-  Expected Results: Profile menu is accessible from account icon in all pages, settings page displays correctly with all options                                                                                                                     
                                                                                                                                                                                                                                         
   ---
   US-1.8: Accessible Bottom Search Button
                                                                                                                                                                                                                                         
   ![AT 9 GIF, US 1 8](https://github.com/user-attachments/assets/c65fd1b9-350f-4c1d-b92e-6a190e54c6bb)           
                                                                                                                                                                                                                              
-  Test File: AccessibilityButtonUITest.kt                                                                                                                                                                                                 
-                                                                                                                                                                                                                                        
-  Test Steps:                                                                                                                                                                                                                           
-  1. Launch main activity                                                                                                                                                                                                               
-  2. Wait for the app to load                                                                                                                                                                      
-  3. Click on the Accessibility bottom search button                                                                                                                                                                                              
-  4. Confirm the search bar is now focused
-  5. Type in the search bar
-  6. Click on toggle controls
-  7. Zoom in on the map  
-  8. Zoom out of the map
-  9. Move right and left using buttons on map
-  10. Accessible search button still visible and in place.
-                                                                                                                                                                                                                                       
-  Expected Results: Bottom Search button connects to top search bar and is maintained despite map movement or zooms                                                                                                                     
                                                                                                                                                                                                                                         
   ---                                                                                                                                                                                                                                              
   US-1.10: Implement Text Accessibility Features                                                                                                                                                                                        
@@ -540,36 +403,10 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
    
 ![ us-1 10-text-accessibility](https://github.com/user-attachments/assets/550f76f5-50be-4f0e-9799-8a4ff7abce71)
            
-                                                                                                                                           
-  [US-1.10 AT](https://drive.google.com/file/d/1sKXod-DnYwtkshYUbBgL0vODFxui_KwX/view?usp=sharing)                                                                                                                                                                                                                                   
-  Test File: TextAccessibilityUITest.kt                                                                                                                                                                                                 
-                                                                                                                                                                                                                                        
-  Test Steps:                                                                                                                                                                                                                           
-  1. Launch main activity                                                                                                                                                                                                               
-  2. Wait for app to load (2 seconds)                                                                                                                                                                                                   
-  3. Click account icon (A) using Compose Test                                                                                                                                                                                          
-  4. Wait (2 seconds)                                                                                                                                                                                                                   
-  5. Click Accessibility option using Compose Test                                                                                                                                                                                      
-  6. Wait for accessibility screen to load (3 seconds)                                                                                                                                                                                  
-  7. Verify "Display and Text Size" heading is present                                                                                                                                                                                  
-  8. Test font size adjustment: Click "+" button twice using Compose Test (2 second waits)                                                                                                                                              
-  9. Test font size decrease: Click "-" button once using Compose Test (2 second wait)                                                                                                                                                  
-  10. Verify Bold setting row exists using Compose Test                                                                                                                                                                                 
-  11. Manually toggle Bold switch on (3 second window)                                                                                                                                                                                  
-  12. Manually toggle Bold switch off (3 second window)                                                                                                                                                                                 
-  13. Verify "Text colour" setting row exists using Compose Test                                                                                                                                                                        
-  14. Manually click color box to cycle through Protanopia mode (3 second window)                                                                                                                                                       
-  15. Manually click color box for Deuteranopia mode (3 second window)                                                                                                                                                                  
-  16. Manually click color box for Tritanopia mode (3 second window)                                                                                                                                                                    
-  17. Navigate back to main screen using back button                                                                                                                                                                                    
-  18. Navigate through all tabs (Directions, Calendar, POI, Map) with 2 second waits                                                                                                                                                    
-  19. Verify font size changes apply across all screens                                                                                                                                                                                 
-  20. Return to accessibility settings and verify settings persisted                                                                                                                                                                    
-                                                                                                                                                                                                                                        
-  Expected Results: Font size can be adjusted with +/- buttons, bold text toggles, colorblind modes cycle through three options, changes apply across all screens (Map, Directions, Calendar, POI), settings persist across navigation  
-                                                                                                                                                                                                                                        
-  Note: Bold toggle and color box require manual clicking during test recording as they don't have accessible identifiers for automated clicking.                                                                                       
-                                                                                                                                                                                                                                        
+                                                                                                                                          
+  [US-1.10 AT](https://drive.google.com/file/d/1sKXod-DnYwtkshYUbBgL0vODFxui_KwX/view?usp=sharing)     
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
   ---                                                                                                                                                                                                                                   
   Sprint 3 E2E Tests                                                                                                                                                                                                                    
                                                                                                                                                                                                                                         
@@ -578,44 +415,11 @@ SonarQube enforces 80% minimum on new code. UI layers (screens, components, map 
 
   ![ScreenRecording2026-03-08at9 53 49PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/035b48f6-476a-4698-9792-dd10a9a9bd08)
 
-  Test File: CrossCampusRoutingE2ETest.kt
-
-  Test Steps:
-  1. Launch main activity
-  2. Search for a building on SGW campus and select it as origin
-  3. Search for a building on Loyola campus and select it as destination
-  4. Confirm cross-campus badge appears
-  5. Confirm route is planned successfully
-  6. Repeat in reverse (Loyola → SGW)
-  7. Select two buildings on the same campus and confirm cross-campus badge does not appear
-  8. Attempt a cross-campus route with DRIVE mode and confirm error suggests Transit
-  9. Switch travel mode for a cross-campus route and confirm it works
-
-  Expected Results: Cross-campus routes are detected automatically, a badge is shown, errors suggest the correct travel mode, and same-campus routes show no badge.
-
 ---
 US-2.7: Step-by-Step Direction Instructions
 
   ![ScreenRecording2026-03-08at10 08 33PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/62f9f74b-a1b6-4bdb-831d-d20b4db4e485)
   
-Test File: DirectionsStepByStepE2ETest.kt
-
-  Test Steps:
-  1. Launch main activity
-  2. Search for a building and select it
-  3. Confirm route options panel opens
-  4. Confirm travel mode chips (Drive, Walk, Transit) are visible
-  5. Confirm Go and Cancel buttons are visible
-  6. Tap Cancel and confirm directions bar is dismissed
-  7. Plan a route and confirm Go button is no longer visible in route summary
-  8. Confirm View Route Details button appears when route has steps
-  9. Tap View Route Details and confirm step list opens with a Hide button
-  10. Tap Hide and confirm step list collapses
-  11. Tap Cancel from step details and confirm directions are dismissed
-  12. Tap the X button on route options card and confirm it hides without cancelling the route
-
-  Expected Results: The full directions flow works end-to-end — planning, viewing steps, hiding steps, and cancelling all behave correctly.                                                                                                                                                                                                                       
-                                                                                                                                                                                                                                        
   Sprint 4 E2E Tests                                                                                                                                                                                                                    
                                                                                                                                                                                                                                         
    ---
@@ -623,23 +427,6 @@ Test File: DirectionsStepByStepE2ETest.kt
 
  
 ![ScreenRecording2026-03-08at10 56 25PM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/5dde054b-e76b-486f-b37a-f6b10e8cc543)
-
-
-  Test File: ShuttleStopsUITest.kt
-
-  Test Steps:
-  1. Launch main activity
-  2. Wait for the map to fully load with shuttle markers
-  3. Confirm map loads without crash
-  4. Zoom in toward a shuttle stop area
-  5. Zoom back out
-  6. Switch campus to Loyola
-  7. Confirm two Loyola shuttle stops are present and map is stable
-  8. Zoom in to Loyola shuttle stop area
-  9. Switch back to SGW and confirm all stops stable
-  10. Pan the map over a shuttle stop area
-
-  Expected Results: Shuttle stop markers are visible on both campuses, map remains stable and crash-free during all interactions.
 
    ---
    US-3.2 — Show time-aware shuttle schedule information
@@ -649,70 +436,17 @@ Test File: DirectionsStepByStepE2ETest.kt
    A single E2E test shows all the needed criteria
    [AT 19 GIF](https://drive.google.com/file/d/1Tl3cCPgMTtc8dKpqlsID03dR-nbbdH3E/view?usp=sharing)
 
-  Test File: AT19GetDirectionToShuttleStop.kt
-
-  Test Steps:
-  1. Launch main activity
-  2. Wait for the map to fully load
-  3. Click Shuttle Marker
-  4. See Time Aware schedule information
-  5. Click on directions
-  6. Wait for route to load
----- Test 2
-  1. Launch main activity
-  2. Wait for the map to fully load
-  3. Click on search bar
-  4. search "Shu"
-  5. Find the nearest aware shuttle suggestions with [nearest] tag
-  6. Click on SGW shuttle suggestion
-  7. Click on go
-  8. Wait for route to load
-  9. See route to shuttle stop
-
-
-  Expected Results: Can see a directions button from the shuttle marker and time aware schedule information. Additonally can see nearest tag in shuttle search
-
    ---
   US-3.5: Plan a trip between SGW and Loyola using the shuttle
 
 ![AT 20 GIF](https://github.com/user-attachments/assets/47d2e138-33b1-4983-8d7d-9cc931112941)
 
-  Test File: AT20PlanTripUsingShuttle.kt
-
-  Test Steps:
-  1. Launch main activity
-  2. Wait for the map to fully load
-  3. Search For Location on other campus than user (H building)
-  4. Click H building Suggestion
-  5. Choose transit travel mode
-  6. Click GO
-  7. Confirm tag states that the path uses concordia shuttle
-  8. Confirm path is red to signify change from normal transit paths
-
-  Expected Results: Red path with tag stating that this path uses Concordia Shuttle and creates route from user to other campus.
 ---
 
  US-6.1: View outdoor POIs on the map
 
 ![AT36 GIF](https://github.com/user-attachments/assets/3082eee7-f100-4f53-833c-5f168d44fdc3)
 
-  Test File: AT36ViewOutdoorPOI.kt
-
-  Test Steps:
-  1. Launch main activity
-  2. Navigate to POI screen
-  4. Verify that **outdoor POIs** appear on the map as **markers**.
-  5. Compare marker visuals and verify POI markers are **visually distinct** from:
-   - building markers/polygons
-   - shuttle stop markers
-  6. Verify the displayed POIs remain **within specified distance**
-  7. **Error handling check:** disable network (or simulate API failure if supported) or restrict filters to no possible POIs.
-  8. Verify the app shows a **clear error message** (toast/snackbar/dialog) and **does not crash**.
-  9. Navigate to a POI marker (tap/select it or focus it using accessibility navigation).
- 10. Verify each POI marker has an accessible **label/description** that the screen reader can read.
-
-
-  Expected Results: Distinct POIs load successfully, the app does not crash and the labels are shown with accessible messages.
    ---
 
   Screen Readers Accessibility test
