@@ -459,6 +459,14 @@ US-2.7: Step-by-Step Direction Instructions
 
 ![AT 20 GIF](https://github.com/user-attachments/assets/47d2e138-33b1-4983-8d7d-9cc931112941)
 
+Sprint 5 E2E Tests
+
+---
+US-5.5: Highlight Indoor Points of Interest
+
+`AT33IndoorPOIHighlightTest` — navigates to LB floor 3, verifies POI labels visible,
+floor switching stability, and popup appears on POI tap.
+
 Sprint 6 E2E Tests
 
 ---
@@ -466,6 +474,12 @@ Sprint 6 E2E Tests
  US-6.1: View outdoor POIs on the map
 
 ![AT36 GIF](https://github.com/user-attachments/assets/3082eee7-f100-4f53-833c-5f168d44fdc3)
+
+---
+US-4B.4 / US-4B.6: Next Class + Directions to Next Class
+
+`AT26NextClassTest` — verifies "Find Next Class" identifies correct upcoming session.
+`AT28DirectionsToNextClassTest` — verifies directions flow triggers end-to-end.
 
    ---
 
@@ -573,6 +587,24 @@ Links to pull requests implementing UI improvements based on usability testing:
 Heatmap examples:
 
 <img width="620" height="691" alt="image" src="https://github.com/user-attachments/assets/bd18f9d0-16a7-419c-9078-71580eeb7f1b" />
+
+### 6.5.6 Release 3 Usability Testing
+
+**Tools used:**
+- Microsoft Clarity: automatically generated our heatmaps and stored the session recordings. Limitation: it failed to capture the Google Map's composable
+- Firebase Analytics: used as crossreference to validate the custom tracker data
+- Custom usability tracker: continued from Release 2
+- Google Forms: replaced proctor note-taking for capturing user evaluations
+
+**UI pain points identified:**
+- Indoor POI nodes hard to discover. The same color as other nodes
+- Finding building indoor layout was a bit confusing
+- Ratings filter for outdoor POI was considered unintuitive
+
+**UI improvements implemented:**
+- Improved Accessibility screen navigability: [PR #304](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/304)
+- Improved Outdoor POI rating filter intuitiveness: [PR #309](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/309)
+- Improved Indoor POI color: [PR #311](https://github.com/ShadiiAM/ConcordiaCampusGuide/pull/311)
 
 ---
 
